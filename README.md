@@ -86,6 +86,8 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 │   ├── world_state.py         # world state for the planners (+ --selftest, --demo)
 │   ├── executor.py            # /team/plan -> Nav2 goals (+ --selftest)
 │   ├── baseline_planner.py    # rule-based planner (+ --selftest)
+│   ├── run_trials.sh          # run N experiment trials of one planner
+│   ├── trial_logger.py        # records one trial: events.jsonl + a row in trials.csv (+ --selftest)
 │   └── test_helpers.sh        # test_a, test_b, setpose, drive_red, drive_blue, send_plan
 ├── smart_llm_planner/         # SMART-LLM planner (ROS 2 package, Gemini)
 ├── worlds/
@@ -286,6 +288,7 @@ python3 scripts/switch_manager.py --selftest     # 18 checks; the last line is A
 python3 scripts/executor.py --selftest           # 43 checks: crossing, repeats, Nav2 failures, holder safety, exit spots
 python3 scripts/baseline_planner.py --selftest   # 16 checks: the handoff step by step, detours, latches, validation
 cd smart_llm_planner && python3 -m pytest -q test && cd ..   # SMART-LLM planner (no API key needed)
+python3 scripts/trial_logger.py --selftest       # 16 checks: the experiment metrics
 ```
 
 ### World-state self-test (no Gazebo)
@@ -347,6 +350,31 @@ show_mission                               # mission start / complete events (Ct
 ```
 
 Don't teleport robots (`setpose`, `reset_robots`, Gazebo's move tool) while Nav2 runs: odometry doesn't follow a teleport, so Nav2 would drive the robot to the wrong place.
+
+## Experiments
+
+`run_trials.sh` runs N trials of one planner. Each trial is a fresh `run.sh --headless --planner <planner>` plus `scripts/trial_logger.py`, which records everything on the team topics and ends the trial at mission complete, at the time limit (600 s after the first plan), or if the mission never starts.
+
+```bash
+./scripts/run_trials.sh --planner conventional -n 3
+./scripts/run_trials.sh --planner smart_llm -n 3          # loads GEMINI_API_KEY from .env if present
+./scripts/run_trials.sh --planner smart_llm -n 1 --gui    # watch the trial in the Gazebo window
+```
+
+Each trial adds one row to `results/trials.csv` and writes `results/trials/<trial id>/events.jsonl` (every message, with its wall-clock time) and `run.log` (the simulation output).
+
+| Column | Meaning |
+|---|---|
+| `success`, `completion_time_s` | Every robot reached the exit within the time limit; time of the last robot's arrival after the first plan |
+| `total_distance_m` | Distance driven, summed over the robots (odometry) |
+| `planning_calls`, `planning_time_mean_s`, `planning_time_total_s` | Wall-clock time per planning call, from `/team/planner_log` |
+| `plans_proposed`, `plans_invalid`, `invalid_plan_pct` | Plans rejected by the validator; for SMART-LLM every attempt (including the retry) is a proposed plan |
+| `planner_errors` | SMART-LLM calls that failed (API or network error) |
+| `idle_time_robot_s` | Robot-seconds without a task (`null` or `WAIT`) after the first plan, not counting robots already at the exit |
+| `door_wait_robot_s` | Robot-seconds spent waiting at a closed door |
+| `end_reason` | `mission_complete`, `time_limit`, `never_started` (the stack did not come up; see `run.log`) or `interrupted` |
+
+The scenario in `config/scenario.yaml` is used for every trial; its `scenario.id` is written to the `scenario` column.
 
 ## Running each part manually
 
