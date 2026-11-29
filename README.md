@@ -40,6 +40,31 @@ sudo apt install ros-jazzy-ros-gz ros-jazzy-nav2-minimal-tb3-sim ros-jazzy-teleo
 
 The scripts use the system Python (`/usr/bin/python3`), which has the Gazebo Python bindings.
 
+## SMART-LLM planner setup
+
+The planner calls the Gemini API. You need a free API key from [Google AI Studio](https://aistudio.google.com/apikey).
+
+**First-time setup:**
+
+```bash
+cp .env.example .env
+# edit .env and replace your_key_here with your actual key
+```
+
+**Load the key before running** (do this in every terminal that launches the planner):
+
+```bash
+export $(cat .env | xargs)
+```
+
+**Install the Python dependency:**
+
+```bash
+pip install google-genai
+```
+
+The key is never committed — `.env` is in `.gitignore`. Teammates should repeat the same steps with the shared key.
+
 ## Repository structure
 
 ```
