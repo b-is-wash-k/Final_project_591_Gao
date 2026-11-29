@@ -55,30 +55,14 @@ export GEMINI_API_KEY=<your key>     # in the terminal that runs run.sh; never c
 
 The scripts use the system Python (`/usr/bin/python3`), which has the Gazebo Python bindings.
 
-## SMART-LLM planner setup
+### Gemini API key
 
-The planner calls the Gemini API. You need a free API key from [Google AI Studio](https://aistudio.google.com/apikey).
-
-**First-time setup:**
+Get a free key from [Google AI Studio](https://aistudio.google.com/apikey) (or use the team's shared key, sent privately). Instead of typing the `export` above each time, keep it in `.env`, which is in `.gitignore` and never committed:
 
 ```bash
-cp .env.example .env
-# edit .env and replace your_key_here with your actual key
+cp .env.example .env              # once; then replace your_key_here with the key
+export $(cat .env | xargs)        # in every terminal that runs run.sh --planner smart_llm
 ```
-
-**Load the key before running** (do this in every terminal that launches the planner):
-
-```bash
-export $(cat .env | xargs)
-```
-
-**Install the Python dependency:**
-
-```bash
-pip install google-genai
-```
-
-The key is never committed — `.env` is in `.gitignore`. Teammates should repeat the same steps with the shared key.
 
 ## Repository structure
 
@@ -439,7 +423,7 @@ If you move a switch or the exit in the scenario, move its marker in `worlds/esc
 | A robot on a switch does nothing | Check the colors: red presses only `S1` (−1.1, −1.45); blue presses only `S2` (1.1, 1.45) |
 | `timed out ... waiting for Nav2 to become active` | Check `logs/run_.../navigation.log`. Nav2 needs the robots' odometry and LiDAR from the spawn bridge, so look in `spawn_<robot>.log` too |
 | ROS 2 nodes don't receive each other's messages (planner gets no world state, executor gets no plan) | All terminals need the same `ROS_DOMAIN_ID`. On machines with VPN or virtual network interfaces, also run `export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST` in every terminal |
-| `--planner smart_llm needs a Gemini API key` / `needs the Gemini library` | See Requirements. Set the key with `export GEMINI_API_KEY=...` in the terminal; never write it into a file in the repository |
+| `--planner smart_llm needs a Gemini API key` / `needs the Gemini library` | See Requirements. Set the key with `export GEMINI_API_KEY=...` or `export $(cat .env | xargs)` in the terminal; never commit it (only the git-ignored `.env` may hold it) |
 | A robot drives to the wrong place after a teleport | Odometry doesn't follow teleports. Restart `run.sh` and don't teleport while Nav2 runs |
 | A robot waits in front of a closed door (`waiting at closed D1`) | Normal: the plan asks it to cross, and the door opens once another robot holds a switch. If no plan does that, the planner has no way to open it yet |
 
