@@ -476,11 +476,13 @@ def run():
         if key == current["key"]:
             return
         current["key"] = key
+        started = time.monotonic()
         try:
             assignments, reasons, errors = checked_plan(ws, current["plan"])
         except (KeyError, TypeError, ValueError) as e:
             log(f"could not plan on this world state ({type(e).__name__}: {e}); keeping the last plan")
             return
+        planning_time_s = time.monotonic() - started
         if errors:
             log(f"the new plan breaks the plan rules ({'; '.join(errors)}); sending {assignments}")
         changed = assignments != current["plan"]
@@ -488,7 +490,7 @@ def run():
         send()
         log_pub.publish(String(data=json.dumps(
             {"planner": "baseline", "time": time.time(), "assignments": assignments, "reasons": reasons,
-             "errors": errors})))
+             "errors": errors, "planning_time_s": planning_time_s})))
         if changed:
             log("plan: " + ", ".join(f"{rid} {task} ({reasons[rid]})" for rid, task in assignments.items()))
 

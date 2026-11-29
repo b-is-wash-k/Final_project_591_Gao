@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+# run_trials.sh: run N trials of one planner, each on a fresh simulation, and log every trial.
+#   For each trial: ./scripts/run.sh --headless --planner <planner> and scripts/trial_logger.py.
+#   The trial ends at mission complete, at the time limit, or if the mission never starts;
+#   then the simulation is stopped and the next trial begins.
+# Results: results/trials.csv                (one row of metrics per trial, appended)
+#          results/trials/<trial id>/         events.jsonl (everything that happened) and run.log
+#
+# Usage (from anywhere; ROS 2 sourced, as for run.sh):
+#   ./scripts/run_trials.sh --planner conventional -n 3
+#   ./scripts/run_trials.sh --planner smart_llm -n 3 --time-limit 600 --gui
+# --planner smart_llm needs GEMINI_API_KEY; a .env file in the repository root is loaded if present.
+# Ctrl+C stops the current trial (its row is still written, end_reason "interrupted") and the run.
+
+if [[ "${BASH_SOURCE[0]}" != "$0" ]]; then
+  echo "Run this script, do not source it:  ./scripts/run_trials.sh"
+  return 1
+fi
+
+cd "$(dirname "$(readlink -f "$0")")/.." || exit 1   # the repository root
+
+PY=/usr/bin/python3
+PLANNER=""; N=1; LIMIT=600; RUN_ARGS=(--headless)
+while (($#)); do
+  case "$1" in
+    --planner) PLANNER=${2:-}; shift 2 ;;
+    -n) N=${2:-}; shift 2 ;;
+    --time-limit) LIMIT=${2:-}; shift 2 ;;
+    --gui) RUN_ARGS=(); shift ;;
+    -h|--help) sed -n '2,13p' "$0"; exit 0 ;;
+    *) echo "unknown option: $1 (see ./scripts/run_trials.sh --help)"; exit 1 ;;
+  esac
+done
+[[ $PLANNER == conventional || $PLANNER == smart_llm ]] || { echo "--planner must be conventional or smart_llm"; exit 1; }
+[[ $N =~ ^[1-9][0-9]*$ ]] || { echo "-n must be a positive whole number"; exit 1; }
+[[ $LIMIT =~ ^[0-9]+([.][0-9]+)?$ ]] || { echo "--time-limit must be a number of seconds"; exit 1; }
+
+if [[ -f .env ]]; then set -a; . ./.env; set +a; fi
+
+say() { echo "[trials] $*"; }
+
+# Background jobs of a script ignore SIGINT, so both are stopped with SIGTERM
+# (run.sh cleans up on TERM; the logger writes its row on TERM).
+RUN=""; LOGGER=""; STOP=0
+stop_trial() {
+  if [[ -n $LOGGER ]]; then kill -TERM "$LOGGER" 2>/dev/null; wait "$LOGGER" 2>/dev/null; fi
+  if [[ -n $RUN ]]; then kill -TERM "$RUN" 2>/dev/null; wait "$RUN" 2>/dev/null; fi
+  LOGGER=""; RUN=""
+}
+trap 'STOP=1; say "stopping..."; stop_trial' INT TERM
+
+mkdir -p results/trials
+for ((i = 1; i <= N && !STOP; i++)); do
+  id="$(date +%Y%m%d_%H%M%S)_${PLANNER}_${i}"
+  dir="results/trials/$id"
+  mkdir -p "$dir"
+  say "trial $i/$N: $id (simulation log: $dir/run.log)"
+
+  ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" > "$dir/run.log" 2>&1 &
+  RUN=$!
+  $PY scripts/trial_logger.py --planner "$PLANNER" --trial-id "$id" --out-dir "$dir" \
+      --csv results/trials.csv --time-limit "$LIMIT" &
+  LOGGER=$!
+
+  wait -n "$RUN" "$LOGGER"
+  if ! kill -0 "$RUN" 2>/dev/null && kill -0 "$LOGGER" 2>/dev/null; then
+    say "the simulation stopped before the trial ended; see $dir/run.log"
+  fi
+  stop_trial
+  ((STOP)) || ((i == N)) || sleep 3   # let Gazebo exit fully before the next run.sh
+done
+
+say "done. Metrics: results/trials.csv"
