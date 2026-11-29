@@ -1,0 +1,5 @@
+conventional_planner:
+  ros__parameters:
+    world_state_topic: /team/world_state
+    plan_topic: /team/plan
+    replan_period_s: 20.0
