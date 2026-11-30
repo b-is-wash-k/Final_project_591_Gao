@@ -1,0 +1,71 @@
+# E4 Cooperation (proposal, Table 2 and Figure 2): the hold-and-cross puzzle. Robot 1 (red) holds
+# S1 while robot 2 (blue) crosses D1 and latches S2; then D1 stays open and robot 1 can leave.
+# Tests robots that depend on one another (no door closing on a crossing robot, holder not leaving early).
+#
+#      1,1 (start, S1 red hold)
+#        | D1  (opens while S1 is held OR once S2 is latched)
+#      2,1 (S2 blue latch, exit)
+#
+# Unlike the development maze (config/scenario.yaml: rooms side by side, S2 is a hold switch),
+# the rooms are stacked north-south and S2 is a latch, as in the proposal.
+# The world file is generated from this file:  python3 scripts/make_world.py config/mazes/e4_cooperation.yaml
+# Same format as config/scenario.yaml (see the comments there).
+scenario:
+  id: e4_cooperation
+  world: ../../worlds/e4_cooperation.sdf
+  gz_world_name: escape_maze
+  on_pad_radius_m: 0.30
+  description: Hold-and-cross; the crossing robot latches the far switch so the holder can follow.
+
+mission:
+  goal: all_robots_reach_exit
+
+rooms:
+  - id: "1,1"
+    bounds: [-2.5, 0.0, 2.5, 4.5]
+  - id: "2,1"
+    bounds: [-2.5, -4.5, 2.5, 0.0]
+
+robots:
+  # Red starts on the S1 side, blue on the other: their first paths (red to S1, blue to D1) don't cross.
+  - id: robot1
+    colors: [red]
+    start_pose: [1.2, 3.4, 0.0]
+  - id: robot2
+    colors: [blue]
+    start_pose: [-1.2, 3.4, 0.0]
+
+switches:
+  - id: S1
+    color: red
+    mode: hold
+    pose: [1.2, 1.6, 0.0]
+  - id: S2
+    color: blue
+    mode: latch
+    pose: [-1.4, -1.2, 0.0]
+
+doors:
+  - id: D1
+    type: vertical_sliding_gate
+    logic: any_of
+    requires: [S1, S2]
+    pose: [0.0, 0.0, 0.0]
+    connects: ["1,1", "2,1"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+
+exit:
+  id: EXIT
+  pose: [1.2, -3.2, 0.0]
+
+initial_robot_knowledge:
+  robot_colors_known: true
+  switch_modes_known: true
+  maze_layout_known: false
+  object_locations_known: false
+  switch_door_mapping_known: false
+  reveal_locations_on_observation: true
+  reveal_switch_door_mapping_on_observation: true

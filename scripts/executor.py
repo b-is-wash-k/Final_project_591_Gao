@@ -27,6 +27,12 @@ in a row a task is given up: its task goes back to null, so the planner replans.
 Safety interlock, whatever the planner says: a robot holding a switch stays on it while another
 robot is in the opening of a door that would close without that switch.
 
+Positions: the executor decides with each robot's TRUE pose from Gazebo (/world/<world>/pose/info,
+as the switch manager does). Nav2 knows only odometry, which is off after a bump or wheel slip, so
+every goal is shifted into the robot's odometry frame and re-sent when that drift changes; a robot
+that is truly stuck for STUCK_S counts as a Nav2 failure. Without Gazebo's Python bindings it falls
+back to odometry.
+
 The executor drives the real robot, so it may use the true geometry in config/scenario.yaml
 (where a door is and which rooms it joins). The planners only ever see the world state.
 
@@ -62,6 +68,8 @@ ACTIVATE_GIVE_UP_S = 5.0  # ACTIVATE ends this long after reaching the pad even 
 MAX_NAV_FAILURES = 3      # Nav2 failures in a row before a task is given up
 STEP_HZ = 5
 STATUS_PERIOD_S = 1.0     # /team/robot_status is re-sent at least this often
+REGOAL_M = 0.15           # an active Nav2 goal is re-sent when the robot's odometry drift moves it this much
+STUCK_S, STUCK_M = 12.0, 0.05   # a robot with an active goal that truly moved less than STUCK_M in STUCK_S is stuck
 
 
 # --------------------------------------------------------- task logic (no ROS) --
@@ -92,6 +100,22 @@ def check_task(task_id, sc):
 
 def dist(a, b):
     return math.hypot(a[0] - b[0], a[1] - b[1])
+
+
+def to_odometry_frame(xy, true_pose, odom_pose):
+    """A point in true world coordinates -> the same point as the robot's odometry sees it.
+
+    Nav2 locates each robot by odometry only (a fixed map -> odom transform at its start pose), so
+    after a bump or wheel slip it thinks it is somewhere else. The executor decides with the TRUE
+    pose (from Gazebo, like the switch manager) and shifts every Nav2 goal by the robot's current
+    drift, so Nav2 still drives the robot to the right place.
+    true_pose, odom_pose: (x, y, yaw) of the robot, true and as odometry sees it (map frame).
+    """
+    tx, ty, tyaw = true_pose
+    ox, oy, oyaw = odom_pose
+    turn = oyaw - tyaw
+    dx, dy = xy[0] - tx, xy[1] - ty
+    return (ox + math.cos(turn) * dx - math.sin(turn) * dy, oy + math.sin(turn) * dx + math.cos(turn) * dy)
 
 
 def room_by_id(sc, room_id):
@@ -549,6 +573,14 @@ def selftest():
     check("EXIT", parse_task("EXIT"), ("EXIT", None))
     check("EXPLORE:1,2 is not a task", parse_task("EXPLORE:1,2"), (None, None))
     check("CROSS:D9 is not in the scenario", check_task("CROSS:D9", sc), "no door 'D9' in the scenario")
+
+    print("Nav2 goals in the odometry frame (odometry drift after a bump):")
+    check("no drift: the goal is unchanged", to_odometry_frame((2.0, 1.0), (0.5, 0.5, 0.3), (0.5, 0.5, 0.3)),
+          (2.0, 1.0))
+    check("odometry 0.5 m too far east: the goal moves 0.5 m east",
+          to_odometry_frame((2.0, 1.0), (0.0, 0.0, 0.0), (0.5, 0.0, 0.0)), (2.5, 1.0))
+    check("odometry heading 90 deg too far left: a goal 1 m east is 1 m north",
+          to_odometry_frame((1.0, 0.0), (0.0, 0.0, 0.0), (0.0, 0.0, math.pi / 2)), (0.0, 1.0))
     check("CROSS:D1 is fine", check_task("CROSS:D1", sc), None)
 
     print("crossing D1 (wall at x = 0 between 1,1 and 1,2):")
@@ -737,48 +769,109 @@ def run(scenario_path):
     log = lambda text: print(f"[{time.monotonic() - t0:7.2f}s] {text}", flush=True)
     latched = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
 
+    truth, odom = {}, {}         # robot id -> (x, y, yaw) in the map frame: true (Gazebo), and by odometry
+
     class Nav2Goals:
-        """Sends the executor's goals to /<robot>/navigate_to_pose and reports back."""
+        """Sends the executor's goals to /<robot>/navigate_to_pose and reports back.
+
+        A goal is given in true world coordinates and sent shifted into the robot's odometry frame
+        (to_odometry_frame). While it is active, it is re-sent when the robot's drift changes by
+        REGOAL_M, and reported as failed when the robot is stuck (truly not moving for STUCK_S, e.g.
+        wedged against a wall with its wheels slipping). Every send has its own token, so the
+        result of a goal that was replaced by a re-send is ignored.
+        """
 
         def __init__(self):
             self.ex = None
             self.clients = {r["id"]: ActionClient(node, NavigateToPose, f"/{r['id']}/navigate_to_pose")
                             for r in sc["robots"]}
             self.latest = {rid: 0 for rid in self.clients}
+            self.token = {rid: 0 for rid in self.clients}
             self.handles = {}
+            self.target = {}             # rid -> (goal in world coordinates, gen) while a goal is out
+            self.sent = {}               # rid -> the goal as sent (odometry frame)
+            self.still = {}              # rid -> (true xy, time) when it last moved STUCK_M
+            self.drift_logged = {rid: 0.0 for rid in self.clients}
 
         def ready(self, rid):
             return self.clients[rid].server_is_ready()
 
+        def goal_for(self, rid, xy):
+            if rid in truth and rid in odom:
+                return to_odometry_frame(xy, truth[rid], odom[rid])
+            return tuple(xy)
+
         def send(self, rid, xy, gen):
+            self.latest[rid] = gen
+            self.target[rid] = (tuple(xy), gen)
+            self.still.pop(rid, None)
+            self._send(rid)
+
+        def _send(self, rid):
+            xy, gen = self.target[rid]
+            gx, gy = self.goal_for(rid, xy)
+            self.token[rid] += 1
+            token = self.token[rid]
+            self.sent[rid] = (gx, gy)
             goal = NavigateToPose.Goal()
             goal.pose.header.frame_id = "map"       # stamp 0 = use the latest transform
-            goal.pose.pose.position.x, goal.pose.pose.position.y = float(xy[0]), float(xy[1])
+            goal.pose.pose.position.x, goal.pose.pose.position.y = float(gx), float(gy)
             goal.pose.pose.orientation.w = 1.0
-            self.latest[rid] = gen
             self.clients[rid].send_goal_async(goal).add_done_callback(
-                lambda f: self._response(rid, gen, f))
+                lambda f: self._response(rid, gen, token, f))
 
         def cancel(self, rid, gen):
             self.latest[rid] = gen
+            self.token[rid] += 1
+            self.target.pop(rid, None)
             handle = self.handles.pop(rid, None)
             if handle is not None:
                 handle.cancel_goal_async()
 
-        def _response(self, rid, gen, future):
+        def refresh(self):
+            """Each step: re-send goals that drift moved, and fail goals of stuck robots."""
+            now = time.monotonic()
+            for rid in self.clients:
+                if rid in truth and rid in odom:
+                    off = dist(truth[rid], odom[rid])
+                    if off > self.drift_logged[rid] + 0.25:
+                        turn = math.degrees(math.remainder(odom[rid][2] - truth[rid][2], 2 * math.pi))
+                        log(f"{rid}: odometry is off by {off:.2f} m and {turn:.0f} deg (a bump or wheel "
+                            f"slip); its Nav2 goals are corrected")
+                        self.drift_logged[rid] = off
+            for rid, (xy, gen) in list(self.target.items()):
+                if rid not in self.handles or rid not in truth:
+                    continue                        # not accepted yet
+                here = truth[rid][:2]
+                last = self.still.get(rid)
+                if last is None or dist(here, last[0]) > STUCK_M:
+                    self.still[rid] = (here, now)
+                elif now - last[1] > STUCK_S:
+                    self.cancel(rid, gen)
+                    self.ex.goal_done(rid, gen, False, f"stuck: moved less than {STUCK_M} m in {STUCK_S:.0f} s")
+                    continue
+                if dist(self.goal_for(rid, xy), self.sent[rid]) > REGOAL_M:
+                    self._send(rid)
+
+        def _response(self, rid, gen, token, future):
             handle = future.result()
-            if gen != self.latest[rid]:
+            if token != self.token[rid]:
                 if handle.accepted:
-                    handle.cancel_goal_async()      # a newer goal or a cancel replaced this one
+                    handle.cancel_goal_async()      # a newer goal, a re-send or a cancel replaced this one
                 return
             if not handle.accepted:
+                self.target.pop(rid, None)
                 self.ex.goal_done(rid, gen, False, "goal rejected")
                 return
             self.handles[rid] = handle
             self.ex.goal_accepted(rid, gen)
-            handle.get_result_async().add_done_callback(lambda f: self._result(rid, gen, f))
+            handle.get_result_async().add_done_callback(lambda f: self._result(rid, gen, token, f))
 
-        def _result(self, rid, gen, future):
+        def _result(self, rid, gen, token, future):
+            if token != self.token[rid]:
+                return                              # replaced by a re-send (Nav2 aborts the old goal)
+            self.target.pop(rid, None)
+            self.handles.pop(rid, None)
             status = future.result().status
             why = {GoalStatus.STATUS_ABORTED: "aborted", GoalStatus.STATUS_CANCELED: "canceled"}.get(
                 status, f"status {status}")
@@ -800,11 +893,37 @@ def run(scenario_path):
             status_pub.publish(String(data=text))
             last_status.update(text=text, time=now)
 
+    def yaw_of(q):
+        return math.atan2(2.0 * (q.w * q.z + q.x * q.y), 1.0 - 2.0 * (q.y * q.y + q.z * q.z))
+
+    def on_odom(rid, m):
+        x0, y0, yaw0 = ex.robots[rid].start          # map -> odom = the start pose
+        px, py = m.pose.pose.position.x, m.pose.pose.position.y
+        odom[rid] = (x0 + math.cos(yaw0) * px - math.sin(yaw0) * py,
+                     y0 + math.sin(yaw0) * px + math.cos(yaw0) * py, yaw0 + yaw_of(m.pose.pose.orientation))
+        if rid not in truth:
+            ex.set_pose(rid, odom[rid][:2])          # no Gazebo poses (yet): odometry only
+
     for rid in ex.robots:
-        node.create_subscription(
-            Odometry, f"/{rid}/odom",
-            lambda m, rid=rid: ex.set_odom(rid, m.pose.pose.position.x, m.pose.pose.position.y),
-            qos_profile_sensor_data)
+        node.create_subscription(Odometry, f"/{rid}/odom", lambda m, rid=rid: on_odom(rid, m),
+                                 qos_profile_sensor_data)
+
+    # True poses from Gazebo, as the switch manager reads them (Gazebo's transport, not ROS).
+    try:
+        from gz.msgs10.pose_v_pb2 import Pose_V
+        from gz.transport13 import Node as GzNode
+    except ImportError:
+        GzNode = None
+        log("Gazebo Python bindings not found: positions from odometry only (no drift correction)")
+    if GzNode is not None:
+        def on_gz_poses(msg):
+            for pose in msg.pose:
+                if pose.name in ex.robots:           # model name == robot id
+                    truth[pose.name] = (pose.position.x, pose.position.y, yaw_of(pose.orientation))
+                    ex.set_pose(pose.name, truth[pose.name][:2])
+        gz_node = GzNode()
+        gz_world = sc.get("scenario", {}).get("gz_world_name", "escape_maze")
+        gz_node.subscribe(Pose_V, f"/world/{gz_world}/pose/info", on_gz_poses)
 
     def on_world_state(msg):
         try:
@@ -823,6 +942,7 @@ def run(scenario_path):
 
     def on_step():
         ex.step()
+        nav.refresh()
         publish_status()
 
     node.create_subscription(String, WORLD_STATE_TOPIC, on_world_state, latched)

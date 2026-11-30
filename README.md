@@ -25,6 +25,7 @@ The robots are moved onto the switches with Gazebo's move tool. When a robot sta
   - one vertical lift gate (D1) on a prismatic joint with a position controller;
   - red and blue switch pads, robot start markers and an exit marker.
 - **Scenario file:** `config/scenario.yaml`. It is the single place that defines the robots and their colors, switches (color, `hold`/`latch`, position), door rules (`any_of`/`all_of`), the exit and what the robots know at the start.
+- **Test mazes for the experiments:** `config/mazes/` (E1–E4 of the proposal), with worlds in `worlds/` generated from them by `scripts/make_world.py`. See [Test mazes](#test-mazes-e1e4).
 - **Switch manager:** `scripts/switch_manager.py`. It reads the robots' true positions from Gazebo, applies the switch and door rules, and opens or closes the gate. It includes a self-test for the rules that runs without Gazebo.
 - **World state for the planners:** `scripts/world_state.py`. The switch manager uses it to publish what the team knows (rooms, robots, switches, doors, tasks and path costs) as JSON on `/team/world_state`, in the format of `docs/communication_standards.md`.
 - **Navigation:** `launch/navigation.launch.py` with `config/nav2_params.yaml`. Nav2 for every robot in the scenario, each in its own namespace (`/robot1/navigate_to_pose`, ...).
@@ -69,12 +70,14 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 ```
 .
 ├── config/
-│   ├── scenario.yaml          # robots, switches, door rules, exit
+│   ├── scenario.yaml          # robots, switches, door rules, exit (the development maze)
+│   ├── mazes/                 # the test mazes E1-E4 (same format)
 │   ├── nav2_params.yaml       # Nav2 parameters for one robot
 │   └── tb3_bridge.yaml        # Gazebo <-> ROS 2 topics of one robot
 ├── docs/
 │   ├── communication_standards.md  # world-state and plan formats, naming
 │   ├── maze_overview.png      # screenshot of the maze
+│   ├── mazes/                 # top views of the test mazes (made by make_world.py --png)
 │   ├── gate_demo.gif          # demo animation (plays in this README)
 │   └── gate_demo.mp4          # full demo video
 ├── launch/
@@ -82,6 +85,7 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 │   └── spawn_robot.launch.py  # one TurtleBot3 and its bridge
 ├── scripts/
 │   ├── run.sh                 # start everything with one command
+│   ├── make_world.py          # scenario -> Gazebo world (SDF), with layout checks (+ --selftest)
 │   ├── switch_manager.py      # switch and door logic (+ --selftest)
 │   ├── world_state.py         # world state for the planners (+ --selftest, --demo)
 │   ├── executor.py            # /team/plan -> Nav2 goals (+ --selftest)
@@ -91,7 +95,8 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 │   └── test_helpers.sh        # test_a, test_b, setpose, drive_red, drive_blue, send_plan
 ├── smart_llm_planner/         # SMART-LLM planner (ROS 2 package, Gemini)
 ├── worlds/
-│   └── escape_maze.sdf        # the Gazebo world
+│   ├── escape_maze.sdf        # the development maze (hand-made)
+│   └── e1_basic.sdf ...       # the test mazes, generated from config/mazes/ (don't edit by hand)
 ├── CONTRIBUTING.md            # team Git workflow
 └── README.md
 ```
@@ -195,10 +200,11 @@ switch manager --/team/world_state--> planner --/team/plan--> executor --Nav2 go
 - **New task:** the old Nav2 goal is canceled at once, even if the new task is already done.
 - **Nav2 failures:** a failed goal is retried after 2 s, then 4 s. After 3 failures in a row the task is given up: its `task` goes back to `null` (status `ok`) and the planner replans.
 - **Safety:** a robot holding a switch does not leave it while another robot is in the opening of a door that would close without it, whatever the plan says; it takes its next task once the doorway is clear. Another switch counts as keeping the door open only if it is a latch that is on, or a hold switch whose robot keeps its `HOLD` task with nothing pending (so two holders told to leave at once can't both go).
-- **Geometry:** the executor drives the real robots, so it uses the true door and room geometry from `config/scenario.yaml`. The planners only see the world state.
+- **Geometry:** the executor drives the real robots, so it uses the true door and room geometry from the scenario. The planners only see the world state.
+- **Positions:** the executor decides with each robot's true pose from Gazebo, like the switch manager. Nav2 only has odometry, which is off after a bump or wheel slip, so each Nav2 goal is shifted into the robot's odometry frame and re-sent when that drift changes (the executor log says `odometry is off by ...`). A robot with a goal that truly doesn't move for 12 s (for example wedged against a wall, wheels slipping) counts as a Nav2 failure.
 
 **Navigation:** Nav2 runs once per robot, in the robot's namespace. There is no map server and no AMCL:
-- **Localization:** a fixed transform `map -> odom` (the robot's start pose) plus wheel odometry. The `map` frame is the Gazebo world frame.
+- **Localization:** a fixed transform `map -> odom` (the robot's start pose) plus wheel odometry. The `map` frame is the Gazebo world frame. The executor corrects its goals for odometry drift (see **Positions** above).
 - **Costmaps:** built from each robot's own LiDAR. Space nobody has scanned yet counts as free, so a path can lead into an unexplored room. A closed gate is seen and blocks the path; a lifted gate does not.
 
 **Planners:**
@@ -285,8 +291,9 @@ python3 scripts/switch_manager.py --selftest     # 18 checks; the last line is A
 ### Executor and planner self-tests (no ROS or Gazebo)
 
 ```bash
-python3 scripts/executor.py --selftest           # 43 checks: crossing, repeats, Nav2 failures, holder safety, exit spots
-python3 scripts/baseline_planner.py --selftest   # 16 checks: the handoff step by step, detours, latches, validation
+python3 scripts/executor.py --selftest           # 46 checks: crossing, repeats, Nav2 failures, holder safety, exit spots, drift
+python3 scripts/baseline_planner.py --selftest   # 17 checks: the handoff step by step, detours, latches, validation
+python3 scripts/make_world.py --selftest         # 11 checks: walls and door openings, layout checks of every test maze
 cd smart_llm_planner && python3 -m pytest -q test && cd ..   # SMART-LLM planner (no API key needed)
 python3 scripts/trial_logger.py --selftest       # 16 checks: the experiment metrics
 ```
@@ -351,6 +358,39 @@ show_mission                               # mission start / complete events (Ct
 
 Don't teleport robots (`setpose`, `reset_robots`, Gazebo's move tool) while Nav2 runs: odometry doesn't follow a teleport, so Nav2 would drive the robot to the wrong place.
 
+## Test mazes (E1–E4)
+
+The development maze above (`config/scenario.yaml`) is for building and debugging. The experiments use four separate test mazes, one per experiment of the proposal (Table 2). Each is a scenario file in `config/mazes/`; its Gazebo world is generated from it.
+
+| Maze | Robots | Puzzle | What it tests |
+|---|---|---|---|
+| `e1_basic` | red, blue | A blue latch and a red latch in different rooms open one `all_of` door to the exit room; the red latch is in a side room | Exploration and capability matching |
+| `e2_reallocation` | red, blue, red+blue | Hold-and-cross through D1; behind it the team finds a second door (D2) and two latches (S2 for D1, S3 for D2) | Changing assignments when new tasks appear |
+| `e3_disruption` | red, blue, red+blue | Two routes to the exit room: hold-and-cross (D3) or one latch (D4), each behind an open passage | Replanning after a disruption (the injection itself is not built yet) |
+| `e4_cooperation` | red, blue | The proposal's Figure 2: red holds S1 while blue crosses D1 and latches S2; rooms stacked north–south | Robots depending on one another |
+
+| | |
+|---|---|
+| ![E1](docs/mazes/e1_basic.png) | ![E2](docs/mazes/e2_reallocation.png) |
+| ![E3](docs/mazes/e3_disruption.png) | ![E4](docs/mazes/e4_cooperation.png) |
+
+Every test maze uses the Gazebo world name `escape_maze`, so `test_helpers.sh` works in all of them. Run one with `--scenario`:
+
+```bash
+./scripts/run.sh --planner conventional --scenario config/mazes/e1_basic.yaml
+./scripts/run_trials.sh --planner smart_llm -n 3 --scenario config/mazes/e2_reallocation.yaml
+```
+
+To change a test maze, edit its scenario file, then regenerate its world and top view:
+
+```bash
+python3 scripts/make_world.py --png docs/mazes config/mazes/e1_basic.yaml
+```
+
+`make_world.py` builds the floor, the walls (one wall where two rooms touch, an outer wall elsewhere), an opening per door (`doors[].width_m`, default 1.6 m; 2.0 m in the test mazes), a lift gate for every door that needs a switch (a door with `requires: []` is an open passage), the switch pads (a latch pad has a white center), the start markers and the exit. It refuses to write a world if the layout has a problem: overlapping rooms, a door that is not on the wall between its two rooms, a pad, start or exit too close to a wall, a doorway or another pad, or a hold pad less than 1.4 m from the wall of its door.
+
+When you design a maze, avoid bumps. Nav2 has only odometry: after a robot clips a door frame or another robot, its odometry is off (by up to 0.7 m in the first tests, and 5 m for a robot wedged in a corner). The executor corrects its goals for this, but bumps still cost time. Hence the wide doors, hold pads set back from their door (the holder then crosses nearly straight on), and start positions whose first paths don't cross.
+
 ## Experiments
 
 `run_trials.sh` runs N trials of one planner. Each trial is a fresh `run.sh --headless --planner <planner>` plus `scripts/trial_logger.py`, which records everything on the team topics and ends the trial at mission complete, at the time limit (600 s after the first plan), or if the mission never starts.
@@ -366,7 +406,7 @@ Each trial adds one row to `results/trials.csv` and writes `results/trials/<tria
 | Column | Meaning |
 |---|---|
 | `success`, `completion_time_s` | Every robot reached the exit within the time limit; time of the last robot's arrival after the first plan |
-| `total_distance_m` | Distance driven, summed over the robots (odometry) |
+| `total_distance_m` | Distance driven, summed over the robots (odometry; wheel slip after a bump counts too) |
 | `planning_calls`, `planning_time_mean_s`, `planning_time_total_s` | Wall-clock time per planning call, from `/team/planner_log` |
 | `plans_proposed`, `plans_invalid`, `invalid_plan_pct` | Plans rejected by the validator; for SMART-LLM every attempt (including the retry) is a proposed plan |
 | `planner_errors` | SMART-LLM calls that failed (API or network error) |
@@ -374,7 +414,15 @@ Each trial adds one row to `results/trials.csv` and writes `results/trials/<tria
 | `door_wait_robot_s` | Robot-seconds spent waiting at a closed door |
 | `end_reason` | `mission_complete`, `time_limit`, `never_started` (the stack did not come up; see `run.log`) or `interrupted` |
 
-The scenario in `config/scenario.yaml` is used for every trial; its `scenario.id` is written to the `scenario` column.
+`--scenario <file>` picks the maze (default `config/scenario.yaml`, the development maze); its `scenario.id` is written to the `scenario` column and is part of the trial id:
+
+```bash
+for maze in e1_basic e2_reallocation e3_disruption e4_cooperation; do
+  ./scripts/run_trials.sh --planner conventional -n 3 --scenario config/mazes/$maze.yaml
+done
+```
+
+Keep the computer awake during a batch (turn off automatic suspend and lid-close sleep). A suspend in the middle of a trial cuts the ROS network, and that trial is lost.
 
 ## Running each part manually
 
@@ -432,12 +480,13 @@ Edit `config/scenario.yaml`. No code changes are needed for:
 | Gate open height | `doors[].open_joint_position_m` (max 1.3, the joint limit in the SDF) |
 | Robot start positions | `robots[].start_pose` (used by `run.sh`) |
 
-If you move a switch or the exit in the scenario, move its marker in `worlds/escape_maze.sdf` to match.
+If you move a switch or the exit in the scenario, move its marker in `worlds/escape_maze.sdf` to match. The test mazes in `config/mazes/` don't need this: regenerate their worlds with `scripts/make_world.py` (see [Test mazes](#test-mazes-e1e4)).
 
 ## Troubleshooting
 
 | Symptom | Fix |
 |---|---|
+| Robots drive into walls or closed gates | Nav2's costmaps must subscribe to `/<robot>/scan` (set per robot in `launch/navigation.launch.py`). Check with `ros2 topic info /robot1/scan`: it needs subscribers |
 | Gazebo hangs at startup; logs show `Waited for 10s for a subscriber to [/gazebo/starting_world]` | Use the updated `run.sh`, or run `export GZ_IP=127.0.0.1` before `gz sim`. Use the same value in terminals running robot spawners, the manager and test commands |
 | `Errno::ESRCH` / `No such process` after repeated Ctrl+C | This can happen in Gazebo's shutdown handler when a process is already gone. Press Ctrl+C once and allow shutdown to finish; check earlier log messages for the startup failure |
 | Terminal A shows nothing after the first `world state:` line | Normal. It prints only when a switch, a door, the known rooms or the tasks change; move a robot onto a switch |

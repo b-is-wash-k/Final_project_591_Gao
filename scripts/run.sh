@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # run.sh: start the whole simulation with one command.
-#   1. Gazebo with worlds/escape_maze.sdf
-#   2. one TurtleBot3 per robot in config/scenario.yaml (robot1, robot2, ...), at its start_pose
+#   1. Gazebo with the scenario's world (config/scenario.yaml: worlds/escape_maze.sdf)
+#   2. one TurtleBot3 per robot in the scenario (robot1, robot2, ...), at its start_pose
 #   3. the switch manager, which also publishes the world state (/team/world_state)
 #   4. with --nav or --planner: Nav2 for every robot, and the executor (/team/plan -> Nav2 goals)
 #   5. with --planner: the planner that publishes /team/plan
@@ -13,6 +13,8 @@
 #   ./scripts/run.sh --planner smart_llm       # Nav2 + executor + the SMART-LLM planner (Gemini;
 #                                              #   needs: export GEMINI_API_KEY=<your key>)
 #   ./scripts/run.sh --nav                     # Nav2 + executor, no planner (send plans by hand)
+#   ./scripts/run.sh --scenario config/mazes/e1_basic.yaml   # another maze (default: config/scenario.yaml);
+#                                              #   its world file is scenario.world in that file
 # Options can be combined, e.g.  ./scripts/run.sh --headless --planner conventional
 # Ctrl+C stops everything this script started.
 # Logs: logs/run_<date>_<time>/  (gazebo.log, spawn_<robot>.log, switch_manager.log,
@@ -25,11 +27,10 @@ if [[ "${BASH_SOURCE[0]}" != "$0" ]]; then
   return 1
 fi
 
+CALLER_DIR=$PWD
 cd "$(dirname "$(readlink -f "$0")")/.." || exit 1   # the repository root
 
-WORLD_FILE=worlds/escape_maze.sdf
-WORLD_NAME=escape_maze                 # must match <world name="..."> in the SDF
-SCENARIO=config/scenario.yaml
+SCENARIO=config/scenario.yaml          # the maze: rooms, robots, switches, doors, exit, world file
 PY=/usr/bin/python3                    # system Python: has the Gazebo (gz) Python bindings
 
 GZ_ARGS=(-r); NAV=0; PLANNER=none
@@ -38,7 +39,8 @@ while [[ $# -gt 0 ]]; do
     --headless) GZ_ARGS=(-r -s --headless-rendering); shift ;;
     --nav) NAV=1; shift ;;
     --planner) PLANNER=${2:-}; shift 2 ;;
-    -h|--help) sed -n '2,20p' "$0"; exit 0 ;;
+    --scenario) SCENARIO=$(cd "$CALLER_DIR" && readlink -f -- "${2:-}"); shift 2 ;;
+    -h|--help) sed -n '2,22p' "$0"; exit 0 ;;
     *) echo "unknown option: $1 (see ./scripts/run.sh --help)"; exit 1 ;;
   esac
 done
@@ -49,6 +51,19 @@ case "$PLANNER" in
 esac
 
 say() { echo "[run] $*"; }
+
+# The world file (scenario.world, relative to the scenario file) and the Gazebo world name
+# (scenario.gz_world_name) come from the scenario, so it stays the single source of truth.
+[[ -f "$SCENARIO" ]] || { say "scenario file not found: $SCENARIO"; exit 1; }
+read -r WORLD_FILE WORLD_NAME < <($PY -c "
+import os, sys, yaml
+s = yaml.safe_load(open(sys.argv[1]))['scenario']
+print(os.path.relpath(os.path.join(os.path.dirname(sys.argv[1]), s['world'])), s['gz_world_name'])" "$SCENARIO")
+if [[ ! -f "$WORLD_FILE" ]]; then
+  say "world file '$WORLD_FILE' (scenario.world in $SCENARIO) not found. Make it with:"
+  say "    $PY scripts/make_world.py $SCENARIO"
+  exit 1
+fi
 
 # The SMART-LLM planner calls Gemini: check its key and library before starting anything.
 if [[ "$PLANNER" == smart_llm ]]; then
@@ -151,6 +166,7 @@ for line in "${ROBOT_LINES[@]}"; do ROBOTS+=("${line%% *}"); done
 [[ ${#ROBOTS[@]} -gt 0 ]] || { say "no robots found in $SCENARIO"; exit 1; }
 
 # 1. Gazebo
+say "scenario: $SCENARIO"
 say "Gazebo  ($WORLD_FILE ${GZ_ARGS[*]})"
 say "GZ_IP=$GZ_IP; logs: $LOG_DIR"
 start_bg "$LOG_DIR/gazebo.log" gz sim -v 3 "${GZ_ARGS[@]}" "$WORLD_FILE"
