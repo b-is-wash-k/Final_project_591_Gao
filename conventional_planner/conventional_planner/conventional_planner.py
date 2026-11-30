@@ -65,14 +65,6 @@ def _synthesize_tasks(data):
             add_task({"id": "EXIT", "type": "EXIT",
                       "target": exit_room_id if exit_room_id is not None else "UNKNOWN",
                       "needs_color": None, "enables": None, "depends": None})
-        unexplored = any(door.get("other_room") == "UNKNOWN"
-                         for door in room.get("doors", []))
-        if unexplored:
-            room_id = room.get("id")
-            if room_id is not None:
-                add_task({"id": f"EXPLORE:{room_id}", "type": "EXPLORE",
-                          "target": room_id, "needs_color": None,
-                          "enables": None, "depends": None})
 
     door_locations = {}
     for room in rooms:
@@ -82,7 +74,7 @@ def _synthesize_tasks(data):
                 door_locations.setdefault(door_id, []).append(room_door)
 
     for door_id, door in doors.items():
-        requirements = door.get("open_if", {})
+        requirements = door.get("open_if") or {}
         logic, required_switches = next(iter(requirements.items()), (None, []))
         required_switches = [switch_id for switch_id in required_switches
                              if switch_id in switches]
@@ -119,6 +111,12 @@ def _synthesize_tasks(data):
     return active_tasks, tasks
 
 
+def _switch_ids(door):
+    """Switch ids in a door's open_if (empty while it is null)."""
+    rule = door.get("open_if") or {}
+    return [switch_id for ids in rule.values() for switch_id in ids]
+
+
 def assign_tasks(input: str) -> str:
     """
     Assign a task to every robot according to proposal section 3.3.
@@ -137,13 +135,68 @@ def assign_tasks(input: str) -> str:
     output = {robot["id"]: "WAIT" for robot in robots if "id" in robot}
     operational = [robot for robot in robots if _robot_status_type(robot) == "ok"]
 
+    doors = {door["id"]: door for door in data.get("doors", [])
+             if isinstance(door, dict) and "id" in door}
+    switches = {switch["id"]: switch for switch in data.get("switches", [])
+                if isinstance(switch, dict) and "id" in switch}
+
+    def has_exit(robot):
+        return _task_cost(costs, robot["id"], "EXIT") is not None
+
+    def needs_door(door_id, robots):
+        """Some robot still has to get through door_id: it is crossing it now, or it
+        cannot reach the exit yet but can reach the door."""
+        cross_id = f"CROSS:{door_id}"
+        return any(robot.get("task") == cross_id
+                   or (not has_exit(robot) and _task_cost(costs, robot["id"], cross_id) is not None)
+                   for robot in robots)
+
     assigned_tasks = set()
     for robot in operational:
         current = robot.get("task")
         task = active_task_by_id.get(current)
-        if task and task.get("type") in {"HOLD", "CROSS"}:
-            output[robot["id"]] = current
-            assigned_tasks.add(current)
+        if not task or task.get("type") not in {"HOLD", "CROSS"}:
+            continue
+        if task["type"] == "HOLD":
+            others = [other for other in operational if other is not robot]
+            if not any(needs_door(door_id, others) for door_id, door in doors.items()
+                       if task["target"] in _switch_ids(door)):
+                continue
+        output[robot["id"]] = current
+        assigned_tasks.add(current)
+
+    # 3. Handoff: a robot that cannot reach the exit yet (for example the one holding the door
+    # open for the others) gets through when a free robot takes over another switch of that
+    # door (any_of). The executor makes it wait at the door until that switch is on.
+    if "EXIT" in active_task_by_id:
+        for robot in operational:
+            if has_exit(robot) or output[robot["id"]].startswith("CROSS:"):
+                continue
+            best = None
+            for door_id, door in doors.items():
+                cross_id = f"CROSS:{door_id}"
+                cross_cost = _task_cost(costs, robot["id"], cross_id)
+                rule = door.get("open_if") or {}
+                if cross_cost is None or "any_of" not in rule or cross_id in assigned_tasks:
+                    continue
+                for switch_id in rule["any_of"]:
+                    switch = switches.get(switch_id, {})
+                    task_id = ("HOLD:" if switch.get("mode") == "hold" else "ACTIVATE:") + switch_id
+                    if task_id not in active_task_by_id or task_id == output[robot["id"]]:
+                        continue
+                    for helper in operational:
+                        if helper is robot or output[helper["id"]] != "WAIT":
+                            continue
+                        help_cost = _task_cost(costs, helper["id"], task_id)
+                        if help_cost is None or not _can_do(helper, active_task_by_id[task_id]):
+                            continue
+                        option = (cross_cost + help_cost, robot["id"], helper["id"], cross_id, task_id)
+                        best = option if best is None else min(best, option)
+            if best is not None:
+                _, robot_id, helper_id, cross_id, task_id = best
+                assigned_tasks.discard(output[robot_id])
+                output[robot_id], output[helper_id] = cross_id, task_id
+                assigned_tasks.update({cross_id, task_id})
 
     if operational and not assigned_tasks and all(_task_cost(costs, robot["id"], "EXIT") is not None
                            for robot in operational):
@@ -152,10 +205,14 @@ def assign_tasks(input: str) -> str:
         return json.dumps(output)
 
     remaining = [robot for robot in operational if output[robot["id"]] == "WAIT"]
+    frontier = {door.get("id") for room in data.get("rooms", [])
+                for door in room.get("doors", []) if door.get("other_room") == "UNKNOWN"}
+    explore_ids = {f"CROSS:{door_id}" for door_id in frontier
+                   if doors.get(door_id, {}).get("open") and not _switch_ids(doors[door_id])}
     candidates = [
         task for task in tasks
         if isinstance(task, dict)
-        and task.get("type") in {"ACTIVATE", "EXPLORE"}
+        and (task.get("type") == "ACTIVATE" or task.get("id") in explore_ids)
         and task.get("id") not in assigned_tasks
     ]
 
@@ -170,7 +227,7 @@ def assign_tasks(input: str) -> str:
             if path_cost is None:
                 continue
             adjusted_cost = path_cost
-            if task.get("type") == "EXPLORE":
+            if task_id in explore_ids:
                 adjusted_cost -= EXPLORE_COST_BONUS
             current = robot.get("task")
             if current is not None and current != task_id:
@@ -219,7 +276,7 @@ def assign_tasks(input: str) -> str:
             break
         if holder is not None:
             choices = [(_task_cost(costs, robot["id"], cross_id), index, robot)
-                       for index, robot in enumerate(available)]
+                       for index, robot in enumerate(available) if not has_exit(robot)]
             choices = [choice for choice in choices if choice[0] is not None]
             if choices:
                 _, _, robot = min(choices)
@@ -242,7 +299,7 @@ def assign_tasks(input: str) -> str:
                 if hold_cost is None:
                     continue
                 for crosser_index, candidate_crosser in enumerate(available):
-                    if holder_index == crosser_index:
+                    if holder_index == crosser_index or has_exit(candidate_crosser):
                         continue
                     cross_cost = _task_cost(costs, candidate_crosser["id"], cross_id)
                     if cross_cost is not None:
