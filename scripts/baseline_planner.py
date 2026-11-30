@@ -24,8 +24,10 @@ Rules, applied to the world state each time it changes (costs alone don't count)
          (the handoff).
        - Nobody can open it: the robot stays free and may help another robot instead.
   3. If a robot is still stuck, one robot that could leave explores a door into an UNKNOWN
-     room for it. Robots that can reach the exit and that nobody needs go to EXIT; everyone
-     else WAITs.
+     room for it. A robot that still has nothing to do and can't reach the exit presses the
+     nearest latch it can reach (that may make a held door stay open), or else keeps holding
+     the switch it is on. Robots that can reach the exit and that nobody needs go to EXIT;
+     everyone else WAITs.
   4. Every plan is checked with the SMART-LLM planner's validator before it is sent (one task
      per robot, one robot per task except EXIT/WAIT, colors, reachable targets, every crossed
      door kept open by the plan). An invalid plan is not sent: the previous plan stays, if it
@@ -284,6 +286,19 @@ class Planner:
                     self.reason[rid] = f"explores for {', '.join(stuck)}"
                     break
 
+        # A robot that still has nothing to do and can't reach the exit presses the nearest latch
+        # it can reach (a latch only ever opens doors; it may make a held door stay open, so the
+        # robot on the other side can come through). Without one, a holder keeps holding.
+        for rid in sorted(r for r in self.robots if r not in self.assign and not self.can_do(r, "EXIT")):
+            latches = [t for t in self.tasks if t.startswith("ACTIVATE:") and self.can_do(rid, t)
+                       and t not in self.assign.values()]
+            if latches:
+                self.assign[rid] = min(latches, key=lambda t: (self.cost(rid, t), t))
+                self.reason[rid] = "presses a latch that may open a way"
+            elif rid in self.holding:
+                self.assign[rid] = f"HOLD:{self.holding[rid]}"
+                self.reason[rid] = "keeps holding (nothing better to do)"
+
         for rid in sorted(self.robots):
             if rid in self.assign:
                 continue
@@ -405,6 +420,28 @@ def selftest():
     check("D1 (cheapest, its switch not found) is skipped: red holds S1, blue crosses D2",
           W.build_world_state(sc3, {"1,1"}, near_d1, {"S1": False, "S9": False}, {"D1": False, "D2": False}),
           {"robot1": "HOLD:S1", "robot2": "CROSS:D2"})
+
+    print("nothing else to do: press a reachable latch, or keep holding (E2 after the first crossing):")
+    sc_e2 = {"rooms": [{"id": "1,1", "bounds": [-5.0, 0.0, 0.0, 4.0]}, {"id": "1,2", "bounds": [0.0, 0.0, 5.0, 4.0]},
+                       {"id": "2,2", "bounds": [0.0, -4.0, 5.0, 0.0]}],
+             "robots": [{"id": "robot1", "colors": ["red"]}, {"id": "robot2", "colors": ["blue"]},
+                        {"id": "robot3", "colors": ["red", "blue"]}],
+             "switches": [{"id": "S1", "color": "red", "mode": "hold", "pose": [-1.2, 0.9, 0.0]},
+                          {"id": "S2", "color": "blue", "mode": "latch", "pose": [2.2, 3.2, 0.0]},
+                          {"id": "S3", "color": "red", "mode": "latch", "pose": [4.1, 3.1, 0.0]}],
+             "doors": [{"id": "D1", "logic": "any_of", "requires": ["S1", "S2"], "pose": [0.0, 2.4, 0.0],
+                        "connects": ["1,1", "1,2"]},
+                       {"id": "D2", "logic": "any_of", "requires": ["S3"], "pose": [2.5, 0.0, 0.0],
+                        "connects": ["1,2", "2,2"]}],
+             "exit": {"id": "EXIT", "pose": [3.6, -2.6, 0.0]}}
+    # Blue crossed D1 while robot3 holds S1. The red latch S3 (for D2, to the unknown room) is out of
+    # blue's reach; blue latching S2 keeps D1 open, so a red robot can follow.
+    check("blue latches S2, robot3 keeps holding S1",
+          W.build_world_state(sc_e2, {"1,1", "1,2"}, {"robot1": (-4.0, 3.0), "robot2": (0.9, 2.4),
+                                                       "robot3": (-1.2, 0.9)},
+                              {"S1": True, "S2": False, "S3": False}, {"D1": True, "D2": False},
+                              {"robot3": {"task": "HOLD:S1"}}),
+          {"robot1": "WAIT", "robot2": "ACTIVATE:S2", "robot3": "HOLD:S1"})
 
     print("a helper is never sent to the switch the crossing robot holds:")
     sc_e4 = {**sc, "switches": [sc["switches"][0]],

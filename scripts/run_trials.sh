@@ -9,6 +9,9 @@
 # Usage (from anywhere; ROS 2 sourced, as for run.sh):
 #   ./scripts/run_trials.sh --planner conventional -n 3
 #   ./scripts/run_trials.sh --planner smart_llm -n 3 --time-limit 600 --gui
+#   ./scripts/run_trials.sh --planner conventional -n 3 --scenario config/mazes/e1_basic.yaml
+# --scenario picks the maze (default config/scenario.yaml); its scenario.id goes into the trial id
+# and the CSV's scenario column.
 # --planner smart_llm needs GEMINI_API_KEY; a .env file in the repository root is loaded if present.
 # Ctrl+C stops the current trial (its row is still written, end_reason "interrupted") and the run.
 
@@ -17,23 +20,28 @@ if [[ "${BASH_SOURCE[0]}" != "$0" ]]; then
   return 1
 fi
 
+CALLER_DIR=$PWD
 cd "$(dirname "$(readlink -f "$0")")/.." || exit 1   # the repository root
 
 PY=/usr/bin/python3
-PLANNER=""; N=1; LIMIT=600; RUN_ARGS=(--headless)
+PLANNER=""; N=1; LIMIT=600; RUN_ARGS=(--headless); SCENARIO=config/scenario.yaml
 while (($#)); do
   case "$1" in
     --planner) PLANNER=${2:-}; shift 2 ;;
     -n) N=${2:-}; shift 2 ;;
     --time-limit) LIMIT=${2:-}; shift 2 ;;
     --gui) RUN_ARGS=(); shift ;;
-    -h|--help) sed -n '2,13p' "$0"; exit 0 ;;
+    --scenario) SCENARIO=$(cd "$CALLER_DIR" && readlink -f -- "${2:-}"); shift 2 ;;
+    -h|--help) sed -n '2,16p' "$0"; exit 0 ;;
     *) echo "unknown option: $1 (see ./scripts/run_trials.sh --help)"; exit 1 ;;
   esac
 done
 [[ $PLANNER == conventional || $PLANNER == smart_llm ]] || { echo "--planner must be conventional or smart_llm"; exit 1; }
 [[ $N =~ ^[1-9][0-9]*$ ]] || { echo "-n must be a positive whole number"; exit 1; }
 [[ $LIMIT =~ ^[0-9]+([.][0-9]+)?$ ]] || { echo "--time-limit must be a number of seconds"; exit 1; }
+[[ -f $SCENARIO ]] || { echo "scenario file not found: $SCENARIO"; exit 1; }
+SCENARIO_ID=$($PY -c "import sys, yaml; print(yaml.safe_load(open(sys.argv[1]))['scenario']['id'])" "$SCENARIO") \
+  || { echo "no scenario.id in $SCENARIO"; exit 1; }
 
 if [[ -f .env ]]; then set -a; . ./.env; set +a; fi
 
@@ -51,15 +59,15 @@ trap 'STOP=1; say "stopping..."; stop_trial' INT TERM
 
 mkdir -p results/trials
 for ((i = 1; i <= N && !STOP; i++)); do
-  id="$(date +%Y%m%d_%H%M%S)_${PLANNER}_${i}"
+  id="$(date +%Y%m%d_%H%M%S)_${SCENARIO_ID}_${PLANNER}_${i}"
   dir="results/trials/$id"
   mkdir -p "$dir"
   say "trial $i/$N: $id (simulation log: $dir/run.log)"
 
-  ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" > "$dir/run.log" 2>&1 &
+  ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" --scenario "$SCENARIO" > "$dir/run.log" 2>&1 &
   RUN=$!
   $PY scripts/trial_logger.py --planner "$PLANNER" --trial-id "$id" --out-dir "$dir" \
-      --csv results/trials.csv --time-limit "$LIMIT" &
+      --csv results/trials.csv --time-limit "$LIMIT" --scenario "$SCENARIO" &
   LOGGER=$!
 
   wait -n "$RUN" "$LOGGER"

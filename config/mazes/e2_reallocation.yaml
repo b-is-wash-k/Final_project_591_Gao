@@ -1,0 +1,88 @@
+# E2 Reallocation (proposal, Table 2): three robots (red, blue, red+blue). A second door and
+# switch are discovered mid-run, so the assignments must change. Tests reallocation.
+#
+#      1,1 (start, S1 red hold)  D1  1,2 (S2 blue latch, S3 red latch)
+#                                       | D2
+#                                     2,2 (exit)
+#
+# D1 opens while S1 is held OR once S2 is latched (the hold-and-cross handoff). Behind D1 the team
+# finds S2, S3 and D2; D2 opens once S3 is latched. robot3 can press both colors.
+# The world file is generated from this file:  python3 scripts/make_world.py config/mazes/e2_reallocation.yaml
+# Same format as config/scenario.yaml (see the comments there).
+scenario:
+  id: e2_reallocation
+  world: ../../worlds/e2_reallocation.sdf
+  gz_world_name: escape_maze
+  on_pad_radius_m: 0.30
+  description: Hold-and-cross into a room where a second door and switch appear.
+
+mission:
+  goal: all_robots_reach_exit
+
+rooms:
+  - id: "1,1"
+    bounds: [-5.0, 0.0, 0.0, 4.0]
+  - id: "1,2"
+    bounds: [0.0, 0.0, 5.0, 4.0]
+  - id: "2,2"
+    bounds: [0.0, -4.0, 5.0, 0.0]
+
+robots:
+  - id: robot1
+    colors: [red]
+    start_pose: [-4.0, 3.0, 0.0]
+  - id: robot2
+    colors: [blue]
+    start_pose: [-4.0, 2.0, 0.0]
+  - id: robot3
+    colors: [red, blue]
+    start_pose: [-4.0, 1.0, 0.0]
+
+switches:
+  - id: S1
+    color: red
+    mode: hold
+    pose: [-1.6, 1.4, 0.0]
+  - id: S2
+    color: blue
+    mode: latch
+    pose: [2.2, 3.2, 0.0]
+  - id: S3
+    color: red
+    mode: latch
+    pose: [4.1, 3.1, 0.0]
+
+doors:
+  - id: D1
+    type: vertical_sliding_gate
+    logic: any_of
+    requires: [S1, S2]
+    pose: [0.0, 2.4, 0.0]
+    connects: ["1,1", "1,2"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+  - id: D2
+    type: vertical_sliding_gate
+    logic: any_of
+    requires: [S3]
+    pose: [2.5, 0.0, 0.0]
+    connects: ["1,2", "2,2"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+
+exit:
+  id: EXIT
+  pose: [3.6, -2.6, 0.0]
+
+initial_robot_knowledge:
+  robot_colors_known: true
+  switch_modes_known: true
+  maze_layout_known: false
+  object_locations_known: false
+  switch_door_mapping_known: false
+  reveal_locations_on_observation: true
+  reveal_switch_door_mapping_on_observation: true

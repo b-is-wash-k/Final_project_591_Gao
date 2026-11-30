@@ -1,0 +1,112 @@
+# E3 Disruption (proposal, Table 2): a maze with TWO routes to the exit room, so a blocked
+# corridor or a broken robot (at t = 60 s) can be recovered from. Three robots (red, blue, red+blue),
+# so any single robot can be replaced. Tests replanning after a disruption.
+#
+#      1,1 (start)          D1  1,2 (S1 red hold)
+#        | D2                     | D3
+#      2,1 (S2 blue latch)  D4  2,2 (S3 blue latch, exit)
+#
+# Route A: D1 (passage), then D3, which opens while S1 is held OR once S3 is latched (hold-and-cross).
+# Route B: D2 (passage), then D4, which opens once S2 is latched.
+# The disruption itself (closing D1/D2, or a robot breaking down) is not part of this file.
+# The world file is generated from this file:  python3 scripts/make_world.py config/mazes/e3_disruption.yaml
+# Same format as config/scenario.yaml (see the comments there).
+scenario:
+  id: e3_disruption
+  world: ../../worlds/e3_disruption.sdf
+  gz_world_name: escape_maze
+  on_pad_radius_m: 0.30
+  description: Two routes to the exit room (hold-and-cross or a latch), for disruption trials.
+
+mission:
+  goal: all_robots_reach_exit
+
+rooms:
+  - id: "1,1"
+    bounds: [-5.0, 0.0, 0.0, 4.0]
+  - id: "1,2"
+    bounds: [0.0, 0.0, 5.0, 4.0]
+  - id: "2,1"
+    bounds: [-5.0, -4.0, 0.0, 0.0]
+  - id: "2,2"
+    bounds: [0.0, -4.0, 5.0, 0.0]
+
+robots:
+  - id: robot1
+    colors: [red]
+    start_pose: [-4.0, 3.0, 0.0]
+  - id: robot2
+    colors: [blue]
+    start_pose: [-4.0, 2.0, 0.0]
+  - id: robot3
+    colors: [red, blue]
+    start_pose: [-4.0, 1.0, 0.0]
+
+switches:
+  - id: S1
+    color: red
+    mode: hold
+    pose: [3.7, 1.6, 0.0]
+  - id: S2
+    color: blue
+    mode: latch
+    pose: [-4.0, -3.0, 0.0]
+  - id: S3
+    color: blue
+    mode: latch
+    pose: [1.3, -3.1, 0.0]
+
+doors:
+  - id: D1
+    type: passage
+    logic: any_of
+    requires: []
+    pose: [0.0, 2.0, 0.0]
+    connects: ["1,1", "1,2"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+  - id: D2
+    type: passage
+    logic: any_of
+    requires: []
+    pose: [-2.5, 0.0, 0.0]
+    connects: ["1,1", "2,1"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+  - id: D3
+    type: vertical_sliding_gate
+    logic: any_of
+    requires: [S1, S3]
+    pose: [2.5, 0.0, 0.0]
+    connects: ["1,2", "2,2"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+  - id: D4
+    type: vertical_sliding_gate
+    logic: any_of
+    requires: [S2]
+    pose: [0.0, -2.0, 0.0]
+    connects: ["2,1", "2,2"]
+    open_while_requirement_true: true
+    closed_joint_position_m: 0.0
+    open_joint_position_m: 1.3
+    width_m: 2.0                   # opening in the wall (default 1.6 m)
+
+exit:
+  id: EXIT
+  pose: [3.8, -2.6, 0.0]
+
+initial_robot_knowledge:
+  robot_colors_known: true
+  switch_modes_known: true
+  maze_layout_known: false
+  object_locations_known: false
+  switch_door_mapping_known: false
+  reveal_locations_on_observation: true
+  reveal_switch_door_mapping_on_observation: true

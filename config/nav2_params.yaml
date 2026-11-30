@@ -1,9 +1,10 @@
 # Nav2 parameters for ONE robot. launch/navigation.launch.py loads this file once per
 # robot in config/scenario.yaml and puts it under the robot's namespace (robot1, robot2, ...).
 #
-# Localization: none. The simulator's wheel odometry is exact enough for these short runs, so
-# a fixed transform map -> odom (the robot's start pose) is published instead of AMCL. The
-# "map" frame is the Gazebo world frame, so goals use world coordinates.
+# Localization: none. A fixed transform map -> odom (the robot's start pose) is published instead
+# of AMCL, so Nav2 knows only wheel odometry, which is off after a bump or wheel slip. The executor
+# (scripts/executor.py) corrects for that: it sends each goal shifted by the robot's drift, measured
+# against Gazebo's true pose. The "map" frame is the Gazebo world frame.
 #
 # Map: none. Both costmaps are built from the robot's own laser scan only. Unseen space is
 # free, so a path may be planned through a room nobody has scanned yet. A closed gate is
@@ -81,7 +82,7 @@ local_costmap:
         plugin: nav2_costmap_2d::ObstacleLayer
         observation_sources: scan
         scan:
-          topic: scan
+          topic: scan                  # replaced per robot by /<robot>/scan (launch/navigation.launch.py)
           data_type: LaserScan
           marking: true
           clearing: true
@@ -111,7 +112,7 @@ global_costmap:
         plugin: nav2_costmap_2d::ObstacleLayer
         observation_sources: scan
         scan:
-          topic: scan
+          topic: scan                  # replaced per robot by /<robot>/scan (launch/navigation.launch.py)
           data_type: LaserScan
           marking: true
           clearing: true

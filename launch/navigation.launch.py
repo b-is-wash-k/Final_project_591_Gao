@@ -12,6 +12,7 @@ Each robot has its own TF tree on /<robot>/tf and /<robot>/tf_static. The Gazebo
 by launch/spawn_robot.launch.py already provides /<robot>/odom, /<robot>/scan, /<robot>/tf (odom ->
 base_footprint), /<robot>/joint_states and /<robot>/cmd_vel.
 """
+import copy
 import math
 import shutil
 import tempfile
@@ -70,7 +71,14 @@ def setup(context):
         rid = robot["id"]
         x, y, yaw = (list(robot["start_pose"]) + [0.0, 0.0, 0.0])[:3]
         robot_params = out_dir / f"{rid}_nav2.yaml"
-        robot_params.write_text(yaml.safe_dump({rid: params}))   # parameters under the namespace
+        rp = copy.deepcopy(params)
+        # The costmaps' scan topic must be absolute: a relative "scan" resolves inside the costmap's
+        # own namespace (/<robot>/global_costmap/scan), which nobody publishes, and the costmaps stay
+        # empty (Nav2 then plans straight through walls and closed gates).
+        for costmap in ("local_costmap", "global_costmap"):
+            layer = rp[costmap][costmap]["ros__parameters"]["obstacle_layer"]
+            layer[layer["observation_sources"]]["topic"] = f"/{rid}/scan"
+        robot_params.write_text(yaml.safe_dump({rid: rp}))   # parameters under the namespace
 
         actions += [
             Node(package="robot_state_publisher", executable="robot_state_publisher", namespace=rid,
