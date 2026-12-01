@@ -1,6 +1,6 @@
 smart_llm_planner:
   ros__parameters:
-    model: gemini-2.5-flash
+    model: gemini-3.8-flash
     # Prefer:  export GEMINI_API_KEY=<your key>   (the environment variable wins over this value).
     # Do not commit a real key.
     api_key: YOUR_GEMINI_API_KEY_HERE
