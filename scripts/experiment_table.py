@@ -4,7 +4,8 @@
     Maze | Planner | Trial | Success (Y/N) | Speed (s) | Total Distance (m) | Planning Time (s) |
     Invalid Plans (%) | Idle time (s) | Trial Done?
 
-Maze 1-4 = config/mazes/e1_basic, e2_reallocation, e3_disruption, e4_cooperation.
+Maze 1-5 = config/mazes/e1_basic, e2_reallocation, e3_disruption, e4_cooperation,
+e5_multiroute (Andrea's eight-room maze).
 Planner LLM = smart_llm, Conventional = conventional. 3 trials each, LLM first (the run order of
 scripts/run_experiment_plan.sh).
   - A trial is DONE when it ended with mission_complete or time_limit (a failed trial is kept, as
@@ -30,7 +31,7 @@ import sys
 from pathlib import Path
 
 MAZES = [("Maze 1", "e1_basic"), ("Maze 2", "e2_reallocation"), ("Maze 3", "e3_disruption"),
-         ("Maze 4", "e4_cooperation")]
+         ("Maze 4", "e4_cooperation"), ("Maze 5", "e5_multiroute")]
 PLANNERS = [("LLM", "smart_llm"), ("Conventional", "conventional")]
 TRIALS = 3
 DONE = {"mission_complete", "time_limit"}
@@ -203,8 +204,8 @@ def selftest():
     check("trial 3 not run yet", (t[2][0]["Success (Y/N)"], t[2][0]["Trial Done?"]), ("", "FALSE"))
     check("conventional rows come after the LLM rows", (t[3][0]["Planner"], t[3][0]["Planning Time (s)"]),
           ("Conventional", "0.0001"))
-    check("24 rows, Maze 4 Conventional last", (len(t), t[-1][0]["Maze"], t[-1][0]["Planner"]),
-          (24, "Maze 4", "Conventional"))
+    check("30 rows, Maze 5 Conventional last", (len(t), t[-1][0]["Maze"], t[-1][0]["Planner"]),
+          (30, "Maze 5", "Conventional"))
     check("count of done trials", len(done_trials(rows, "e1_basic", "smart_llm")), 2)
     check("summary: success 1/2, API errors 9", summary_rows(rows)[0][2:3] + summary_rows(rows)[0][-1:], ["1/2", "9"])
     import tempfile
