@@ -393,7 +393,10 @@ When you design a maze, avoid bumps. Nav2 has only odometry: after a robot clips
 
 ## Experiments
 
-`run_trials.sh` runs N trials of one planner. Each trial is a fresh `run.sh --headless --planner <planner>` plus `scripts/trial_logger.py`, which records everything on the team topics and ends the trial at mission complete, at the time limit (600 s after the first plan), or if the mission never starts.
+`run_trials.sh` runs N trials of one planner. Each trial is a fresh `run.sh --headless` (simulation, Nav2, executor), the planner, and `scripts/trial_logger.py`, which records everything on the team topics and ends the trial at mission complete, at the time limit (600 s after the first plan), or if the mission never starts.
+
+- **`--planner conventional`:** the team's conventional planner, `conventional_planner/` (William's package, run from the source folder, no colcon build needed). `run_trials.sh` starts it once the executor is up and writes its output to `results/trials/<trial id>/planner.log`. Note: `run.sh --planner conventional` still runs the baseline planner `scripts/baseline_planner.py`; the trials don't use it.
+- **`--planner smart_llm`:** the SMART-LLM planner, started by `run.sh --planner smart_llm`.
 
 ```bash
 ./scripts/run_trials.sh --planner conventional -n 3
@@ -407,8 +410,8 @@ Each trial adds one row to `results/trials.csv` and writes `results/trials/<tria
 |---|---|
 | `success`, `completion_time_s` | Every robot reached the exit within the time limit; time of the last robot's arrival after the first plan |
 | `total_distance_m` | Distance driven, summed over the robots (odometry; wheel slip after a bump counts too) |
-| `planning_calls`, `planning_time_mean_s`, `planning_time_total_s` | Wall-clock time per planning call, from `/team/planner_log` |
-| `plans_proposed`, `plans_invalid`, `invalid_plan_pct` | Plans rejected by the validator; for SMART-LLM every attempt (including the retry) is a proposed plan |
+| `planning_calls`, `planning_time_mean_s`, `planning_time_total_s` | Wall-clock time per planning call, from `/team/planner_log` (empty for `conventional`: its node does not publish there yet) |
+| `plans_proposed`, `plans_invalid`, `invalid_plan_pct` | Plans rejected by the validator; for SMART-LLM every attempt (including the retry) is a proposed plan (empty for `conventional`, as above) |
 | `planner_errors` | SMART-LLM calls that failed (API or network error) |
 | `idle_time_robot_s` | Robot-seconds without a task (`null` or `WAIT`) after the first plan, not counting robots already at the exit |
 | `door_wait_robot_s` | Robot-seconds spent waiting at a closed door |
