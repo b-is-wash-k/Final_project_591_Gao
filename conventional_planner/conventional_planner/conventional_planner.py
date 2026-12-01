@@ -143,6 +143,16 @@ def assign_tasks(input: str) -> str:
     def has_exit(robot):
         return _task_cost(costs, robot["id"], "EXIT") is not None
 
+    robot_room = {robot_id: room.get("id") for room in data.get("rooms", [])
+                  for robot_id in room.get("robots", [])}
+    switch_room = {switch_id: room.get("id") for room in data.get("rooms", [])
+                   for switch_id in room.get("switches", [])}
+
+    def same_side(robot, hold_task):
+        """True if the robot is in the room of the switch to hold: the holder opens the door for
+        the robots on its own side. A robot on the far side would only cross back."""
+        return robot_room.get(robot["id"]) == switch_room.get(hold_task.get("target"))
+
     def needs_door(door_id, robots):
         """Some robot still has to get through door_id: it is crossing it now, or it
         cannot reach the exit yet but can reach the door."""
@@ -276,7 +286,7 @@ def assign_tasks(input: str) -> str:
             break
         if holder is not None:
             choices = [(_task_cost(costs, robot["id"], cross_id), index, robot)
-                       for index, robot in enumerate(available) if not has_exit(robot)]
+                       for index, robot in enumerate(available) if not has_exit(robot) and same_side(robot, hold_task)]
             choices = [choice for choice in choices if choice[0] is not None]
             if choices:
                 _, _, robot = min(choices)
@@ -299,7 +309,8 @@ def assign_tasks(input: str) -> str:
                 if hold_cost is None:
                     continue
                 for crosser_index, candidate_crosser in enumerate(available):
-                    if holder_index == crosser_index or has_exit(candidate_crosser):
+                    if holder_index == crosser_index or has_exit(candidate_crosser) \
+                            or not same_side(candidate_crosser, hold_task):
                         continue
                     cross_cost = _task_cost(costs, candidate_crosser["id"], cross_id)
                     if cross_cost is not None:
