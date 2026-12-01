@@ -12,3 +12,5 @@
 [parameter_bridge-1] [INFO] [1796152133.608327899] [robot2.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot2/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
 [parameter_bridge-1] [INFO] [1796152133.608968925] [robot2.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot2/cmd_vel (gz.msgs.Twist)] (Lazy 0)
 [parameter_bridge-1] [INFO] [1796152155.558086858] [robot2.ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-1] [INFO] [1796153094.804816626] [rclcpp]: signal_handler(signum=15)
+[INFO] [parameter_bridge-1]: process has finished cleanly [pid 419961]

@@ -217,8 +217,11 @@ def assign_tasks(input: str) -> str:
     remaining = [robot for robot in operational if output[robot["id"]] == "WAIT"]
     frontier = {door.get("id") for room in data.get("rooms", [])
                 for door in room.get("doors", []) if door.get("other_room") == "UNKNOWN"}
+    # Explore through a door into an UNKNOWN room once it stays open without a holder (no switch,
+    # or latches keep it open): the world state then lists no "depends" for its CROSS task.
+    cross_depends = {task.get("id"): task.get("depends") for task in tasks if isinstance(task, dict)}
     explore_ids = {f"CROSS:{door_id}" for door_id in frontier
-                   if doors.get(door_id, {}).get("open") and not _switch_ids(doors[door_id])}
+                   if doors.get(door_id, {}).get("open") and not cross_depends.get(f"CROSS:{door_id}")}
     candidates = [
         task for task in tasks
         if isinstance(task, dict)
