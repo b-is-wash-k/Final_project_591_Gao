@@ -1,0 +1,39 @@
+[INFO] [1796152141.605700281] [conventional_planner]: conventional planner up; waiting for /team/world_state; periodic replanning every 20 s
+[INFO] [1796152142.714079779] [conventional_planner]: planning; triggers: ['initial world state']
+[INFO] [1796152142.714863327] [conventional_planner]: published plan: {'robot1': 'CROSS:D1', 'robot2': 'WAIT'}
+[INFO] [1796152155.347665527] [conventional_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D2', 'found door D3', 'found task ACTIVATE:S1', 'found task CROSS:D2', 'found task CROSS:D3']
+[INFO] [1796152155.348948738] [conventional_planner]: published plan: {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D3'}
+[INFO] [1796152158.184310531] [conventional_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[INFO] [1796152158.185412552] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D3'}
+[INFO] [1796152178.028222413] [conventional_planner]: planning; triggers: ['found room 2,2', 'found switch S2', 'found task ACTIVATE:S2']
+[INFO] [1796152178.029077863] [conventional_planner]: published plan: {'robot1': 'ACTIVATE:S2', 'robot2': 'CROSS:D3'}
+[INFO] [1796152180.963857803] [conventional_planner]: planning; triggers: ['robot2 finished CROSS:D3']
+[INFO] [1796152180.965059831] [conventional_planner]: published plan: {'robot1': 'ACTIVATE:S2', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796152198.402998843] [conventional_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True']
+[INFO] [1796152198.403944666] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796152198.504732963] [conventional_planner]: planning; triggers: ['robot1 finished ACTIVATE:S2']
+[INFO] [1796152198.505939856] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796152200.228596042] [conventional_planner]: planning; triggers: ['task ACTIVATE:S1 removed', 'switch S1 active -> True', 'door D2 open -> True']
+[INFO] [1796152200.229619942] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152200.330180545] [conventional_planner]: planning; triggers: ['robot2 finished ACTIVATE:S1']
+[INFO] [1796152200.331106479] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152220.592154099] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152220.593286474] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152241.591661204] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152241.592579834] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152262.591863378] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152262.592852689] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152283.591848911] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152283.592900734] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152304.591710388] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152304.592589188] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152325.592063611] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152325.593048034] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152346.591758685] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152346.592819779] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152367.591645036] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152367.592477439] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152388.591859808] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152388.592938552] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
+[INFO] [1796152409.592086580] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796152409.594887348] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'WAIT'}
