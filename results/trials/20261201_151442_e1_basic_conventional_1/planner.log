@@ -1,0 +1,49 @@
+[INFO] [1796156101.425140826] [conventional_planner]: conventional planner up; waiting for /team/world_state; periodic replanning every 20 s
+[INFO] [1796156102.628736974] [conventional_planner]: planning; triggers: ['initial world state']
+[INFO] [1796156102.629553565] [conventional_planner]: published plan: {'robot1': 'CROSS:D1', 'robot2': 'WAIT'}
+[INFO] [1796156115.880751497] [conventional_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D2', 'found door D3', 'found task ACTIVATE:S1', 'found task CROSS:D2', 'found task CROSS:D3']
+[INFO] [1796156115.881715821] [conventional_planner]: published plan: {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D3'}
+[INFO] [1796156118.815471593] [conventional_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[INFO] [1796156118.816891797] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D3'}
+[INFO] [1796156138.885787118] [conventional_planner]: planning; triggers: ['found room 2,2', 'found switch S2', 'found task ACTIVATE:S2']
+[INFO] [1796156138.887253141] [conventional_planner]: published plan: {'robot1': 'ACTIVATE:S2', 'robot2': 'CROSS:D3'}
+[INFO] [1796156142.027572414] [conventional_planner]: planning; triggers: ['robot2 finished CROSS:D3']
+[INFO] [1796156142.028489672] [conventional_planner]: published plan: {'robot1': 'ACTIVATE:S2', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796156159.666469191] [conventional_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True']
+[INFO] [1796156159.667395207] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796156159.766380463] [conventional_planner]: planning; triggers: ['robot1 finished ACTIVATE:S2']
+[INFO] [1796156159.767293868] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S1'}
+[INFO] [1796156161.580237133] [conventional_planner]: planning; triggers: ['task ACTIVATE:S1 removed', 'switch S1 active -> True', 'door D2 open -> True']
+[INFO] [1796156161.580780682] [conventional_planner]: published plan: {'robot1': 'CROSS:D2', 'robot2': 'WAIT'}
+[INFO] [1796156161.681648902] [conventional_planner]: planning; triggers: ['robot2 finished ACTIVATE:S1']
+[INFO] [1796156161.682151364] [conventional_planner]: published plan: {'robot1': 'CROSS:D2', 'robot2': 'WAIT'}
+[INFO] [1796156182.411800068] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796156182.412743670] [conventional_planner]: published plan: {'robot1': 'CROSS:D2', 'robot2': 'WAIT'}
+[INFO] [1796156184.561946020] [conventional_planner]: planning; triggers: ['found room 1,3', 'found task EXIT']
+[INFO] [1796156184.562918211] [conventional_planner]: published plan: {'robot1': 'CROSS:D2', 'robot2': 'WAIT'}
+[INFO] [1796156187.395544686] [conventional_planner]: planning; triggers: ['robot1 finished CROSS:D2']
+[INFO] [1796156187.396701747] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[INFO] [1796156192.854925683] [conventional_planner]: planning; triggers: ['robot1 finished EXIT']
+[INFO] [1796156192.855839506] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[INFO] [1796156203.672332083] [conventional_planner]: planning; triggers: ['robot2 finished EXIT']
+[INFO] [1796156203.673065464] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/conventional_planner/conventional_planner/conventional_planner_node.py", line 138, in <module>
+    main()
+  File "/home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/conventional_planner/conventional_planner/conventional_planner_node.py", line 128, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 845, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 829, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 799, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 707, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

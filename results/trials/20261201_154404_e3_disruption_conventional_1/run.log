@@ -1,0 +1,160 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e3_disruption.yaml
+[run] Gazebo  (worlds/e3_disruption.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_154404
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_154404/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.29s] door D1 -> OPEN
+[   0.29s] door D2 -> OPEN
+[   0.29s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D2']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.08s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.77s] mission: {"event": "mission_started", "time": 1796157862.6044505, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D2"}}
+[executor] [   2.77s] robot2: new task CROSS:D1
+[executor] [   2.77s] robot3: new task CROSS:D2
+[  15.45s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4']
+[executor] [  15.68s] robot3: CROSS:D2 done
+[executor] [  15.74s] robot3: new task ACTIVATE:S2
+[  27.42s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  26.88s] robot2: CROSS:D1 done
+[executor] [  26.90s] robot1: new task HOLD:S1
+[executor] [  26.90s] robot2: new task CROSS:D3
+[  33.11s] switch S2 (blue latch) -> ON
+[  33.11s] door D4 -> OPEN
+[  33.11s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  29.53s] robot3: new task CROSS:D4 (was ACTIVATE:S2)
+[executor] [  37.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  37.55s] robot2: WAIT (stops CROSS:D3)
+[executor] [  37.76s] robot2: new task CROSS:D3
+[executor] [  37.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  37.96s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.17s] robot2: new task CROSS:D3
+[executor] [  38.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  38.37s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.57s] robot2: new task CROSS:D3
+[executor] [  38.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  38.77s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.98s] robot2: new task CROSS:D3
+[executor] [  39.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.18s] robot2: WAIT (stops CROSS:D3)
+[executor] [  39.38s] robot2: new task CROSS:D3
+[executor] [  39.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.59s] robot2: WAIT (stops CROSS:D3)
+[executor] [  39.79s] robot2: new task CROSS:D3
+[executor] [  39.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.99s] robot2: WAIT (stops CROSS:D3)
+[executor] [  40.20s] robot2: new task CROSS:D3
+[executor] [  40.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  40.40s] robot2: WAIT (stops CROSS:D3)
+[executor] [  40.60s] robot2: new task CROSS:D3
+[executor] [  40.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  40.81s] robot2: WAIT (stops CROSS:D3)
+[executor] [  41.01s] robot2: new task CROSS:D3
+[executor] [  41.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  41.21s] robot2: WAIT (stops CROSS:D3)
+[executor] [  41.42s] robot2: new task CROSS:D3
+[executor] [  41.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  41.62s] robot2: WAIT (stops CROSS:D3)
+[executor] [  41.83s] robot2: new task CROSS:D3
+[executor] [  41.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  42.03s] robot2: WAIT (stops CROSS:D3)
+[executor] [  42.24s] robot2: new task CROSS:D3
+[executor] [  42.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  42.44s] robot2: WAIT (stops CROSS:D3)
+[executor] [  42.65s] robot2: new task CROSS:D3
+[executor] [  42.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  42.85s] robot2: WAIT (stops CROSS:D3)
+[executor] [  43.05s] robot2: new task CROSS:D3
+[executor] [  43.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  43.26s] robot2: WAIT (stops CROSS:D3)
+[executor] [  43.46s] robot2: new task CROSS:D3
+[executor] [  43.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  43.66s] robot2: WAIT (stops CROSS:D3)
+[executor] [  43.86s] robot2: new task CROSS:D3
+[executor] [  43.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  44.07s] robot2: WAIT (stops CROSS:D3)
+[executor] [  44.27s] robot2: new task CROSS:D3
+[executor] [  44.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  44.47s] robot2: WAIT (stops CROSS:D3)
+[executor] [  44.68s] robot2: new task CROSS:D3
+[executor] [  44.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  44.88s] robot2: WAIT (stops CROSS:D3)
+[executor] [  45.08s] robot2: new task CROSS:D3
+[executor] [  45.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  45.29s] robot2: WAIT (stops CROSS:D3)
+[executor] [  45.49s] robot2: new task CROSS:D3
+[executor] [  45.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  45.69s] robot2: WAIT (stops CROSS:D3)
+[executor] [  45.89s] robot2: new task CROSS:D3
+[executor] [  46.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  46.10s] robot2: WAIT (stops CROSS:D3)
+[executor] [  46.30s] robot2: new task CROSS:D3
+[executor] [  46.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  46.50s] robot2: WAIT (stops CROSS:D3)
+[executor] [  46.71s] robot2: new task CROSS:D3
+[executor] [  46.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  46.91s] robot2: WAIT (stops CROSS:D3)
+[executor] [  47.12s] robot2: new task CROSS:D3
+[executor] [  47.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  47.32s] robot2: WAIT (stops CROSS:D3)
+[executor] [  47.52s] robot2: new task CROSS:D3
+[executor] [  47.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  47.72s] robot2: WAIT (stops CROSS:D3)
+[executor] [  47.93s] robot2: new task CROSS:D3
+[executor] [  48.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  48.13s] robot2: WAIT (stops CROSS:D3)
+[executor] [  48.33s] robot2: new task CROSS:D3
+[executor] [  48.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  48.54s] robot2: WAIT (stops CROSS:D3)
+[executor] [  48.74s] robot2: new task CROSS:D3
+[executor] [  48.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  48.94s] robot2: WAIT (stops CROSS:D3)
+[executor] [  49.14s] robot2: new task CROSS:D3
+[executor] [  49.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  49.35s] robot2: WAIT (stops CROSS:D3)
+[executor] [  49.55s] robot2: new task CROSS:D3
+[executor] [  49.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  49.75s] robot2: WAIT (stops CROSS:D3)
+[executor] [  49.96s] robot2: new task CROSS:D3
+[executor] [  50.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  50.16s] robot2: WAIT (stops CROSS:D3)
+[executor] [  50.36s] robot2: new task CROSS:D3
+[executor] [  50.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  50.57s] robot2: WAIT (stops CROSS:D3)
+[executor] [  50.77s] robot2: new task CROSS:D3
+[executor] [  50.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  50.97s] robot2: WAIT (stops CROSS:D3)
+[executor] [  51.18s] robot2: new task CROSS:D3
+[executor] [  51.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  51.38s] robot2: WAIT (stops CROSS:D3)
+[executor] [  51.58s] robot2: new task CROSS:D3
+[executor] [  51.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  51.79s] robot2: WAIT (stops CROSS:D3)
+[executor] [  51.99s] robot2: new task CROSS:D3
+[executor] [  52.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  52.19s] robot2: WAIT (stops CROSS:D3)
+[executor] [  52.40s] robot2: new task CROSS:D3
+[executor] [  52.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  56.17s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'EXIT']
+[executor] [  52.60s] robot1: WAIT (stops HOLD:S1)
+[executor] [  52.60s] robot2: WAIT (stops CROSS:D3)
+[executor] [  52.80s] robot2: new task ACTIVATE:S3
+[executor] [  55.88s] robot3: CROSS:D4 done
+[executor] [  55.96s] robot1: new task EXIT
+[executor] [  55.96s] robot2: new task EXIT (was ACTIVATE:S3)
+[executor] [  55.96s] robot3: new task EXIT
+[executor] [  69.28s] robot3: EXIT done
+[executor] [ 115.08s] robot2: EXIT done
+[executor] [ 117.88s] robot1: EXIT done
+[executor] [ 117.88s] all robots are at the exit
+[executor] [ 117.88s] mission: {"event": "mission_complete", "time": 1796157977.7103348, "t_since_first_plan": 115.11, "exit_times": {"robot1": 115.11, "robot2": 112.31, "robot3": 66.51}}
+
+[run] stopping everything this script started...
+[run] stopped. Logs are in logs/run_20261201_154404

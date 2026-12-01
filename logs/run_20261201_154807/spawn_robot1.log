@@ -1,0 +1,20 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-15-48-16-374486-air-lab-ncsu-XPS-16-9640-468976
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [469018]
+[INFO] [parameter_bridge-2]: process started with pid [469019]
+[INFO] [create-3]: process started with pid [469020]
+[create-3] [INFO] [1796158096.591946510] [robot1.ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-2] [INFO] [1796158096.601408451] [clock_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[create-3] [INFO] [1796158096.893514049] [robot1.ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 469020]
+[parameter_bridge-1] [INFO] [1796158097.572697121] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158097.575212975] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158097.576053032] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158097.576790394] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158097.577169596] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158097.577457750] [robot1.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796158129.029777967] [robot1.ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-1] [INFO] [1796158361.710155825] [rclcpp]: signal_handler(signum=15)
+[parameter_bridge-2] [INFO] [1796158361.710200071] [rclcpp]: signal_handler(signum=15)
+[INFO] [parameter_bridge-1]: process has finished cleanly [pid 469018]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 469019]

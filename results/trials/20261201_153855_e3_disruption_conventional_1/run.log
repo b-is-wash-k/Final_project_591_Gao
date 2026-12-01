@@ -1,0 +1,32 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e3_disruption.yaml
+[run] Gazebo  (worlds/e3_disruption.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_153855
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_153855/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.26s] door D1 -> OPEN
+[   0.26s] door D2 -> OPEN
+[   0.26s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D2']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.14s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.42s] mission: {"event": "mission_started", "time": 1796157554.0515277, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D2"}}
+[executor] [   2.43s] robot2: new task CROSS:D1
+[executor] [   2.43s] robot3: new task CROSS:D2
+[  15.66s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4']
+[executor] [  15.14s] robot3: CROSS:D2 done
+[executor] [  15.19s] robot3: new task ACTIVATE:S2
+[  26.40s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  25.34s] robot2: CROSS:D1 done
+[executor] [  25.42s] robot1: new task HOLD:S1
+[executor] [  25.42s] robot2: new task CROSS:D3
+[  31.67s] switch S2 (blue latch) -> ON
+[  31.67s] door D4 -> OPEN
+[  31.68s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  27.76s] robot3: new task CROSS:D4 (was ACTIVATE:S2)

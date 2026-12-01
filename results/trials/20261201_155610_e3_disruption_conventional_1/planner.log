@@ -1,0 +1,225 @@
+[INFO] [1796158588.673704727] [conventional_planner]: conventional planner up; waiting for /team/world_state; periodic replanning every 20 s
+[INFO] [1796158589.184082564] [conventional_planner]: planning; triggers: ['initial world state']
+[INFO] [1796158589.185510712] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'CROSS:D2'}
+[INFO] [1796158600.053394941] [conventional_planner]: planning; triggers: ['found room 2,1', 'found switch S2', 'found door D4', 'found task ACTIVATE:S2', 'found task CROSS:D4']
+[INFO] [1796158600.054500383] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'CROSS:D2'}
+[INFO] [1796158603.700092168] [conventional_planner]: planning; triggers: ['robot3 finished CROSS:D2']
+[INFO] [1796158603.700943836] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796158611.504685821] [conventional_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D3', 'found task CROSS:D3', 'found task HOLD:S1']
+[INFO] [1796158611.506267468] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796158614.651537003] [conventional_planner]: planning; triggers: ['robot2 finished CROSS:D1']
+[INFO] [1796158614.652545746] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796158617.389218843] [conventional_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True', 'door D4 open -> True']
+[INFO] [1796158617.390399488] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158625.307625376] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158625.308840701] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158625.511302587] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158625.512692733] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158625.713602920] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158625.714715213] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158625.916433448] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158625.917767033] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158626.119771884] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158626.121222499] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158626.322605734] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158626.323546813] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158626.525826583] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158626.527274800] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158626.728690175] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158626.729940373] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158626.931708091] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158626.933081652] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158627.135150724] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158627.136373393] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158627.337601947] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158627.338751047] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158627.541367620] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158627.542578738] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158627.744498158] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158627.745747283] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158627.947159985] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158627.948347645] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158628.150055775] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158628.151317884] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158628.352662276] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158628.353968795] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158628.555792197] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158628.557023830] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158628.759193565] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158628.760252669] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158628.961816235] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158628.963137890] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158629.163729930] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158629.164825908] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158629.367157035] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158629.368237953] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158629.570397774] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158629.571479786] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158629.773972304] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158629.775033265] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158629.976762671] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158629.977773124] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158630.183463519] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158630.185508869] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158630.385772114] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158630.386989486] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158630.588216769] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158630.589270400] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158630.791458679] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158630.792910523] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158630.995200382] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158630.996317779] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158631.198051975] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158631.199356705] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158631.400581749] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158631.401624381] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158631.604095598] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158631.605470187] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158631.807184358] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158631.808200414] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158632.010868016] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158632.011950063] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158632.213436821] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158632.214565055] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158632.415773142] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158632.416780841] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158632.618354791] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158632.619667222] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158632.820670904] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158632.821845400] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158633.022989173] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158633.024107988] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158633.227095398] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158633.229892123] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158633.429671083] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158633.431767471] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158633.633206119] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158633.634627636] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158633.836223401] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158633.837452739] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158634.039706615] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158634.040746602] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158634.243376908] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158634.244759535] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158634.447358194] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158634.448658851] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158634.650331926] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158634.651620527] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158634.853723281] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158634.855054057] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158635.056914326] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158635.057908237] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158635.260242265] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158635.261360629] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158635.463333603] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158635.468272900] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158635.665817986] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158635.667232384] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158635.868024335] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158635.869296219] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158636.071415913] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158636.072958365] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158636.274372707] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158636.275429808] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158636.477771892] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158636.478892505] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158636.682261677] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158636.684229081] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158636.885363368] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158636.886423172] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158637.088536204] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158637.090245433] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158637.290467401] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158637.291400760] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158637.493926524] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158637.495113950] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158637.697062437] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158637.698389577] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158637.901756713] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158637.903268566] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158638.104883400] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158638.106123436] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158638.307487257] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158638.308484547] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158638.510762459] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158638.512087964] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158638.713663426] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158638.715029566] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158638.916275575] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158638.917336092] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158639.119742169] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158639.120700299] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158639.322618534] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158639.323595676] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158639.526137172] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158639.527158217] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158639.729716917] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158639.730560265] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158639.933712075] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158639.935069251] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158640.135647262] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158640.136588319] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158640.339046298] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158640.340183069] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158640.541724872] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158640.543177549] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158640.744722992] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158640.745656344] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158640.947328595] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158640.948870886] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158641.150665283] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158641.151962363] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158641.353448443] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158641.354739066] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158641.556318884] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158641.557422709] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158641.759689041] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158641.760826231] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158641.961933535] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158641.962998267] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158642.164482663] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158642.165823050] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158642.367933435] [conventional_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[INFO] [1796158642.369276689] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D4'}
+[INFO] [1796158642.572167730] [conventional_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D3']
+[INFO] [1796158642.573552314] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158642.673083273] [conventional_planner]: planning; triggers: ['found room 2,2', 'found switch S3', 'found task ACTIVATE:S3', 'found task EXIT']
+[INFO] [1796158642.674566092] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158642.775599473] [conventional_planner]: planning; triggers: ['robot1 finished HOLD:S1']
+[INFO] [1796158642.776527168] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S3', 'robot3': 'CROSS:D4'}
+[INFO] [1796158645.928983898] [conventional_planner]: planning; triggers: ['robot3 finished CROSS:D4']
+[INFO] [1796158645.929999620] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158659.454273489] [conventional_planner]: planning; triggers: ['robot3 finished EXIT']
+[INFO] [1796158659.455113533] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158679.645559353] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796158679.646622021] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158700.645454817] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796158700.646381807] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158706.839848408] [conventional_planner]: planning; triggers: ['robot1 finished EXIT']
+[INFO] [1796158706.841136766] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158727.645722458] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796158727.647006548] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158748.645451324] [conventional_planner]: planning; triggers: ['periodic (20 s)']
+[INFO] [1796158748.646523499] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796158758.298342335] [conventional_planner]: planning; triggers: ['robot2 finished EXIT']
+[INFO] [1796158758.299210937] [conventional_planner]: published plan: {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/conventional_planner/conventional_planner/conventional_planner_node.py", line 138, in <module>
+    main()
+  File "/home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/conventional_planner/conventional_planner/conventional_planner_node.py", line 128, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 845, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 829, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 799, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 707, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

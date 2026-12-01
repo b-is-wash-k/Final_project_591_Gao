@@ -1,0 +1,225 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e3_disruption.yaml
+[run] Gazebo  (worlds/e3_disruption.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_154807
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_154807/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.27s] door D1 -> OPEN
+[   0.27s] door D2 -> OPEN
+[   0.27s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D2']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.08s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.80s] mission: {"event": "mission_started", "time": 1796158105.7298076, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D2"}}
+[executor] [   2.80s] robot2: new task CROSS:D1
+[executor] [   2.80s] robot3: new task CROSS:D2
+[  14.20s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4']
+[executor] [  14.68s] robot3: CROSS:D2 done
+[executor] [  14.75s] robot3: new task ACTIVATE:S2
+[  26.27s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  25.88s] robot2: CROSS:D1 done
+[executor] [  25.91s] robot1: new task HOLD:S1
+[executor] [  25.91s] robot2: new task CROSS:D3
+[  32.26s] switch S2 (blue latch) -> ON
+[  32.26s] door D4 -> OPEN
+[  32.26s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4']
+[executor] [  28.77s] robot3: new task CROSS:D4 (was ACTIVATE:S2)
+[executor] [  36.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  36.58s] robot2: WAIT (stops CROSS:D3)
+[executor] [  36.78s] robot2: new task CROSS:D3
+[executor] [  36.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  36.98s] robot2: WAIT (stops CROSS:D3)
+[executor] [  37.19s] robot2: new task CROSS:D3
+[executor] [  37.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  37.39s] robot2: WAIT (stops CROSS:D3)
+[executor] [  37.59s] robot2: new task CROSS:D3
+[executor] [  37.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  37.79s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.00s] robot2: new task CROSS:D3
+[executor] [  38.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  38.20s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.40s] robot2: new task CROSS:D3
+[executor] [  38.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  38.61s] robot2: WAIT (stops CROSS:D3)
+[executor] [  38.81s] robot2: new task CROSS:D3
+[executor] [  38.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.01s] robot2: WAIT (stops CROSS:D3)
+[executor] [  39.22s] robot2: new task CROSS:D3
+[executor] [  39.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.42s] robot2: WAIT (stops CROSS:D3)
+[executor] [  39.62s] robot2: new task CROSS:D3
+[executor] [  39.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  39.82s] robot2: WAIT (stops CROSS:D3)
+[executor] [  40.03s] robot2: new task CROSS:D3
+[executor] [  40.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  40.23s] robot2: WAIT (stops CROSS:D3)
+[executor] [  40.43s] robot2: new task CROSS:D3
+[executor] [  40.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  40.64s] robot2: WAIT (stops CROSS:D3)
+[executor] [  40.84s] robot2: new task CROSS:D3
+[executor] [  40.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  41.04s] robot2: WAIT (stops CROSS:D3)
+[executor] [  41.25s] robot2: new task CROSS:D3
+[executor] [  41.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  41.45s] robot2: WAIT (stops CROSS:D3)
+[executor] [  41.65s] robot2: new task CROSS:D3
+[executor] [  41.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  41.85s] robot2: WAIT (stops CROSS:D3)
+[executor] [  42.06s] robot2: new task CROSS:D3
+[executor] [  42.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  42.26s] robot2: WAIT (stops CROSS:D3)
+[executor] [  42.47s] robot2: new task CROSS:D3
+[executor] [  42.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  42.67s] robot2: WAIT (stops CROSS:D3)
+[executor] [  42.88s] robot2: new task CROSS:D3
+[executor] [  42.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  43.08s] robot2: WAIT (stops CROSS:D3)
+[executor] [  43.28s] robot2: new task CROSS:D3
+[executor] [  43.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  43.48s] robot2: WAIT (stops CROSS:D3)
+[executor] [  43.69s] robot2: new task CROSS:D3
+[executor] [  43.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  43.89s] robot2: WAIT (stops CROSS:D3)
+[executor] [  44.09s] robot2: new task CROSS:D3
+[executor] [  44.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  44.30s] robot2: WAIT (stops CROSS:D3)
+[executor] [  44.50s] robot2: new task CROSS:D3
+[executor] [  44.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  44.70s] robot2: WAIT (stops CROSS:D3)
+[executor] [  44.90s] robot2: new task CROSS:D3
+[executor] [  45.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  45.11s] robot2: WAIT (stops CROSS:D3)
+[executor] [  45.31s] robot2: new task CROSS:D3
+[executor] [  45.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  45.51s] robot2: WAIT (stops CROSS:D3)
+[executor] [  45.72s] robot2: new task CROSS:D3
+[executor] [  45.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  45.92s] robot2: WAIT (stops CROSS:D3)
+[executor] [  46.12s] robot2: new task CROSS:D3
+[executor] [  46.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  46.33s] robot2: WAIT (stops CROSS:D3)
+[executor] [  46.53s] robot2: new task CROSS:D3
+[executor] [  46.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  46.74s] robot2: WAIT (stops CROSS:D3)
+[executor] [  46.94s] robot2: new task CROSS:D3
+[executor] [  47.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  47.14s] robot2: WAIT (stops CROSS:D3)
+[executor] [  47.35s] robot2: new task CROSS:D3
+[executor] [  47.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  47.55s] robot2: WAIT (stops CROSS:D3)
+[executor] [  47.75s] robot2: new task CROSS:D3
+[executor] [  47.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  47.96s] robot2: WAIT (stops CROSS:D3)
+[executor] [  48.16s] robot2: new task CROSS:D3
+[executor] [  48.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  48.36s] robot2: WAIT (stops CROSS:D3)
+[executor] [  48.57s] robot2: new task CROSS:D3
+[executor] [  48.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  48.77s] robot2: WAIT (stops CROSS:D3)
+[executor] [  48.97s] robot2: new task CROSS:D3
+[executor] [  49.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  49.18s] robot2: WAIT (stops CROSS:D3)
+[executor] [  49.38s] robot2: new task CROSS:D3
+[executor] [  49.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  49.59s] robot2: WAIT (stops CROSS:D3)
+[executor] [  49.79s] robot2: new task CROSS:D3
+[executor] [  49.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  49.99s] robot2: WAIT (stops CROSS:D3)
+[executor] [  50.19s] robot2: new task CROSS:D3
+[executor] [  50.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  50.40s] robot2: WAIT (stops CROSS:D3)
+[executor] [  50.60s] robot2: new task CROSS:D3
+[executor] [  50.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  50.80s] robot2: WAIT (stops CROSS:D3)
+[executor] [  51.00s] robot2: new task CROSS:D3
+[executor] [  51.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  51.21s] robot2: WAIT (stops CROSS:D3)
+[executor] [  51.41s] robot2: new task CROSS:D3
+[executor] [  51.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[executor] [  51.61s] robot2: WAIT (stops CROSS:D3)
+[  55.22s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'EXIT']
+[executor] [  51.71s] robot1: WAIT (stops HOLD:S1)
+[executor] [  51.82s] robot2: new task ACTIVATE:S3
+[executor] [  54.88s] robot3: CROSS:D4 done
+[executor] [  54.97s] robot1: new task EXIT
+[executor] [  54.97s] robot2: new task EXIT (was ACTIVATE:S3)
+[executor] [  54.97s] robot3: new task EXIT
+[executor] [  68.28s] robot3: EXIT done
+[executor] [  77.88s] robot2: odometry is off by 0.25 m and -36 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  78.08s] robot1: odometry is off by 0.26 m and -6 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  85.88s] robot1: odometry is off by 0.52 m and -32 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  88.48s] robot1: odometry is off by 0.78 m and -33 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  89.88s] robot1: odometry is off by 1.03 m and -33 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  91.48s] robot1: odometry is off by 1.29 m and -35 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  97.48s] robot2: odometry is off by 0.51 m and -23 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 101.08s] robot2: odometry is off by 0.76 m and -22 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 102.51s] robot1: Nav2 goal (3.526969961479413, -2.0657204869495303) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 104.70s] robot1: Nav2 goal (3.526969961479413, -2.0657204869495303) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 104.88s] robot2: odometry is off by 1.02 m and -19 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 108.91s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 109.09s] robot1: new task EXIT
+[executor] [ 109.31s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 111.51s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 115.70s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 115.90s] robot1: new task EXIT
+[executor] [ 116.11s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 118.31s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 122.51s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 122.72s] robot1: new task EXIT
+[executor] [ 122.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 125.11s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 129.31s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 129.53s] robot1: new task EXIT
+[executor] [ 129.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 131.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 136.11s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 136.36s] robot1: new task EXIT
+[executor] [ 136.49s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 138.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 139.88s] robot2: EXIT done
+[executor] [ 142.91s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 143.17s] robot1: new task EXIT
+[executor] [ 143.31s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 145.49s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 149.71s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 149.88s] robot1: new task EXIT
+[executor] [ 150.11s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 152.31s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 156.51s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 156.69s] robot1: new task EXIT
+[executor] [ 156.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 159.11s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 163.31s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 163.50s] robot1: new task EXIT
+[executor] [ 163.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 165.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 170.11s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 170.30s] robot1: new task EXIT
+[executor] [ 170.51s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 172.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 176.91s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 177.11s] robot1: new task EXIT
+[executor] [ 177.31s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 179.51s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 183.71s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 183.91s] robot1: new task EXIT
+[executor] [ 184.09s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 186.30s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 190.51s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 190.73s] robot1: new task EXIT
+[executor] [ 190.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 193.11s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 197.29s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 197.53s] robot1: new task EXIT
+[executor] [ 197.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 199.91s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s
+[executor] [ 204.11s] robot1: gives up EXIT: Nav2 failed 3 times in a row (last: aborted); the planner will replan
+[executor] [ 204.34s] robot1: new task EXIT
+[executor] [ 204.51s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 1x); retrying in 2 s
+[executor] [ 206.71s] robot1: Nav2 goal (3.5465397859026235, -2.0561637012209353) for EXIT failed (aborted, 2x); retrying in 4 s

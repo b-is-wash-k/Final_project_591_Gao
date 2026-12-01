@@ -13,6 +13,9 @@ scripts/run_experiment_plan.sh).
     so earlier test runs in trials.csv are ignored.
   - Speed = completion time (successful trials only); Planning Time = mean wall-clock time per
     planning call; Idle time = robot-seconds without a task.
+  - William's conventional planner doesn't publish /team/planner_log, so the trial logger has no
+    planning times for it. They are read from the trial's planner.log instead: the time from each
+    "planning; triggers" line to its "published plan" (or "invalid plan") line.
 
 Usage (from the repository root):
     python3 scripts/experiment_table.py                        # write results/experiment_table.{csv,md}, print it
@@ -21,6 +24,7 @@ Usage (from the repository root):
 """
 import csv
 import io
+import re
 import statistics
 import sys
 from pathlib import Path
@@ -34,6 +38,46 @@ COLUMNS = ["Maze", "Planner", "Trial", "Success (Y/N)", "Speed (s)", "Total Dist
            "Planning Time (s)", "Invalid Plans (%)", "Idle time (s)", "Trial Done?"]
 RESULTS = Path("results")
 MARKER = RESULTS / "experiment_plan.started"
+
+
+PLAN_LINE = re.compile(r"\[(\d+\.\d+)\] \[conventional_planner\]: "
+                       r"(planning;|published plan|planner produced an invalid plan|could not plan)")
+
+
+def planner_log_stats(path):
+    """(calls, mean s, total s, invalid %) from a conventional planner.log, or None."""
+    path = Path(path)
+    if not path.exists():
+        return None
+    durations, invalid, start = [], 0, None
+    for line in path.read_text(errors="replace").splitlines():
+        m = PLAN_LINE.search(line)
+        if not m:
+            continue
+        t, what = float(m.group(1)), m.group(2)
+        if what == "planning;":
+            start = t
+        elif start is not None:
+            durations.append(t - start)
+            invalid += what == "planner produced an invalid plan"
+            start = None
+    if not durations:
+        return None
+    return len(durations), statistics.mean(durations), sum(durations), 100.0 * invalid / len(durations)
+
+
+def fill_from_planner_logs(rows, results=None):
+    """Planning time and invalid plans from planner.log for trials the trial logger has none for."""
+    results = Path(results or RESULTS)
+    for r in rows:
+        if r.get("planning_time_mean_s") not in ("", None):
+            continue
+        stats = planner_log_stats(results / "trials" / r["trial_id"] / "planner.log")
+        if stats:
+            calls, mean, total, invalid_pct = stats
+            r.update(planning_calls=str(calls), planning_time_mean_s=f"{mean:.6f}",
+                     planning_time_total_s=f"{total:.6f}", invalid_plan_pct=f"{invalid_pct:.1f}")
+    return rows
 
 
 def load(csv_text, since=""):
@@ -163,6 +207,21 @@ def selftest():
           (24, "Maze 4", "Conventional"))
     check("count of done trials", len(done_trials(rows, "e1_basic", "smart_llm")), 2)
     check("summary: success 1/2, API errors 9", summary_rows(rows)[0][2:3] + summary_rows(rows)[0][-1:], ["1/2", "9"])
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        log = Path(tmp) / "trials" / "x" / "planner.log"
+        log.parent.mkdir(parents=True)
+        log.write_text("[INFO] [100.000] [conventional_planner]: planning; triggers: ['a']\n"
+                       "[INFO] [100.002] [conventional_planner]: published plan: {}\n"
+                       "[INFO] [120.000] [conventional_planner]: planning; triggers: ['b']\n"
+                       "[ERROR] [120.004] [conventional_planner]: planner produced an invalid plan: []\n")
+        calls, mean, total, invalid = planner_log_stats(log)
+        check("planner.log: 2 calls, mean 0.003 s, 50 % invalid",
+              (calls, round(mean, 6), round(total, 6), invalid), (2, 0.003, 0.006, 50.0))
+        row = {"trial_id": "x", "planning_time_mean_s": "", "planning_calls": "0"}
+        fill_from_planner_logs([row], results=tmp)
+        check("a trial without planning times gets them from planner.log",
+              (row["planning_calls"], row["invalid_plan_pct"]), ("2", "50.0"))
     print("ALL PASS" if bad == 0 else f"{bad} FAILED")
     return bad == 0
 
@@ -172,7 +231,7 @@ def main(argv):
         return 0 if selftest() else 1
     since = MARKER.read_text().strip() if MARKER.exists() else ""
     text = (RESULTS / "trials.csv").read_text() if (RESULTS / "trials.csv").exists() else ""
-    rows = load(text, since) if text else []
+    rows = fill_from_planner_logs(load(text, since)) if text else []
     if len(argv) == 3 and argv[0] == "--count":
         print(len(done_trials(rows, argv[1], argv[2])))
         return 0

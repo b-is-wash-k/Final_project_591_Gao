@@ -1,0 +1,887 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-15-40-33-417515-air-lab-ncsu-XPS-16-9640-462310
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [462340]
+[INFO] [static_transform_publisher-2]: process started with pid [462341]
+[INFO] [controller_server-3]: process started with pid [462342]
+[INFO] [planner_server-4]: process started with pid [462343]
+[INFO] [behavior_server-5]: process started with pid [462344]
+[INFO] [bt_navigator-6]: process started with pid [462345]
+[INFO] [lifecycle_manager-7]: process started with pid [462346]
+[INFO] [robot_state_publisher-8]: process started with pid [462347]
+[INFO] [static_transform_publisher-9]: process started with pid [462348]
+[INFO] [controller_server-10]: process started with pid [462349]
+[INFO] [planner_server-11]: process started with pid [462350]
+[INFO] [behavior_server-12]: process started with pid [462351]
+[INFO] [bt_navigator-13]: process started with pid [462352]
+[INFO] [lifecycle_manager-14]: process started with pid [462353]
+[INFO] [robot_state_publisher-15]: process started with pid [462354]
+[INFO] [static_transform_publisher-16]: process started with pid [462355]
+[INFO] [controller_server-17]: process started with pid [462356]
+[INFO] [planner_server-18]: process started with pid [462357]
+[INFO] [behavior_server-19]: process started with pid [462358]
+[INFO] [bt_navigator-20]: process started with pid [462361]
+[INFO] [lifecycle_manager-21]: process started with pid [462362]
+[controller_server-10] [INFO] [1796157633.788350478] [robot2.controller_server]: 
+[controller_server-10] 	controller_server lifecycle node launched. 
+[controller_server-10] 	Waiting on external lifecycle transitions to activate
+[controller_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[static_transform_publisher-9] [INFO] [1796157633.788355464] [robot2.map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-9] translation: ('-4.000000', '2.000000', '0.000000')
+[static_transform_publisher-9] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-9] from 'map' to 'odom'
+[controller_server-10] [INFO] [1796157633.808406349] [robot2.controller_server]: Creating controller server
+[behavior_server-5] [INFO] [1796157633.809660214] [robot1.behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1796157633.815672368] [robot1.controller_server]: 
+[controller_server-3] 	controller_server lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[robot_state_publisher-1] [INFO] [1796157633.816893309] [robot1.robot_state_publisher]: Robot initialized
+[static_transform_publisher-2] [INFO] [1796157633.825725716] [robot1.map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('-4.000000', '3.000000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'map' to 'odom'
+[controller_server-3] [INFO] [1796157633.832712372] [robot1.controller_server]: Creating controller server
+[planner_server-4] [INFO] [1796157633.833351367] [robot1.planner_server]: 
+[planner_server-4] 	planner_server lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-12] [INFO] [1796157633.833939170] [robot2.behavior_server]: 
+[behavior_server-12] 	behavior_server lifecycle node launched. 
+[behavior_server-12] 	Waiting on external lifecycle transitions to activate
+[behavior_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796157633.839596190] [robot1.planner_server]: Creating
+[bt_navigator-6] [INFO] [1796157633.839667490] [robot1.bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1796157633.843784466] [robot1.bt_navigator]: Creating
+[lifecycle_manager-7] [INFO] [1796157633.853496825] [robot1.lifecycle_manager_navigation]: Creating
+[static_transform_publisher-16] [INFO] [1796157633.861284836] [robot3.map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-16] translation: ('-4.000000', '1.000000', '0.000000')
+[static_transform_publisher-16] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-16] from 'map' to 'odom'
+[controller_server-3] [INFO] [1796157633.864783668] [robot1.local_costmap.local_costmap]: 
+[controller_server-3] 	local_costmap lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796157633.865782035] [robot2.planner_server]: 
+[planner_server-11] 	planner_server lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1796157633.867635316] [robot1.local_costmap.local_costmap]: Creating Costmap
+[planner_server-11] [INFO] [1796157633.869054263] [robot2.planner_server]: Creating
+[lifecycle_manager-7] [INFO] [1796157633.870656861] [robot1.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_navigator-13] [INFO] [1796157633.876686008] [robot2.bt_navigator]: 
+[bt_navigator-13] 	bt_navigator lifecycle node launched. 
+[bt_navigator-13] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-17] [INFO] [1796157633.877095591] [robot3.controller_server]: 
+[controller_server-17] 	controller_server lifecycle node launched. 
+[controller_server-17] 	Waiting on external lifecycle transitions to activate
+[controller_server-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796157633.881813486] [robot2.global_costmap.global_costmap]: 
+[planner_server-11] 	global_costmap lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796157633.883276977] [robot2.global_costmap.global_costmap]: Creating Costmap
+[bt_navigator-13] [INFO] [1796157633.892946356] [robot2.bt_navigator]: Creating
+[controller_server-17] [INFO] [1796157633.895737166] [robot3.controller_server]: Creating controller server
+[robot_state_publisher-8] [INFO] [1796157633.898991331] [robot2.robot_state_publisher]: Robot initialized
+[controller_server-10] [INFO] [1796157633.916531794] [robot2.local_costmap.local_costmap]: 
+[controller_server-10] 	local_costmap lifecycle node launched. 
+[controller_server-10] 	Waiting on external lifecycle transitions to activate
+[controller_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-10] [INFO] [1796157633.917762490] [robot2.local_costmap.local_costmap]: Creating Costmap
+[controller_server-17] [INFO] [1796157633.917572096] [robot3.local_costmap.local_costmap]: 
+[controller_server-17] 	local_costmap lifecycle node launched. 
+[controller_server-17] 	Waiting on external lifecycle transitions to activate
+[controller_server-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-17] [INFO] [1796157633.920198365] [robot3.local_costmap.local_costmap]: Creating Costmap
+[planner_server-18] [INFO] [1796157633.924495821] [robot3.planner_server]: 
+[planner_server-18] 	planner_server lifecycle node launched. 
+[planner_server-18] 	Waiting on external lifecycle transitions to activate
+[planner_server-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-18] [INFO] [1796157633.935731770] [robot3.planner_server]: Creating
+[planner_server-4] [INFO] [1796157633.947917458] [robot1.global_costmap.global_costmap]: 
+[planner_server-4] 	global_costmap lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796157633.949514095] [robot1.global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-21] [INFO] [1796157633.962362007] [robot3.lifecycle_manager_navigation]: Creating
+[bt_navigator-20] [INFO] [1796157633.969902580] [robot3.bt_navigator]: 
+[bt_navigator-20] 	bt_navigator lifecycle node launched. 
+[bt_navigator-20] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-20] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-20] [INFO] [1796157633.973988934] [robot3.bt_navigator]: Creating
+[lifecycle_manager-14] [INFO] [1796157633.979108155] [robot2.lifecycle_manager_navigation]: Creating
+[behavior_server-19] [INFO] [1796157633.998729477] [robot3.behavior_server]: 
+[behavior_server-19] 	behavior_server lifecycle node launched. 
+[behavior_server-19] 	Waiting on external lifecycle transitions to activate
+[behavior_server-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[robot_state_publisher-15] [INFO] [1796157634.002396666] [robot3.robot_state_publisher]: Robot initialized
+[lifecycle_manager-21] [INFO] [1796157634.015159257] [robot3.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-14] [INFO] [1796157634.017472162] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-18] [INFO] [1796157634.025501227] [robot3.global_costmap.global_costmap]: 
+[planner_server-18] 	global_costmap lifecycle node launched. 
+[planner_server-18] 	Waiting on external lifecycle transitions to activate
+[planner_server-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-18] [INFO] [1796157634.030124398] [robot3.global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-14] [INFO] [1796157634.035663856] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-14] [INFO] [1796157634.035798724] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-10] [INFO] [1796157634.040992953] [robot2.controller_server]: Configuring controller interface
+[controller_server-10] [INFO] [1796157634.041045011] [robot2.controller_server]: getting progress checker plugins..
+[controller_server-10] [INFO] [1796157634.041271865] [robot2.controller_server]: getting goal checker plugins..
+[controller_server-10] [INFO] [1796157634.041519051] [robot2.controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-10] [INFO] [1796157634.041566453] [robot2.local_costmap.local_costmap]: Configuring
+[controller_server-10] [INFO] [1796157634.085276945] [robot2.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-10] [INFO] [1796157634.109123822] [robot2.local_costmap.local_costmap]: Subscribed to Topics: scan
+[lifecycle_manager-7] [INFO] [1796157634.042230096] [robot1.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-7] [INFO] [1796157634.042364313] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-3] [INFO] [1796157634.045218373] [robot1.controller_server]: Configuring controller interface
+[controller_server-3] [INFO] [1796157634.045285455] [robot1.controller_server]: getting progress checker plugins..
+[controller_server-3] [INFO] [1796157634.045723860] [robot1.controller_server]: getting goal checker plugins..
+[controller_server-3] [INFO] [1796157634.046373037] [robot1.controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-3] [INFO] [1796157634.046431919] [robot1.local_costmap.local_costmap]: Configuring
+[controller_server-3] [INFO] [1796157634.053112537] [robot1.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-3] [INFO] [1796157634.059368279] [robot1.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-3] [INFO] [1796157634.067268691] [robot1.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-3] [INFO] [1796157634.067449579] [robot1.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-3] [INFO] [1796157634.069209805] [robot1.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-3] [INFO] [1796157634.093639840] [robot1.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-3] [INFO] [1796157634.094381531] [robot1.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-3] [INFO] [1796157634.095417635] [robot1.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-3] [INFO] [1796157634.096383897] [robot1.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-3] [INFO] [1796157634.098790366] [robot1.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-3] [INFO] [1796157634.104175991] [robot1.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-21] [INFO] [1796157634.081480863] [robot3.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-21] [INFO] [1796157634.081611171] [robot3.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-17] [INFO] [1796157634.082349634] [robot3.controller_server]: Configuring controller interface
+[controller_server-17] [INFO] [1796157634.082399994] [robot3.controller_server]: getting progress checker plugins..
+[controller_server-17] [INFO] [1796157634.082685505] [robot3.controller_server]: getting goal checker plugins..
+[controller_server-17] [INFO] [1796157634.083002859] [robot3.controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-17] [INFO] [1796157634.083066414] [robot3.local_costmap.local_costmap]: Configuring
+[controller_server-17] [INFO] [1796157634.116105731] [robot3.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-10] [INFO] [1796157634.127903136] [robot2.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-10] [INFO] [1796157634.127986712] [robot2.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-10] [INFO] [1796157634.129032049] [robot2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-17] [INFO] [1796157634.133603143] [robot3.local_costmap.local_costmap]: Subscribed to Topics: scan
+[lifecycle_manager-7] [INFO] [1796157634.136886779] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-4] [INFO] [1796157634.137812230] [robot1.planner_server]: Configuring
+[planner_server-4] [INFO] [1796157634.137919905] [robot1.global_costmap.global_costmap]: Configuring
+[controller_server-17] [INFO] [1796157634.146512543] [robot3.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-17] [INFO] [1796157634.146584941] [robot3.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-17] [INFO] [1796157634.149920553] [robot3.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[planner_server-4] [INFO] [1796157634.156475737] [robot1.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796157634.163426893] [robot1.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-4] [INFO] [1796157634.172903398] [robot1.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796157634.172953556] [robot1.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-4] [INFO] [1796157634.177164403] [robot1.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[controller_server-17] [INFO] [1796157634.197481534] [robot3.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-17] [INFO] [1796157634.202330975] [robot3.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-17] [INFO] [1796157634.204137134] [robot3.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-17] [INFO] [1796157634.209459251] [robot3.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-17] [INFO] [1796157634.215300120] [robot3.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[planner_server-4] [INFO] [1796157634.225113148] [robot1.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-4] [INFO] [1796157634.225198352] [robot1.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796157634.226010987] [robot1.planner_server]: Planner Server has GridBased  planners available.
+[controller_server-17] [INFO] [1796157634.227461751] [robot3.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-21] [INFO] [1796157634.251565560] [robot3.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[controller_server-10] [INFO] [1796157634.252591575] [robot2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[planner_server-18] [INFO] [1796157634.252970194] [robot3.planner_server]: Configuring
+[planner_server-18] [INFO] [1796157634.253037518] [robot3.global_costmap.global_costmap]: Configuring
+[controller_server-10] [INFO] [1796157634.255454384] [robot2.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-10] [INFO] [1796157634.261023347] [robot2.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[planner_server-18] [INFO] [1796157634.262554282] [robot3.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[controller_server-10] [INFO] [1796157634.264307512] [robot2.controller_server]: Controller Server has goal_checker  goal checkers available.
+[lifecycle_manager-7] [INFO] [1796157634.271062195] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796157634.271834605] [robot1.behavior_server]: Configuring
+[controller_server-10] [INFO] [1796157634.272239252] [robot2.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-10] [INFO] [1796157634.284481772] [robot2.controller_server]: Controller Server has FollowPath  controllers available.
+[planner_server-18] [INFO] [1796157634.293693757] [robot3.global_costmap.global_costmap]: Subscribed to Topics: scan
+[lifecycle_manager-14] [INFO] [1796157634.300302495] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-11] [INFO] [1796157634.301960050] [robot2.planner_server]: Configuring
+[planner_server-11] [INFO] [1796157634.302056107] [robot2.global_costmap.global_costmap]: Configuring
+[behavior_server-5] [INFO] [1796157634.302670242] [robot1.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[planner_server-18] [INFO] [1796157634.311334919] [robot3.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-18] [INFO] [1796157634.311385935] [robot3.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-18] [INFO] [1796157634.314024073] [robot3.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[behavior_server-5] [INFO] [1796157634.316310456] [robot1.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-5] [INFO] [1796157634.322000056] [robot1.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[planner_server-11] [INFO] [1796157634.329090640] [robot2.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-11] [INFO] [1796157634.343825398] [robot2.global_costmap.global_costmap]: Subscribed to Topics: scan
+[behavior_server-5] [INFO] [1796157634.350004662] [robot1.behavior_server]: Configuring spin
+[planner_server-18] [INFO] [1796157634.353087701] [robot3.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-18] [INFO] [1796157634.353192733] [robot3.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-18] [INFO] [1796157634.358363311] [robot3.planner_server]: Planner Server has GridBased  planners available.
+[behavior_server-5] [INFO] [1796157634.376870759] [robot1.behavior_server]: Configuring backup
+[planner_server-11] [INFO] [1796157634.387553810] [robot2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-11] [INFO] [1796157634.387661788] [robot2.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[behavior_server-5] [INFO] [1796157634.387621553] [robot1.behavior_server]: Configuring wait
+[planner_server-11] [INFO] [1796157634.390090662] [robot2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[lifecycle_manager-21] [INFO] [1796157634.390894574] [robot3.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-19] [INFO] [1796157634.391461997] [robot3.behavior_server]: Configuring
+[lifecycle_manager-7] [INFO] [1796157634.400046328] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796157634.401138873] [robot1.bt_navigator]: Configuring
+[behavior_server-19] [INFO] [1796157634.405465514] [robot3.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-19] [INFO] [1796157634.408657001] [robot3.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-19] [INFO] [1796157634.413166851] [robot3.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[bt_navigator-6] [INFO] [1796157634.415276006] [robot1.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[behavior_server-19] [INFO] [1796157634.427539518] [robot3.behavior_server]: Configuring spin
+[bt_navigator-6] [WARN] [1796157634.428487542] [robot1.bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-6] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[behavior_server-19] [INFO] [1796157634.437804861] [robot3.behavior_server]: Configuring backup
+[behavior_server-19] [INFO] [1796157634.443531814] [robot3.behavior_server]: Configuring wait
+[lifecycle_manager-21] [INFO] [1796157634.458569623] [robot3.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-20] [INFO] [1796157634.462603534] [robot3.bt_navigator]: Configuring
+[bt_navigator-20] [INFO] [1796157634.474496181] [robot3.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[planner_server-11] [INFO] [1796157634.480122923] [robot2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-11] [INFO] [1796157634.480219335] [robot2.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-11] [INFO] [1796157634.484137895] [robot2.planner_server]: Planner Server has GridBased  planners available.
+[bt_navigator-20] [WARN] [1796157634.496616889] [robot3.bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-20] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-14] [INFO] [1796157634.520128287] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796157634.520773280] [robot2.behavior_server]: Configuring
+[behavior_server-12] [INFO] [1796157634.536173827] [robot2.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-12] [INFO] [1796157634.546157686] [robot2.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-12] [INFO] [1796157634.548809778] [robot2.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-12] [INFO] [1796157634.565701648] [robot2.behavior_server]: Configuring spin
+[behavior_server-12] [INFO] [1796157634.579195557] [robot2.behavior_server]: Configuring backup
+[behavior_server-12] [INFO] [1796157634.587835333] [robot2.behavior_server]: Configuring wait
+[lifecycle_manager-14] [INFO] [1796157634.600970390] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796157634.601729758] [robot2.bt_navigator]: Configuring
+[lifecycle_manager-7] [INFO] [1796157634.608155993] [robot1.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-3] [INFO] [1796157634.608788909] [robot1.controller_server]: Activating
+[controller_server-3] [INFO] [1796157634.608903554] [robot1.local_costmap.local_costmap]: Activating
+[controller_server-3] [INFO] [1796157634.608934257] [robot1.local_costmap.local_costmap]: Checking transform
+[controller_server-3] [INFO] [1796157634.609331338] [robot1.local_costmap.local_costmap]: start
+[bt_navigator-13] [INFO] [1796157634.611158156] [robot2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-13] [WARN] [1796157634.625579889] [robot2.bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-13] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-21] [INFO] [1796157634.633054940] [robot3.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-17] [INFO] [1796157634.633474669] [robot3.controller_server]: Activating
+[controller_server-17] [INFO] [1796157634.633529935] [robot3.local_costmap.local_costmap]: Activating
+[controller_server-17] [INFO] [1796157634.633545264] [robot3.local_costmap.local_costmap]: Checking transform
+[controller_server-17] [INFO] [1796157634.633761992] [robot3.local_costmap.local_costmap]: start
+[lifecycle_manager-14] [INFO] [1796157634.712149801] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-10] [INFO] [1796157634.712464904] [robot2.controller_server]: Activating
+[controller_server-10] [INFO] [1796157634.712513433] [robot2.local_costmap.local_costmap]: Activating
+[controller_server-10] [INFO] [1796157634.712528587] [robot2.local_costmap.local_costmap]: Checking transform
+[controller_server-10] [INFO] [1796157634.712692360] [robot2.local_costmap.local_costmap]: start
+[controller_server-3] [INFO] [1796157634.810456202] [robot1.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-3] [INFO] [1796157634.810552659] [robot1.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[controller_server-17] [INFO] [1796157634.884994774] [robot3.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-17] [INFO] [1796157634.885088787] [robot3.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[controller_server-10] [INFO] [1796157634.913789804] [robot2.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-10] [INFO] [1796157634.913921392] [robot2.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796157634.917155923] [robot1.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796157634.917240705] [robot1.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-4] [INFO] [1796157634.918022891] [robot1.planner_server]: Activating
+[planner_server-4] [INFO] [1796157634.918079944] [robot1.global_costmap.global_costmap]: Activating
+[planner_server-4] [INFO] [1796157634.918095379] [robot1.global_costmap.global_costmap]: Checking transform
+[planner_server-4] [INFO] [1796157634.918258127] [robot1.global_costmap.global_costmap]: start
+[lifecycle_manager-21] [INFO] [1796157634.993626709] [robot3.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-21] [INFO] [1796157634.993729467] [robot3.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-18] [INFO] [1796157634.994235467] [robot3.planner_server]: Activating
+[planner_server-18] [INFO] [1796157634.994334128] [robot3.global_costmap.global_costmap]: Activating
+[planner_server-18] [INFO] [1796157634.994363997] [robot3.global_costmap.global_costmap]: Checking transform
+[planner_server-18] [INFO] [1796157634.994708370] [robot3.global_costmap.global_costmap]: start
+[lifecycle_manager-14] [INFO] [1796157635.019836460] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796157635.019905497] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-11] [INFO] [1796157635.020672645] [robot2.planner_server]: Activating
+[planner_server-11] [INFO] [1796157635.020781076] [robot2.global_costmap.global_costmap]: Activating
+[planner_server-11] [INFO] [1796157635.020812815] [robot2.global_costmap.global_costmap]: Checking transform
+[planner_server-11] [INFO] [1796157635.021159949] [robot2.global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1796157635.469631231] [robot1.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796157635.471158751] [robot1.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[planner_server-18] [INFO] [1796157635.545604481] [robot3.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-18] [INFO] [1796157635.547605011] [robot3.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[planner_server-11] [INFO] [1796157635.572340263] [robot2.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-11] [INFO] [1796157635.573285737] [robot2.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796157635.576676741] [robot1.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796157635.576771413] [robot1.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796157635.577480504] [robot1.behavior_server]: Activating
+[behavior_server-5] [INFO] [1796157635.577520906] [robot1.behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1796157635.577540725] [robot1.behavior_server]: Activating backup
+[behavior_server-5] [INFO] [1796157635.577557009] [robot1.behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1796157635.577675270] [robot1.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-21] [INFO] [1796157635.657036598] [robot3.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-21] [INFO] [1796157635.657136784] [robot3.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-19] [INFO] [1796157635.657821992] [robot3.behavior_server]: Activating
+[behavior_server-19] [INFO] [1796157635.657885261] [robot3.behavior_server]: Activating spin
+[behavior_server-19] [INFO] [1796157635.657909066] [robot3.behavior_server]: Activating backup
+[behavior_server-19] [INFO] [1796157635.657929174] [robot3.behavior_server]: Activating wait
+[behavior_server-19] [INFO] [1796157635.657953258] [robot3.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796157635.679838011] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796157635.679907637] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796157635.680330360] [robot2.behavior_server]: Activating
+[behavior_server-12] [INFO] [1796157635.680365134] [robot2.behavior_server]: Activating spin
+[behavior_server-12] [INFO] [1796157635.680379407] [robot2.behavior_server]: Activating backup
+[behavior_server-12] [INFO] [1796157635.680390868] [robot2.behavior_server]: Activating wait
+[behavior_server-12] [INFO] [1796157635.680406178] [robot2.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796157635.683656218] [robot1.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796157635.683717169] [robot1.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796157635.684661297] [robot1.bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1796157635.716593089] [robot1.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-21] [INFO] [1796157635.763276768] [robot3.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-21] [INFO] [1796157635.763403178] [robot3.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-20] [INFO] [1796157635.763906838] [robot3.bt_navigator]: Activating
+[lifecycle_manager-14] [INFO] [1796157635.793755778] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796157635.796907444] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796157635.799412686] [robot2.bt_navigator]: Activating
+[bt_navigator-20] [INFO] [1796157635.815947545] [robot3.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796157635.824128537] [robot1.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-7] [INFO] [1796157635.824198806] [robot1.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-7] [INFO] [1796157635.825100597] [robot1.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-13] [INFO] [1796157635.874879748] [robot2.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-21] [INFO] [1796157635.928203560] [robot3.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-21] [INFO] [1796157635.928299798] [robot3.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-21] [INFO] [1796157635.928335019] [robot3.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[lifecycle_manager-14] [INFO] [1796157635.980471546] [robot2.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-14] [INFO] [1796157635.980567446] [robot2.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-14] [INFO] [1796157635.980605253] [robot2.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-13] [INFO] [1796157639.860674479] [robot2.bt_navigator]: Begin navigating from current location (-4.00, 2.00) to (0.90, 2.00)
+[bt_navigator-20] [INFO] [1796157639.861786681] [robot3.bt_navigator]: Begin navigating from current location (-4.00, 1.00) to (-2.50, -0.90)
+[controller_server-10] [INFO] [1796157639.882345834] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [WARN] [1796157639.882467332] [robot2.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-10] [WARN] [1796157639.882494073] [robot2.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-17] [INFO] [1796157639.883610909] [robot3.controller_server]: Received a goal, begin computing control effort.
+[controller_server-17] [WARN] [1796157639.883680419] [robot3.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-17] [WARN] [1796157639.883699895] [robot3.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-10] [INFO] [1796157640.949333964] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157640.950535535] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157641.949313625] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157641.950502730] [robot3.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157642.950515696] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157643.016054670] [robot2.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157644.016004014] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157644.017204907] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157645.015977391] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157645.017401123] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157646.082638215] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157646.083934926] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157647.082633552] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157647.083835961] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157648.082648039] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157648.150503574] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157649.150034036] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157649.150514248] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157650.149308219] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157650.150586001] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157651.215967576] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157651.217137894] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157652.215965742] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157652.217173849] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157653.215964364] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157653.217167086] [robot3.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157653.883837337] [robot3.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-17] [INFO] [1796157653.883898335] [robot3.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-20] [INFO] [1796157653.884189239] [robot3.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-20] [INFO] [1796157653.884432259] [robot3.bt_navigator]: Goal canceled
+[bt_navigator-20] [INFO] [1796157654.059995754] [robot3.bt_navigator]: Begin navigating from current location (-2.68, -0.63) to (-4.03, -3.00)
+[controller_server-17] [INFO] [1796157654.081343242] [robot3.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157654.282638019] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157655.148297849] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157655.282627959] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157656.148293540] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157656.282638182] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157657.214959513] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157657.349297692] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157658.214965539] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157658.349305962] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157659.214948382] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157659.415972914] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157660.281623681] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157660.415965664] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157661.281620839] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157661.482629830] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157662.281618338] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157662.482633572] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157663.348285468] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157663.482628283] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157664.348289615] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157664.549318127] [robot2.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157664.749309465] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157664.749371050] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157664.750131030] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157664.750395466] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-6] [INFO] [1796157664.860454960] [robot1.bt_navigator]: Begin navigating from current location (-4.00, 3.00) to (3.70, 1.60)
+[bt_navigator-13] [INFO] [1796157664.860480367] [robot2.bt_navigator]: Begin navigating from current location (0.62, 2.00) to (2.50, 0.90)
+[controller_server-10] [INFO] [1796157664.881694835] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [INFO] [1796157664.882808438] [robot1.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [WARN] [1796157664.882951418] [robot1.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-3] [WARN] [1796157664.882977708] [robot1.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-17] [INFO] [1796157665.414968652] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157665.948529572] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157665.949797975] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157666.414953439] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157666.948525947] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157666.949800136] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157667.481624450] [robot3.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-17] [WARN] [1796157667.481687243] [robot3.controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-17] [INFO] [1796157667.481880568] [robot3.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-20] [INFO] [1796157667.482370631] [robot3.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-20] [INFO] [1796157667.482506558] [robot3.bt_navigator]: Goal canceled
+[bt_navigator-20] [INFO] [1796157667.659568338] [robot3.bt_navigator]: Begin navigating from current location (-3.87, -2.78) to (0.86, -2.02)
+[controller_server-17] [INFO] [1796157667.681297628] [robot3.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157668.015196257] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157668.016994484] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157668.748898939] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157669.015195256] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157669.016463963] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157669.748231683] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157670.081873500] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157670.083188202] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157670.814894465] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157671.081857356] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157671.083132824] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157671.814893850] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157672.083110808] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157672.083130021] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157672.881588204] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157673.148521821] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157673.149805634] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157673.881562443] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157674.148521441] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157674.149820587] [robot1.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157674.881558529] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157675.215191814] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157675.216466386] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [ERROR] [1796157675.511144481] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157675.511377247] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157675.511549382] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157675.548528022] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157675.548586439] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157675.860060094] [robot2.bt_navigator]: Begin navigating from current location (2.33, 1.04) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157675.881004111] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157675.910758286] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157675.910972252] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157675.911183531] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157675.947869706] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157675.947932718] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-17] [INFO] [1796157675.948216254] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157676.216474134] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157676.259660151] [robot2.bt_navigator]: Begin navigating from current location (2.33, 1.04) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157676.280748212] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157676.320281316] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157676.320502587] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157676.320721927] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157676.347736845] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157676.347841530] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157676.659943383] [robot2.bt_navigator]: Begin navigating from current location (2.33, 1.04) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157676.680765362] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157676.720550682] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157676.720771150] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157676.720974975] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157676.747681750] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157676.747922231] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-17] [INFO] [1796157676.948223800] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157677.059798365] [robot2.bt_navigator]: Begin navigating from current location (2.33, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157677.080672732] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157677.131972378] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157677.132169023] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157677.132377903] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157677.147518283] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157677.147567197] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-3] [INFO] [1796157677.216429437] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157677.460973692] [robot2.bt_navigator]: Begin navigating from current location (2.34, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157677.481828685] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157677.541826840] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157677.542094008] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157677.542295074] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157677.548688656] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157677.548748477] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157677.860105980] [robot2.bt_navigator]: Begin navigating from current location (2.34, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157677.880849108] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157677.940872539] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157677.941120605] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157677.941263618] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157677.947698687] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157677.947744651] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-17] [INFO] [1796157677.948217165] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157678.260193969] [robot2.bt_navigator]: Begin navigating from current location (2.34, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157678.281160363] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [INFO] [1796157678.283128887] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157678.347985680] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157678.348036957] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157678.348316517] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157678.348544724] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-13] [INFO] [1796157678.659803157] [robot2.bt_navigator]: Begin navigating from current location (2.34, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157678.680623402] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157678.747447964] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157678.747504283] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157678.747774132] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157678.748009159] [robot2.bt_navigator]: Goal canceled
+[controller_server-17] [INFO] [1796157679.014891720] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157679.060065092] [robot2.bt_navigator]: Begin navigating from current location (2.35, 1.03) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157679.080951388] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157679.147787065] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157679.147838441] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157679.148132132] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157679.148351827] [robot2.bt_navigator]: Goal canceled
+[controller_server-3] [INFO] [1796157679.283129866] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157679.460248937] [robot2.bt_navigator]: Begin navigating from current location (2.35, 1.02) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157679.481176373] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157679.571033719] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157679.571203568] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157679.571348368] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157679.614674879] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157679.614738042] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157679.859664503] [robot2.bt_navigator]: Begin navigating from current location (2.36, 1.02) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157679.870468850] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157679.970344043] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157679.970530293] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157679.970717034] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157680.004095194] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157680.004159556] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-17] [INFO] [1796157680.014918295] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157680.260012582] [robot2.bt_navigator]: Begin navigating from current location (2.36, 1.01) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157680.280836394] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [INFO] [1796157680.283135627] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [ERROR] [1796157680.380652418] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157680.380815871] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157680.380968917] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157680.414389293] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157680.414455003] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157680.660266800] [robot2.bt_navigator]: Begin navigating from current location (2.37, 1.00) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157680.681047641] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157680.790946687] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157680.791146749] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157680.791354284] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157680.814536881] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157680.814589829] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157681.059720770] [robot2.bt_navigator]: Begin navigating from current location (2.38, 1.00) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157681.080703462] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-17] [INFO] [1796157681.081604168] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [ERROR] [1796157681.190259213] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157681.190470976] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157681.190661507] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157681.214314456] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157681.214376848] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-3] [INFO] [1796157681.349806728] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157681.459801366] [robot2.bt_navigator]: Begin navigating from current location (2.38, 0.99) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157681.480789359] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157681.600534482] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157681.600721667] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157681.600933552] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157681.614369986] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157681.614421794] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157681.860039724] [robot2.bt_navigator]: Begin navigating from current location (2.39, 0.99) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157681.880800285] [robot2.controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-13] [ERROR] [1796157682.010705943] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157682.010931986] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157682.011125150] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157682.014317665] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157682.014374015] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-17] [INFO] [1796157682.081564348] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157682.260330771] [robot2.bt_navigator]: Begin navigating from current location (2.40, 0.98) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157682.281273228] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [INFO] [1796157682.349821133] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [ERROR] [1796157682.411095981] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157682.411268431] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157682.411420203] [robot2.bt_navigator]: Goal canceled
+[controller_server-10] [INFO] [1796157682.414772113] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157682.414831215] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157682.659633856] [robot2.bt_navigator]: Begin navigating from current location (2.40, 0.98) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157682.680576312] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157682.814171933] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157682.814229677] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157682.814492096] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157682.814729819] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-13] [INFO] [1796157683.059885127] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157683.081054965] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157683.081441660] [robot2.controller_server]: Reached the goal!
+[controller_server-17] [INFO] [1796157683.081556062] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157683.110329981] [robot2.bt_navigator]: Goal succeeded
+[controller_server-3] [INFO] [1796157683.416476882] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157683.459586006] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157683.480642116] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157683.481082709] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157683.490057946] [robot2.bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796157683.859814797] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157683.881468280] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157683.882032628] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157683.910233050] [robot2.bt_navigator]: Goal succeeded
+[controller_server-17] [INFO] [1796157684.148228598] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157684.259787780] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157684.280553611] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157684.280822083] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157684.310249558] [robot2.bt_navigator]: Goal succeeded
+[controller_server-3] [INFO] [1796157684.416469378] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157684.660301343] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157684.681161862] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157684.681525651] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157684.710788241] [robot2.bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796157685.059519965] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157685.080467346] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157685.081038161] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157685.109959210] [robot2.bt_navigator]: Goal succeeded
+[controller_server-17] [INFO] [1796157685.148226425] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157685.459828270] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157685.480728897] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157685.481015549] [robot2.controller_server]: Reached the goal!
+[controller_server-3] [INFO] [1796157685.483262432] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157685.490295657] [robot2.bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796157685.859822849] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157685.880610941] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157685.880823447] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157685.900249335] [robot2.bt_navigator]: Goal succeeded
+[controller_server-17] [INFO] [1796157686.148222665] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157686.260137880] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157686.281121351] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157686.281441640] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157686.310571706] [robot2.bt_navigator]: Goal succeeded
+[controller_server-3] [INFO] [1796157686.483133616] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157686.660039770] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157686.681024893] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157686.681362332] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157686.710439289] [robot2.bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796157687.060213924] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157687.081055957] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157687.081275296] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157687.090705724] [robot2.bt_navigator]: Goal succeeded
+[controller_server-17] [INFO] [1796157687.214907739] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157687.483131169] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157687.660126348] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[bt_navigator-13] [INFO] [1796157687.670460142] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157687.670685294] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-13] [INFO] [1796157688.060356148] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[bt_navigator-13] [INFO] [1796157688.070642523] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157688.070907069] [robot2.bt_navigator]: Goal canceled
+[controller_server-17] [INFO] [1796157688.214896548] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157688.459742092] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[bt_navigator-13] [INFO] [1796157688.480111858] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157688.480391910] [robot2.bt_navigator]: Goal canceled
+[controller_server-3] [INFO] [1796157688.549794585] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157688.859802940] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157688.861951650] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157688.862292478] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157688.880068477] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157688.880578989] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-13] [INFO] [1796157689.259777711] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157689.281492446] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-17] [INFO] [1796157689.281553512] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157689.281729073] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157689.290145863] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157689.290345339] [robot2.bt_navigator]: Goal canceled
+[controller_server-3] [INFO] [1796157689.549800888] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157689.659891209] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157689.680732405] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157689.680964217] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157689.700457312] [robot2.bt_navigator]: Goal succeeded
+[bt_navigator-13] [INFO] [1796157690.060100580] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157690.081008214] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157690.081396587] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157690.100321962] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157690.100502998] [robot2.bt_navigator]: Goal canceled
+[controller_server-17] [INFO] [1796157690.281558877] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157690.459841477] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (2.49, 0.89)
+[controller_server-10] [INFO] [1796157690.481989720] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157690.482513084] [robot2.controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796157690.500307764] [robot2.bt_navigator]: Goal succeeded
+[controller_server-3] [INFO] [1796157690.616484608] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-6] [ERROR] [1796157690.731240687] [robot1.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-6] [INFO] [1796157690.731444349] [robot1.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-6] [INFO] [1796157690.731609521] [robot1.bt_navigator]: Goal canceled
+[controller_server-3] [INFO] [1796157690.749829949] [robot1.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-3] [INFO] [1796157690.749905036] [robot1.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157690.860125830] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (1.28, -3.11)
+[controller_server-10] [INFO] [1796157690.882488316] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-17] [INFO] [1796157691.281553836] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157691.949395422] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157692.348223405] [robot3.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157692.949399576] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157693.348229414] [robot3.controller_server]: Passing new path to controller.
+[bt_navigator-20] [ERROR] [1796157693.990217962] [robot3.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-20] [INFO] [1796157693.990515379] [robot3.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-20] [INFO] [1796157693.990725897] [robot3.bt_navigator]: Goal canceled
+[bt_navigator-13] [ERROR] [1796157693.990875497] [robot2.bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-13] [INFO] [1796157693.991002227] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-13] [INFO] [1796157693.991215583] [robot2.bt_navigator]: Goal canceled
+[controller_server-17] [INFO] [1796157694.014892251] [robot3.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-17] [INFO] [1796157694.014945531] [robot3.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-10] [INFO] [1796157694.016068271] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-10] [INFO] [1796157694.016128627] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-6] [INFO] [1796157694.060172197] [robot1.bt_navigator]: Begin navigating from current location (1.30, 2.33) to (3.52, -2.07)
+[bt_navigator-13] [INFO] [1796157694.060816169] [robot2.bt_navigator]: Begin navigating from current location (2.41, 0.97) to (4.15, -2.14)
+[bt_navigator-20] [INFO] [1796157694.061211472] [robot3.bt_navigator]: Begin navigating from current location (0.59, -2.17) to (3.20, -2.80)
+[controller_server-17] [INFO] [1796157694.082088894] [robot3.controller_server]: Received a goal, begin computing control effort.
+[controller_server-3] [INFO] [1796157694.082144257] [robot1.controller_server]: Received a goal, begin computing control effort.
+[controller_server-10] [INFO] [1796157694.082580091] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-17] [INFO] [1796157695.148898567] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157695.149007420] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157695.149502634] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157696.148910236] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157696.149022055] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157696.149506463] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157697.215591465] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157697.215671180] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157697.216177266] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157698.215580438] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157698.215679364] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157698.216244033] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157699.215585739] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157699.282354971] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157699.282858027] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157700.282286179] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157700.282340563] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157700.282838317] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157701.282260674] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157701.282340190] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157701.282847948] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157702.282241088] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157702.349011633] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157702.349505033] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157703.348910888] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157703.349018129] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157703.349617843] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157704.348919719] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157704.415673980] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157704.416171536] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157705.348914529] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157705.415672144] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157705.416171126] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157706.415591931] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157706.415676201] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157706.416230281] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157707.415583316] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157707.482337095] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157707.482838895] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157708.482289641] [robot3.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157708.482341435] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157708.482839374] [robot2.controller_server]: Passing new path to controller.
+[controller_server-17] [INFO] [1796157708.949223897] [robot3.controller_server]: Reached the goal!
+[bt_navigator-20] [INFO] [1796157708.971572206] [robot3.bt_navigator]: Goal succeeded
+[controller_server-3] [INFO] [1796157709.482349275] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157709.482848323] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157710.261326628] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157710.261681011] [robot2.bt_navigator]: Begin navigating from current location (-0.42, 1.50) to (4.11, -1.97)
+[controller_server-3] [INFO] [1796157710.549009983] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157710.549522459] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157711.260737247] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157711.261134871] [robot1.bt_navigator]: Begin navigating from current location (-0.49, 1.36) to (3.63, -2.18)
+[controller_server-3] [INFO] [1796157711.549004979] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157711.549510860] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157712.060645094] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157712.060832775] [robot1.bt_navigator]: Begin navigating from current location (-0.61, 1.23) to (3.42, -2.45)
+[bt_navigator-13] [INFO] [1796157712.061342252] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157712.061643530] [robot2.bt_navigator]: Begin navigating from current location (-0.65, 1.35) to (3.80, -2.29)
+[bt_navigator-13] [INFO] [1796157712.261278601] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157712.261512070] [robot2.bt_navigator]: Begin navigating from current location (-0.65, 1.35) to (3.57, -2.54)
+[bt_navigator-6] [INFO] [1796157712.460646871] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157712.460901800] [robot1.bt_navigator]: Begin navigating from current location (-0.68, 1.17) to (3.16, -2.72)
+[bt_navigator-13] [INFO] [1796157712.461356281] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157712.461705303] [robot2.bt_navigator]: Begin navigating from current location (-0.65, 1.35) to (3.38, -2.73)
+[controller_server-3] [INFO] [1796157712.615684124] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157712.616177916] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157713.615669390] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157713.616178591] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157714.261289814] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157714.261562138] [robot2.bt_navigator]: Begin navigating from current location (-0.97, 1.33) to (3.43, -2.57)
+[controller_server-3] [INFO] [1796157714.615671902] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157714.616173199] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157715.682360476] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157715.689662015] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157716.260676731] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157716.261029250] [robot1.bt_navigator]: Begin navigating from current location (-1.23, 0.85) to (3.22, -2.87)
+[controller_server-3] [INFO] [1796157716.682435956] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157716.682836915] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157717.682387259] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157717.749513835] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157718.263471464] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157718.263747323] [robot2.bt_navigator]: Begin navigating from current location (-1.76, 1.32) to (3.42, -2.38)
+[controller_server-3] [INFO] [1796157718.749015397] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157718.749503342] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157719.460682115] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157719.462073344] [robot1.bt_navigator]: Begin navigating from current location (-1.64, 0.41) to (3.34, -2.95)
+[controller_server-3] [INFO] [1796157719.749007033] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157719.816169723] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157720.815685526] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157720.816166198] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157721.261326819] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157721.261655959] [robot2.bt_navigator]: Begin navigating from current location (-2.20, 1.03) to (3.32, -2.26)
+[controller_server-3] [INFO] [1796157721.815682234] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157721.816233740] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157722.060684005] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157722.060966960] [robot1.bt_navigator]: Begin navigating from current location (-1.86, -0.10) to (3.48, -3.02)
+[controller_server-3] [INFO] [1796157722.815733828] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157722.882844310] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157723.882350795] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157723.882867474] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157724.882347158] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157724.882847681] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1796157725.660626626] [robot1.bt_navigator]: Received goal preemption request
+[bt_navigator-6] [INFO] [1796157725.660900589] [robot1.bt_navigator]: Begin navigating from current location (-1.65, -0.71) to (3.42, -3.20)
+[controller_server-3] [INFO] [1796157725.882354606] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157725.949513957] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157726.861323310] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157726.861653098] [robot2.bt_navigator]: Begin navigating from current location (-1.97, 0.17) to (3.40, -2.12)
+[controller_server-3] [INFO] [1796157726.949008097] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157726.949506808] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157727.949030707] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157728.016169541] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157728.461359951] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157728.461729274] [robot2.bt_navigator]: Begin navigating from current location (-1.71, -0.03) to (3.47, -1.93)
+[controller_server-3] [INFO] [1796157729.015671873] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157729.016178902] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157730.015680843] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157730.082907433] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157730.461299046] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157730.461628315] [robot2.bt_navigator]: Begin navigating from current location (-1.35, -0.25) to (3.53, -1.78)
+[controller_server-3] [INFO] [1796157731.015672332] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157731.082846243] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157732.082350184] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157732.082886003] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157733.082361186] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157733.149502200] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157733.461477617] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157733.461817808] [robot2.bt_navigator]: Begin navigating from current location (-0.82, -0.56) to (3.60, -1.58)
+[controller_server-3] [INFO] [1796157734.082348564] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157734.149509308] [robot2.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157734.661326103] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157734.661716281] [robot2.bt_navigator]: Begin navigating from current location (-0.58, -0.63) to (3.64, -1.43)
+[controller_server-3] [INFO] [1796157735.149017824] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157735.149521838] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157736.149013081] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157736.216208541] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157737.215674967] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157737.216169865] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157738.215681586] [robot1.controller_server]: Passing new path to controller.
+[bt_navigator-13] [INFO] [1796157738.261309350] [robot2.bt_navigator]: Received goal preemption request
+[bt_navigator-13] [INFO] [1796157738.261522281] [robot2.bt_navigator]: Begin navigating from current location (0.17, -0.68) to (3.65, -1.28)
+[controller_server-10] [INFO] [1796157738.282836909] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157739.282337393] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157739.282847058] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157740.282337371] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157740.282843265] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157741.282346093] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157741.349505229] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157742.349006923] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157742.349503462] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157743.349007511] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157743.416178169] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157744.415710049] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157744.416177441] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157745.415679368] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157745.416577302] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157746.415672880] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157746.482845750] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157747.482347516] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157747.482850022] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157748.482350758] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157748.482843308] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157749.482353841] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157749.549504001] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157750.549022938] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157750.549547974] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157751.549009241] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157751.616173291] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157752.549020403] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157752.616181568] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157753.615675828] [robot1.controller_server]: Passing new path to controller.
+[controller_server-10] [INFO] [1796157753.682846988] [robot2.controller_server]: Passing new path to controller.
+[controller_server-3] [INFO] [1796157754.482632193] [robot1.controller_server]: Reached the goal!
+[bt_navigator-6] [INFO] [1796157754.510580978] [robot1.bt_navigator]: Goal succeeded
+[controller_server-10] [INFO] [1796157754.682845844] [robot2.controller_server]: Passing new path to controller.
