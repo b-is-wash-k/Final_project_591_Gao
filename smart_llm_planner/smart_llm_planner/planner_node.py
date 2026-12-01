@@ -34,7 +34,7 @@ class PlannerNode(Node):
     def __init__(self):
         super().__init__('smart_llm_planner')
         p = {
-            'model': 'gemini-2.5-flash',
+            'model': 'gemini-3.8-flash',
             'api_key': API_KEY_PLACEHOLDER,
             'temperature': 0.0,
             'request_timeout_s': 60.0,
