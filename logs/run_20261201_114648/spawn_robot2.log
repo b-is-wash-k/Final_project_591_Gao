@@ -1,0 +1,12 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-11-46-57-677672-air-lab-ncsu-XPS-16-9640-384086
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [384140]
+[INFO] [create-2]: process started with pid [384141]
+[parameter_bridge-1] 1796143618.055067 [0] parameter_: Failed to find a free participant index for domain 0
+[parameter_bridge-1] [ERROR] [1796143618.055169137] [rmw_cyclonedds_cpp]: rmw_create_node: failed to create domain, error Error
+[parameter_bridge-1] terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+[parameter_bridge-1]   what():  failed to initialize rcl node: error not set, at ./src/rcl/node.c:252
+[create-2] [INFO] [1796143618.064589235] [robot2.ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1796143618.306062040] [robot2.ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 384141]
+[ERROR] [parameter_bridge-1]: process has died [pid 384140, exit code -6, cmd '/opt/ros/jazzy/lib/ros_gz_bridge/parameter_bridge --ros-args -r __ns:=/robot2 --params-file /tmp/launch_params_ucet995j'].

@@ -1,0 +1,159 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e2_reallocation.yaml
+[run] Gazebo  (worlds/e2_reallocation.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_113116
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_113116/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.53s] world state: rooms known ['1,1']; tasks ['HOLD:S1', 'CROSS:D1']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.11s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] planner: SMART-LLM (Gemini), smart_llm_planner/
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[planner] [INFO] [1796142695.642926636] [smart_llm_planner]: SMART-LLM planner up; model=gemini-3.5-flash-lite; waiting for /team/world_state
+[planner] [INFO] [1796142695.646417149] [smart_llm_planner]: planning; triggers: ['initial world state']
+[executor] [   4.19s] mission: {"event": "mission_started", "time": 1796142698.3956301, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "HOLD:S1"}}
+[executor] [   4.20s] robot2: new task CROSS:D1
+[executor] [   4.20s] robot3: new task HOLD:S1
+[planner] [INFO] [1796142698.396594215] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'HOLD:S1'}
+[  18.04s] switch S1 (red hold) -> ON
+[  18.04s] door D1 -> OPEN
+[planner] [INFO] [1796142708.247814077] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D1 open -> True']
+[planner] [INFO] [1796142710.925656172] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'HOLD:S1'}
+[  25.52s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2']
+[planner] [INFO] [1796142715.725323385] [smart_llm_planner]: planning; triggers: ['found room 1,2', 'found switch S2', 'found switch S3', 'found door D2', 'found task ACTIVATE:S2', 'found task ACTIVATE:S3', 'found task CROSS:D2']
+[executor] [  24.31s] robot2: CROSS:D1 done
+[planner] [WARN] [1796142719.921157425] [smart_llm_planner]: invalid plan after 2 attempts, robots keep their tasks: ['robot1: ACTIVATE:S3 is unreachable for robot1 (no cost entry)']
+[planner] [INFO] [1796142719.924290697] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D1']
+[executor] [  31.47s] robot2: new task ACTIVATE:S2
+[planner] [INFO] [1796142725.673399318] [smart_llm_planner]: plan (5.7 s, 2 attempt(s)): {'robot1': 'WAIT', 'robot2': 'ACTIVATE:S2', 'robot3': 'HOLD:S1'}
+[  41.51s] switch S2 (blue latch) -> ON
+[  41.51s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2']
+[planner] [INFO] [1796142731.715461313] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True']
+[executor] [  37.71s] robot2: ACTIVATE:S2 done
+[executor] [  42.56s] robot1: new task ACTIVATE:S3
+[executor] [  42.56s] robot3: new task CROSS:D1 (was HOLD:S1)
+[planner] [INFO] [1796142736.763030806] [smart_llm_planner]: plan (5.0 s, 1 attempt(s)): {'robot1': 'ACTIVATE:S3', 'robot2': 'WAIT', 'robot3': 'CROSS:D1'}
+[planner] [INFO] [1796142736.764145337] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S2']
+[  48.80s] switch S1 (red hold) -> OFF
+[executor] [  46.93s] robot1: new task CROSS:D1 (was ACTIVATE:S3)
+[executor] [  46.93s] robot3: new task ACTIVATE:S3 (was CROSS:D1)
+[planner] [INFO] [1796142741.127144715] [smart_llm_planner]: plan (4.4 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'WAIT', 'robot3': 'ACTIVATE:S3'}
+[planner] [INFO] [1796142741.129246970] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False']
+[executor] [  50.95s] robot1: new task ACTIVATE:S3 (was CROSS:D1)
+[executor] [  50.95s] robot3: new task CROSS:D1 (was ACTIVATE:S3)
+[planner] [INFO] [1796142745.146905218] [smart_llm_planner]: plan (4.0 s, 1 attempt(s)): {'robot1': 'ACTIVATE:S3', 'robot2': 'WAIT', 'robot3': 'CROSS:D1'}
+[executor] [  59.51s] robot3: CROSS:D1 done
+[planner] [INFO] [1796142753.806513108] [smart_llm_planner]: planning; triggers: ['robot3 finished CROSS:D1']
+[executor] [  65.24s] robot1: new task CROSS:D1 (was ACTIVATE:S3)
+[executor] [  65.24s] robot3: new task ACTIVATE:S3
+[planner] [INFO] [1796142759.446023262] [smart_llm_planner]: plan (5.6 s, 2 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'WAIT', 'robot3': 'ACTIVATE:S3'}
+[executor] [  76.51s] robot3: odometry is off by 0.25 m and -80 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  78.11s] robot1: odometry is off by 0.28 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  80.11s] robot1: odometry is off by 0.56 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  80.91s] robot3: odometry is off by 0.51 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  81.51s] robot1: CROSS:D1 done
+[planner] [INFO] [1796142775.783266151] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[executor] [  81.71s] robot1: odometry is off by 0.81 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  81.91s] robot3: odometry is off by 0.82 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  82.71s] robot3: odometry is off by 1.09 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  83.51s] robot3: odometry is off by 1.36 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  84.31s] robot3: odometry is off by 1.63 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[planner] [INFO] [1796142778.867637066] [smart_llm_planner]: plan (3.1 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D2', 'robot3': 'ACTIVATE:S3'}
+[executor] [  84.67s] robot1: new task CROSS:D1
+[executor] [  84.67s] robot2: new task CROSS:D2
+[executor] [  85.11s] robot3: odometry is off by 1.90 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  85.91s] robot3: odometry is off by 2.16 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  86.71s] robot3: odometry is off by 2.42 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  87.51s] robot3: odometry is off by 2.70 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  88.31s] robot3: odometry is off by 2.96 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  89.11s] robot3: odometry is off by 3.23 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  89.91s] robot3: odometry is off by 3.50 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  90.71s] robot3: odometry is off by 3.77 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  91.51s] robot3: odometry is off by 4.04 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  92.31s] robot3: odometry is off by 4.30 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  93.11s] robot3: odometry is off by 4.57 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  93.91s] robot3: odometry is off by 4.84 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  94.71s] robot3: odometry is off by 5.09 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  99.15s] switch S3 (red latch) -> ON
+[  99.15s] door D2 -> OPEN
+[  99.15s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2']
+[planner] [INFO] [1796142789.357674597] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S3 removed', 'switch S3 active -> True', 'door D2 open -> True']
+[executor] [  95.31s] robot3: ACTIVATE:S3 done
+[executor] [  96.11s] robot3: odometry is off by 5.37 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [  96.71s] robot1: CROSS:D1 done
+[executor] [  97.37s] robot1: new task CROSS:D1
+[planner] [INFO] [1796142791.569758001] [smart_llm_planner]: plan (2.2 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D2', 'robot3': 'WAIT'}
+[planner] [INFO] [1796142791.571415655] [smart_llm_planner]: planning; triggers: ['robot3 finished ACTIVATE:S3', 'robot1 finished CROSS:D1']
+[planner] [INFO] [1796142793.918350137] [smart_llm_planner]: plan (2.3 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D2', 'robot3': 'WAIT'}
+[ 106.95s] world state: rooms known ['1,1', '1,2', '2,2']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'EXIT']
+[planner] [INFO] [1796142797.157301961] [smart_llm_planner]: planning; triggers: ['found room 2,2', 'found task EXIT']
+[executor] [ 105.91s] robot2: CROSS:D2 done
+[executor] [ 106.91s] robot1: new task CROSS:D2 (was CROSS:D1)
+[executor] [ 106.91s] robot2: new task EXIT
+[planner] [INFO] [1796142801.117043567] [smart_llm_planner]: plan (4.0 s, 2 attempt(s)): {'robot1': 'CROSS:D2', 'robot2': 'EXIT', 'robot3': 'WAIT'}
+[planner] [INFO] [1796142801.118829789] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D2']
+[executor] [ 109.70s] robot1: new task CROSS:D1 (was CROSS:D2)
+[executor] [ 109.70s] robot3: new task CROSS:D2
+[planner] [INFO] [1796142803.906770268] [smart_llm_planner]: plan (2.8 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT', 'robot3': 'CROSS:D2'}
+[executor] [ 113.91s] robot2: EXIT done
+[planner] [INFO] [1796142808.207755784] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[executor] [ 116.91s] robot1: CROSS:D1 done
+[planner] [INFO] [1796142811.458485904] [smart_llm_planner]: plan (3.2 s, 2 attempt(s)): {'robot1': 'WAIT', 'robot2': 'EXIT', 'robot3': 'CROSS:D2'}
+[planner] [INFO] [1796142811.460299078] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[executor] [ 119.92s] robot1: new task CROSS:D2
+[executor] [ 119.92s] robot3: WAIT (stops CROSS:D2)
+[planner] [INFO] [1796142814.122733686] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'CROSS:D2', 'robot2': 'EXIT', 'robot3': 'WAIT'}
+[planner] [INFO] [1796142814.182801544] [smart_llm_planner]: planning; triggers: ['robot3 finished CROSS:D2']
+[executor] [ 122.71s] robot1: odometry is off by 1.10 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 123.91s] robot1: odometry is off by 1.39 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[planner] [INFO] [1796142818.665125337] [smart_llm_planner]: plan (4.5 s, 2 attempt(s)): {'robot1': 'CROSS:D2', 'robot2': 'EXIT', 'robot3': 'WAIT'}
+[executor] [ 125.11s] robot1: odometry is off by 1.68 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 126.11s] robot1: odometry is off by 1.93 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 127.31s] robot1: odometry is off by 2.23 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 128.51s] robot1: odometry is off by 2.52 m and -65 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 129.71s] robot1: odometry is off by 2.81 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 130.91s] robot1: odometry is off by 3.11 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 132.11s] robot1: odometry is off by 3.41 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 133.31s] robot1: odometry is off by 3.70 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 134.51s] robot1: odometry is off by 3.99 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 135.71s] robot1: odometry is off by 4.28 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 136.71s] robot1: CROSS:D2 done
+[planner] [INFO] [1796142831.000336984] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D2']
+[executor] [ 137.31s] robot1: odometry is off by 4.54 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 139.37s] robot1: new task EXIT
+[executor] [ 139.37s] robot3: new task CROSS:D2
+[planner] [INFO] [1796142833.576755124] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'CROSS:D2'}
+[executor] [ 141.51s] robot1: odometry is off by 4.83 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 142.71s] robot1: odometry is off by 5.10 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 143.91s] robot1: odometry is off by 5.38 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 145.11s] robot1: odometry is off by 5.66 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 146.31s] robot1: odometry is off by 5.94 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 147.51s] robot1: odometry is off by 6.22 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 148.51s] robot1: EXIT done
+[planner] [INFO] [1796142842.749779109] [smart_llm_planner]: planning; triggers: ['robot1 finished EXIT']
+[executor] [ 149.51s] robot1: odometry is off by 6.48 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 150.74s] robot3: new task EXIT (was CROSS:D2)
+[planner] [INFO] [1796142844.936084268] [smart_llm_planner]: plan (2.2 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[executor] [ 152.71s] robot3: odometry is off by 5.63 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 153.51s] robot3: odometry is off by 5.89 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 154.31s] robot3: odometry is off by 6.14 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 155.11s] robot3: odometry is off by 6.40 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 155.91s] robot3: odometry is off by 6.65 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 156.71s] robot3: odometry is off by 6.91 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 157.51s] robot3: odometry is off by 7.18 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 158.31s] robot3: odometry is off by 7.43 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 159.11s] robot3: odometry is off by 7.71 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 159.91s] robot3: odometry is off by 7.97 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 161.11s] robot3: odometry is off by 8.25 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 161.31s] robot3: EXIT done
+[executor] [ 161.31s] all robots are at the exit
+[executor] [ 161.31s] mission: {"event": "mission_complete", "time": 1796142855.5115714, "t_since_first_plan": 157.12, "exit_times": {"robot1": 144.32, "robot2": 109.72, "robot3": 157.12}}
+[planner] [INFO] [1796142855.517737439] [smart_llm_planner]: planning; triggers: ['robot3 finished EXIT']
+
+[run] stopping everything this script started...
+[run] stopped. Logs are in logs/run_20261201_113116

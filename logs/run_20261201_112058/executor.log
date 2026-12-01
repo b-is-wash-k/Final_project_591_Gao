@@ -1,0 +1,30 @@
+[   0.11s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[   3.78s] mission: {"event": "mission_started", "time": 1796142079.0412314, "plan": {"robot1": "CROSS:D1", "robot2": "WAIT"}}
+[   3.78s] robot1: new task CROSS:D1
+[  19.11s] robot1: CROSS:D1 done
+[  19.56s] robot1: new task CROSS:D3
+[  19.56s] robot2: new task ACTIVATE:S1
+[  23.13s] robot2: new task CROSS:D1 (was ACTIVATE:S1)
+[  33.91s] robot1: CROSS:D3 done
+[  34.04s] robot1: new task ACTIVATE:S2
+[  35.11s] robot2: CROSS:D1 done
+[  36.83s] robot2: new task ACTIVATE:S1
+[  40.71s] robot1: ACTIVATE:S2 done
+[  43.24s] robot1: new task CROSS:D3
+[  46.45s] robot1: new task CROSS:D2 (was CROSS:D3)
+[  46.91s] robot2: ACTIVATE:S1 done
+[  49.09s] robot1: new task CROSS:D1 (was CROSS:D2)
+[  49.09s] robot2: new task CROSS:D2
+[  49.12s] robot1: Nav2 goal (-2.9, 0.0) for CROSS:D1 failed (aborted, 1x); retrying in 2 s
+[  51.27s] robot1: new task CROSS:D3 (was CROSS:D1)
+[  58.71s] robot2: CROSS:D2 done
+[  61.11s] robot1: CROSS:D3 done
+[  61.42s] robot1: new task CROSS:D2
+[  61.42s] robot2: new task EXIT
+[  66.51s] robot2: EXIT done
+[  76.11s] robot1: CROSS:D2 done
+[  78.27s] robot1: new task EXIT
+[  87.11s] robot1: odometry is off by 0.28 m and -87 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  87.71s] robot1: EXIT done
+[  87.71s] all robots are at the exit
+[  87.71s] mission: {"event": "mission_complete", "time": 1796142162.967812, "t_since_first_plan": 83.93, "exit_times": {"robot1": 83.93, "robot2": 62.73}}

@@ -1,0 +1,37 @@
+[   0.12s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   4.55s] mission: {"event": "mission_started", "time": 1796142495.0731125, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "HOLD:S1"}}
+[   4.55s] robot2: new task CROSS:D1
+[   4.55s] robot3: new task HOLD:S1
+[  25.92s] robot2: CROSS:D1 done
+[  26.26s] robot1: new task CROSS:D1
+[  26.26s] robot2: new task ACTIVATE:S2
+[  29.94s] robot2: WAIT (stops ACTIVATE:S2)
+[  34.55s] robot2: new task ACTIVATE:S2
+[  37.72s] robot2: ACTIVATE:S2 done
+[  46.00s] robot1: new task ACTIVATE:S3 (was CROSS:D1)
+[  60.52s] robot1: ACTIVATE:S3 done
+[  63.79s] robot2: new task CROSS:D2
+[  63.79s] robot3: new task CROSS:D1 (was HOLD:S1)
+[  68.13s] robot3: new task HOLD:S1 (was CROSS:D1)
+[  71.16s] robot3: new task CROSS:D1 (was HOLD:S1)
+[  81.32s] robot3: CROSS:D1 done
+[  84.92s] robot2: CROSS:D2 done
+[  86.81s] robot2: new task CROSS:D2
+[  86.81s] robot3: new task EXIT
+[  90.42s] robot1: new task CROSS:D2
+[  90.42s] robot2: new task EXIT (was CROSS:D2)
+[  90.42s] robot3: WAIT (stops EXIT)
+[  93.71s] robot3: new task CROSS:D1
+[ 102.92s] robot2: EXIT done
+[ 104.12s] robot3: CROSS:D1 done
+[ 106.06s] robot3: new task CROSS:D1
+[ 111.92s] robot1: CROSS:D2 done
+[ 114.59s] robot1: new task EXIT
+[ 117.72s] robot3: CROSS:D1 done
+[ 120.49s] robot3: new task CROSS:D2
+[ 122.12s] robot1: EXIT done
+[ 137.32s] robot3: CROSS:D2 done
+[ 139.58s] robot3: new task EXIT
+[ 148.92s] robot3: EXIT done
+[ 148.92s] all robots are at the exit
+[ 148.92s] mission: {"event": "mission_complete", "time": 1796142639.439432, "t_since_first_plan": 144.37, "exit_times": {"robot1": 117.57, "robot2": 98.37, "robot3": 144.37}}

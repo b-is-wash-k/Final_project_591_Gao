@@ -1,0 +1,4 @@
+[   0.00s] baseline planner up; waiting for /team/world_state
+[   0.01s] plan: robot1 HOLD:S1 (opens D1 for robot2), robot2 CROSS:D1 (crosses D1 once it opens)
+[  19.85s] plan: robot1 HOLD:S1 (holds S1 until another switch keeps D1 open, then crosses), robot2 ACTIVATE:S2 (opens D1 for robot1)
+[  27.03s] plan: robot1 EXIT (can reach the exit), robot2 EXIT (can reach the exit)

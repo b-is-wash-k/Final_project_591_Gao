@@ -424,6 +424,17 @@ done
 
 Keep the computer awake during a batch (turn off automatic suspend and lid-close sleep). A suspend in the middle of a trial cuts the ROS network, and that trial is lost.
 
+### The full experiment plan
+
+`scripts/run_experiment_plan.sh` runs the whole experiment table: Maze 1–4 (`e1_basic`, `e2_reallocation`, `e3_disruption`, `e4_cooperation`), 3 trials with the LLM planner then 3 with the conventional planner per maze, 24 trials in all. It keeps the computer awake, logs everything to `results/experiment_plan.log`, and rebuilds the table after every trial in `results/experiment_table.csv` and `.md`, with the columns Maze, Planner, Trial, Success (Y/N), Speed (s), Total Distance (m), Planning Time (s), Invalid Plans (%), Idle time (s) and Trial Done?. The `.md` file also has a per-maze summary and the trial ids. It can be stopped at any time; running it again continues with the next trial that isn't done.
+
+```bash
+./scripts/run_experiment_plan.sh --gui --pause   # Gazebo window; waits for Enter before each trial (to start a recording)
+./scripts/run_experiment_plan.sh                 # headless, all 24 trials
+./scripts/run_experiment_plan.sh --status        # print the table
+```
+
+
 ## Running each part manually
 
 The same as `run.sh`, one terminal per part. Run every terminal from the repository root.

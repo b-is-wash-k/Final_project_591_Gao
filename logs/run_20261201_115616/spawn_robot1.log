@@ -1,0 +1,19 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-11-56-25-598886-air-lab-ncsu-XPS-16-9640-394173
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [394227]
+[INFO] [parameter_bridge-2]: process started with pid [394228]
+[INFO] [create-3]: process started with pid [394230]
+[parameter_bridge-2] [INFO] [1796144185.982625783] [clock_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[create-3] [INFO] [1796144185.986751442] [robot1.ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796144186.378589965] [robot1.ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 394230]
+[parameter_bridge-1] [INFO] [1796144186.981046831] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144187.047917543] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144187.050890874] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144187.053347534] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144187.054521232] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144187.055373623] [robot1.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796144530.767056817] [rclcpp]: signal_handler(signum=15)
+[parameter_bridge-2] [INFO] [1796144530.767076942] [rclcpp]: signal_handler(signum=15)
+[INFO] [parameter_bridge-1]: process has finished cleanly [pid 394227]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 394228]

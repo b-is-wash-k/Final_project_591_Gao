@@ -11,7 +11,7 @@
 #   ./scripts/run_trials.sh --planner smart_llm -n 3 --time-limit 600 --gui
 #   ./scripts/run_trials.sh --planner conventional -n 3 --scenario config/mazes/e1_basic.yaml
 # --scenario picks the maze (default config/scenario.yaml); its scenario.id goes into the trial id
-# and the CSV's scenario column.
+# and the CSV's scenario column. --show also prints the simulation log (run.log) in this terminal.
 # --planner smart_llm needs GEMINI_API_KEY; a .env file in the repository root is loaded if present.
 # Ctrl+C stops the current trial (its row is still written, end_reason "interrupted") and the run.
 
@@ -24,13 +24,14 @@ CALLER_DIR=$PWD
 cd "$(dirname "$(readlink -f "$0")")/.." || exit 1   # the repository root
 
 PY=/usr/bin/python3
-PLANNER=""; N=1; LIMIT=600; RUN_ARGS=(--headless); SCENARIO=config/scenario.yaml
+PLANNER=""; N=1; LIMIT=600; RUN_ARGS=(--headless); SCENARIO=config/scenario.yaml; SHOW=0
 while (($#)); do
   case "$1" in
     --planner) PLANNER=${2:-}; shift 2 ;;
     -n) N=${2:-}; shift 2 ;;
     --time-limit) LIMIT=${2:-}; shift 2 ;;
     --gui) RUN_ARGS=(); shift ;;
+    --show) SHOW=1; shift ;;
     --scenario) SCENARIO=$(cd "$CALLER_DIR" && readlink -f -- "${2:-}"); shift 2 ;;
     -h|--help) sed -n '2,16p' "$0"; exit 0 ;;
     *) echo "unknown option: $1 (see ./scripts/run_trials.sh --help)"; exit 1 ;;
@@ -64,7 +65,11 @@ for ((i = 1; i <= N && !STOP; i++)); do
   mkdir -p "$dir"
   say "trial $i/$N: $id (simulation log: $dir/run.log)"
 
-  ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" --scenario "$SCENARIO" > "$dir/run.log" 2>&1 &
+  if ((SHOW)); then          # run.log and this terminal
+    ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" --scenario "$SCENARIO" > >(tee "$dir/run.log") 2>&1 &
+  else
+    ./scripts/run.sh "${RUN_ARGS[@]}" --planner "$PLANNER" --scenario "$SCENARIO" > "$dir/run.log" 2>&1 &
+  fi
   RUN=$!
   $PY scripts/trial_logger.py --planner "$PLANNER" --trial-id "$id" --out-dir "$dir" \
       --csv results/trials.csv --time-limit "$LIMIT" --scenario "$SCENARIO" &

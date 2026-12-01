@@ -1,0 +1,2 @@
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2']
+[   0.44s] world state: rooms known ['1,1']; tasks ['HOLD:S1', 'CROSS:D1']
