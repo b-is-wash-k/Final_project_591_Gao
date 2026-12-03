@@ -1,0 +1,41 @@
+[   0.12s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   2.68s] mission: {"event": "mission_started", "time": 1796279395.62992, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D4"}}
+[   2.68s] robot2: new task CROSS:D1
+[   2.68s] robot3: new task CROSS:D4
+[  10.59s] robot1: new task CROSS:D8
+[  13.92s] robot3: CROSS:D4 done
+[  13.94s] robot3: new task ACTIVATE:S4
+[  24.72s] robot2: CROSS:D1 done
+[  25.02s] robot2: new task CROSS:D5
+[  25.02s] robot3: WAIT (stops ACTIVATE:S4)
+[  41.72s] robot2: CROSS:D5 done
+[  41.74s] robot2: new task CROSS:D9
+[  41.74s] robot3: new task HOLD:S5
+[  45.32s] robot1: CROSS:D8 done
+[  52.32s] robot2: waiting at closed D9 for ['HOLD:S5']
+[  52.38s] robot1: new task CROSS:D9
+[  52.39s] robot2: WAIT (stops CROSS:D9)
+[  69.92s] robot2: odometry is off by 0.26 m and -1 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  78.12s] robot1: CROSS:D9 done
+[  78.16s] robot1: new task CROSS:D6
+[  78.16s] robot2: new task CROSS:D9
+[  86.92s] robot2: CROSS:D9 done
+[  87.00s] robot2: new task ACTIVATE:S6
+[  89.12s] robot1: odometry is off by 0.25 m and -5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  93.80s] robot2: new task CROSS:D3 (was ACTIVATE:S6)
+[  94.92s] robot1: CROSS:D6 done
+[  94.94s] robot1: new task ACTIVATE:S7
+[ 116.94s] robot1: new task CROSS:D10 (was ACTIVATE:S7)
+[ 127.29s] robot3: new task ACTIVATE:S2 (was HOLD:S5)
+[ 128.72s] robot2: CROSS:D3 done
+[ 128.74s] robot2: new task ACTIVATE:S3
+[ 129.32s] robot1: odometry is off by 0.50 m and -5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 130.52s] robot1: CROSS:D10 done
+[ 130.60s] robot1: new task EXIT
+[ 130.60s] robot2: new task EXIT (was ACTIVATE:S3)
+[ 130.60s] robot3: new task EXIT (was ACTIVATE:S2)
+[ 142.32s] robot1: EXIT done
+[ 181.52s] robot3: EXIT done
+[ 189.32s] robot2: EXIT done
+[ 189.32s] all robots are at the exit
+[ 189.32s] mission: {"event": "mission_complete", "time": 1796279582.2662718, "t_since_first_plan": 186.64, "exit_times": {"robot1": 139.64, "robot2": 186.64, "robot3": 178.84}}

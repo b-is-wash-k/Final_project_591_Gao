@@ -1,0 +1,252 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e5_multiroute.yaml
+[run] Gazebo  (worlds/e5_multiroute.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261203_130017
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-9.0, 3.0)
+[run] spawn robot2 at (-9.0, 2.0)
+[run] spawn robot3 at (-9.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261203_130017/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.27s] door D1 -> OPEN
+[   0.27s] door D3 -> OPEN
+[   0.27s] door D4 -> OPEN
+[   0.27s] door D6 -> OPEN
+[   0.27s] door D8 -> OPEN
+[   0.27s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D4']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.11s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] planner: SMART-LLM (Gemini), smart_llm_planner/
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[planner] [INFO] [1796320836.371691914] [smart_llm_planner]: SMART-LLM planner up; model=gemini-3.5-flash-lite; waiting for /team/world_state
+[planner] [INFO] [1796320836.374031492] [smart_llm_planner]: planning; triggers: ['initial world state']
+[executor] [   4.57s] mission: {"event": "mission_started", "time": 1796320839.6090524, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D4"}}
+[executor] [   4.57s] robot2: new task CROSS:D1
+[executor] [   4.57s] robot3: new task CROSS:D4
+[planner] [INFO] [1796320839.611797499] [smart_llm_planner]: plan (3.2 s, 1 attempt(s)): {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'CROSS:D4'}
+[  20.38s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S4', 'CROSS:D1', 'CROSS:D4', 'CROSS:D8']
+[planner] [INFO] [1796320851.847221863] [smart_llm_planner]: planning; triggers: ['found room 2,1', 'found switch S4', 'found door D8', 'found task ACTIVATE:S4', 'found task CROSS:D8']
+[executor] [  20.21s] robot1: new task CROSS:D8
+[executor] [  20.21s] robot3: new task ACTIVATE:S4 (was CROSS:D4)
+[planner] [INFO] [1796320855.250108228] [smart_llm_planner]: plan (3.4 s, 1 attempt(s)): {'robot1': 'CROSS:D8', 'robot2': 'CROSS:D1', 'robot3': 'ACTIVATE:S4'}
+[  35.46s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S4', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[planner] [INFO] [1796320866.917601318] [smart_llm_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D2', 'found door D5', 'found task CROSS:D2', 'found task CROSS:D5', 'found task HOLD:S1']
+[  38.83s] switch S4 (blue latch) -> ON
+[  38.83s] door D5 -> OPEN
+[  38.83s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[executor] [  35.31s] robot3: ACTIVATE:S4 done
+[executor] [  35.51s] robot2: CROSS:D1 done
+[executor] [  35.90s] robot1: new task HOLD:S1 (was CROSS:D8)
+[executor] [  35.90s] robot2: new task CROSS:D2
+[executor] [  35.90s] robot3: new task ACTIVATE:S4
+[planner] [INFO] [1796320870.938829395] [smart_llm_planner]: plan (4.0 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'ACTIVATE:S4'}
+[planner] [INFO] [1796320870.939707013] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S4 removed', 'switch S4 active -> True', 'door D5 open -> True', 'robot3 finished ACTIVATE:S4', 'robot2 finished CROSS:D1']
+[executor] [  35.91s] robot3: ACTIVATE:S4 done
+[executor] [  35.92s] robot2: Nav2 goal (-0.9, 2.0) for CROSS:D2 failed (aborted, 1x); retrying in 2 s
+[executor] [  35.92s] robot1: Nav2 goal (-2.5, 3.0) for HOLD:S1 failed (aborted, 1x); retrying in 2 s
+[executor] [  40.07s] robot1: new task CROSS:D8 (was HOLD:S1)
+[executor] [  40.07s] robot3: new task HOLD:S1
+[planner] [INFO] [1796320875.110484447] [smart_llm_planner]: plan (4.2 s, 1 attempt(s)): {'robot1': 'CROSS:D8', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S1'}
+[executor] [  55.31s] robot2: waiting at closed D2 for ['HOLD:S1']
+[planner] [INFO] [1796320890.377619709] [smart_llm_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[  61.97s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8', 'CROSS:D9']
+[planner] [INFO] [1796320895.088626185] [smart_llm_planner]: plan (4.7 s, 1 attempt(s)): {'robot1': 'CROSS:D8', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S1'}
+[planner] [INFO] [1796320895.089216200] [smart_llm_planner]: planning; triggers: ['found room 2,2', 'found switch S5', 'found door D9', 'found task CROSS:D9', 'found task HOLD:S5']
+[executor] [  65.54s] robot2: WAIT (stops CROSS:D2)
+[executor] [  65.54s] robot3: new task CROSS:D5 (was HOLD:S1)
+[planner] [INFO] [1796320900.579704571] [smart_llm_planner]: plan (5.5 s, 2 attempt(s)): {'robot1': 'CROSS:D8', 'robot2': 'WAIT', 'robot3': 'CROSS:D5'}
+[planner] [INFO] [1796320900.594113454] [smart_llm_planner]: planning; triggers: ['robot2 status waiting -> ok', 'robot2 finished CROSS:D2']
+[executor] [  66.71s] robot1: CROSS:D8 done
+[executor] [  71.35s] robot1: new task HOLD:S1
+[executor] [  71.35s] robot2: new task CROSS:D2
+[executor] [  71.35s] robot3: new task HOLD:S5 (was CROSS:D5)
+[planner] [INFO] [1796320906.385903038] [smart_llm_planner]: plan (5.8 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796320906.386672628] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D8']
+[executor] [  71.51s] robot2: waiting at closed D2 for ['HOLD:S1']
+[executor] [  76.48s] robot1: new task HOLD:S5 (was HOLD:S1)
+[executor] [  76.48s] robot3: new task HOLD:S1 (was HOLD:S5)
+[planner] [INFO] [1796320911.516910807] [smart_llm_planner]: plan (5.1 s, 1 attempt(s)): {'robot1': 'HOLD:S5', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S1'}
+[planner] [INFO] [1796320911.517912365] [smart_llm_planner]: planning; triggers: ['robot2 status ok -> waiting']
+[executor] [  80.94s] robot1: new task HOLD:S1 (was HOLD:S5)
+[executor] [  80.94s] robot3: new task HOLD:S5 (was HOLD:S1)
+[planner] [INFO] [1796320915.982493947] [smart_llm_planner]: plan (4.5 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S5'}
+[ 103.89s] switch S5 (red hold) -> ON
+[ 103.89s] door D9 -> OPEN
+[planner] [INFO] [1796320935.352387253] [smart_llm_planner]: planning; triggers: ['switch S5 active -> True', 'door D9 open -> True']
+[planner] [INFO] [1796320940.341176228] [smart_llm_planner]: plan (5.0 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S5'}
+[ 112.79s] switch S1 (red hold) -> ON
+[ 112.79s] door D2 -> OPEN
+[planner] [INFO] [1796320944.251237644] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D2 open -> True']
+[executor] [ 109.31s] robot2: D2 is open, crossing
+[planner] [INFO] [1796320948.817644498] [smart_llm_planner]: plan (4.6 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796320948.819223575] [smart_llm_planner]: planning; triggers: ['robot2 status waiting -> ok']
+[ 120.36s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9']
+[planner] [INFO] [1796320953.589219108] [smart_llm_planner]: plan (4.8 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D2', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796320953.592246332] [smart_llm_planner]: planning; triggers: ['found room 1,3', 'found switch S2', 'found door D3', 'found door D6', 'found task ACTIVATE:S2', 'found task CROSS:D3', 'found task CROSS:D6']
+[executor] [ 119.91s] robot2: CROSS:D2 done
+[executor] [ 123.11s] robot2: new task ACTIVATE:S2
+[planner] [INFO] [1796320958.147796844] [smart_llm_planner]: plan (4.6 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796320958.150427658] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D2']
+[executor] [ 127.00s] robot2: new task CROSS:D3 (was ACTIVATE:S2)
+[planner] [INFO] [1796320962.038651073] [smart_llm_planner]: plan (3.9 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'HOLD:S5'}
+[ 149.07s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9']
+[planner] [INFO] [1796320980.534215858] [smart_llm_planner]: planning; triggers: ['found room 1,4', 'found switch S3', 'found door D7', 'found task ACTIVATE:S3', 'found task CROSS:D7']
+[executor] [ 148.71s] robot2: CROSS:D3 done
+[planner] [INFO] [1796320983.792573887] [smart_llm_planner]: plan (3.3 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796320983.837640463] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D3']
+[executor] [ 152.62s] robot2: new task ACTIVATE:S3
+[planner] [INFO] [1796320987.663654017] [smart_llm_planner]: plan (3.8 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S3', 'robot3': 'HOLD:S5'}
+[ 169.61s] switch S3 (blue latch) -> ON
+[ 169.61s] door D7 -> OPEN
+[ 169.61s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9']
+[planner] [INFO] [1796321001.073030490] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S3 removed', 'switch S3 active -> True', 'door D7 open -> True']
+[executor] [ 166.11s] robot2: ACTIVATE:S3 done
+[executor] [ 169.38s] robot2: new task ACTIVATE:S2
+[planner] [INFO] [1796321004.416729707] [smart_llm_planner]: plan (3.3 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796321004.418926257] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S3']
+[executor] [ 174.08s] robot2: new task CROSS:D7 (was ACTIVATE:S2)
+[planner] [INFO] [1796321009.123296090] [smart_llm_planner]: plan (4.7 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D7', 'robot3': 'HOLD:S5'}
+[executor] [ 174.11s] robot2: Nav2 goal (7.5, -0.9) for CROSS:D7 failed (aborted, 1x); retrying in 2 s
+[ 197.19s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[planner] [INFO] [1796321028.656656765] [smart_llm_planner]: planning; triggers: ['found room 2,4', 'found door D10', 'found task CROSS:D10', 'found task EXIT']
+[executor] [ 196.91s] robot2: CROSS:D7 done
+[executor] [ 198.55s] robot2: new task CROSS:D7
+[planner] [INFO] [1796321033.587248185] [smart_llm_planner]: plan (4.9 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D7', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796321033.590709969] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D7']
+[executor] [ 202.18s] robot2: new task EXIT (was CROSS:D7)
+[planner] [INFO] [1796321037.218632158] [smart_llm_planner]: plan (3.6 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 215.11s] robot2: EXIT done
+[planner] [INFO] [1796321050.229419451] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[executor] [ 218.23s] robot1: new task CROSS:D1 (was HOLD:S1)
+[executor] [ 218.23s] robot3: new task CROSS:D5 (was HOLD:S5)
+[planner] [INFO] [1796321053.271195118] [smart_llm_planner]: plan (3.0 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT', 'robot3': 'CROSS:D5'}
+[ 228.01s] switch S1 (red hold) -> OFF
+[ 228.01s] door D2 -> CLOSED
+[planner] [INFO] [1796321059.477964169] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False', 'door D2 open -> False']
+[ 228.84s] switch S5 (red hold) -> OFF
+[ 228.84s] door D9 -> CLOSED
+[executor] [ 230.99s] robot1: new task HOLD:S1 (was CROSS:D1)
+[executor] [ 230.99s] robot3: new task CROSS:D8 (was CROSS:D5)
+[planner] [INFO] [1796321066.027954269] [smart_llm_planner]: plan (6.5 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'EXIT', 'robot3': 'CROSS:D8'}
+[planner] [INFO] [1796321066.029757384] [smart_llm_planner]: planning; triggers: ['switch S5 active -> False', 'door D9 open -> False']
+[executor] [ 237.22s] robot3: new task CROSS:D5 (was CROSS:D8)
+[planner] [INFO] [1796321072.259948052] [smart_llm_planner]: plan (6.2 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'EXIT', 'robot3': 'CROSS:D5'}
+[ 248.09s] switch S1 (red hold) -> ON
+[ 248.09s] door D2 -> OPEN
+[planner] [INFO] [1796321079.557379543] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D2 open -> True']
+[executor] [ 248.56s] robot1: new task CROSS:D9 (was HOLD:S1)
+[executor] [ 248.56s] robot3: new task HOLD:S5 (was CROSS:D5)
+[planner] [INFO] [1796321083.598489791] [smart_llm_planner]: plan (4.0 s, 1 attempt(s)): {'robot1': 'CROSS:D9', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[ 257.73s] switch S1 (red hold) -> OFF
+[ 257.73s] door D2 -> CLOSED
+[planner] [INFO] [1796321089.193913787] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False', 'door D2 open -> False']
+[planner] [INFO] [1796321092.806858674] [smart_llm_planner]: plan (3.6 s, 1 attempt(s)): {'robot1': 'CROSS:D9', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[ 272.95s] switch S5 (red hold) -> ON
+[ 272.95s] door D9 -> OPEN
+[planner] [INFO] [1796321104.418851574] [smart_llm_planner]: planning; triggers: ['switch S5 active -> True', 'door D9 open -> True']
+[executor] [ 274.39s] robot1: new task CROSS:D5 (was CROSS:D9)
+[planner] [INFO] [1796321109.425129614] [smart_llm_planner]: plan (5.0 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 289.51s] robot1: CROSS:D5 done
+[planner] [INFO] [1796321124.613567842] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D5']
+[planner] [INFO] [1796321129.807409888] [smart_llm_planner]: plan (5.2 s, 2 attempt(s)): {'robot1': 'WAIT', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796321150.974267487] [smart_llm_planner]: planning; triggers: ['periodic (20 s)']
+[executor] [ 320.72s] robot1: new task CROSS:D5
+[planner] [INFO] [1796321155.757431604] [smart_llm_planner]: plan (4.8 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 333.51s] robot1: CROSS:D5 done
+[planner] [INFO] [1796321168.656213312] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D5']
+[executor] [ 336.86s] robot1: new task CROSS:D5
+[planner] [INFO] [1796321171.896014958] [smart_llm_planner]: plan (3.2 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 350.11s] robot1: CROSS:D5 done
+[planner] [INFO] [1796321185.255622818] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D5']
+[executor] [ 355.26s] robot1: new task CROSS:D5
+[executor] [ 355.26s] robot2: new task CROSS:D7
+[planner] [INFO] [1796321190.304360456] [smart_llm_planner]: plan (5.0 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'CROSS:D7', 'robot3': 'HOLD:S5'}
+[executor] [ 368.71s] robot1: CROSS:D5 done
+[planner] [INFO] [1796321203.789149038] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D5']
+[executor] [ 372.95s] robot1: new task CROSS:D5
+[executor] [ 372.95s] robot2: WAIT (stops CROSS:D7)
+[planner] [INFO] [1796321207.988534364] [smart_llm_planner]: plan (4.2 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'WAIT', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796321208.037362798] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D7']
+[planner] [INFO] [1796321212.797948248] [smart_llm_planner]: plan (4.8 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 377.76s] robot2: new task EXIT
+[executor] [ 386.31s] robot1: CROSS:D5 done
+[planner] [INFO] [1796321221.386552621] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D5']
+[executor] [ 390.04s] robot1: new task CROSS:D5
+[planner] [INFO] [1796321225.078334365] [smart_llm_planner]: plan (3.7 s, 1 attempt(s)): {'robot1': 'CROSS:D5', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 396.51s] robot2: EXIT done
+[planner] [INFO] [1796321231.653105940] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[executor] [ 401.15s] robot1: new task CROSS:D9 (was CROSS:D5)
+[planner] [INFO] [1796321236.193930521] [smart_llm_planner]: plan (4.5 s, 1 attempt(s)): {'robot1': 'CROSS:D9', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 417.11s] robot1: odometry is off by 0.25 m and 5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 421.84s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S6', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[planner] [INFO] [1796321253.304171467] [smart_llm_planner]: planning; triggers: ['found room 2,3', 'found switch S6', 'found switch S7', 'found task ACTIVATE:S6', 'found task ACTIVATE:S7']
+[executor] [ 421.51s] robot1: CROSS:D9 done
+[executor] [ 422.28s] robot1: new task ACTIVATE:S7
+[planner] [INFO] [1796321257.321784696] [smart_llm_planner]: plan (4.0 s, 1 attempt(s)): {'robot1': 'ACTIVATE:S7', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[planner] [INFO] [1796321257.323950174] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D9']
+[executor] [ 422.31s] robot1: Nav2 goal (3.5, -3.0) for ACTIVATE:S7 failed (aborted, 1x); retrying in 2 s
+[planner] [INFO] [1796321261.155715358] [smart_llm_planner]: plan (3.8 s, 1 attempt(s)): {'robot1': 'ACTIVATE:S7', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 435.31s] robot1: odometry is off by 0.50 m and 5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 442.86s] switch S7 (red latch) -> ON
+[ 442.86s] door D10 -> OPEN
+[ 442.87s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S6', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[planner] [INFO] [1796321274.331782879] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S7 removed', 'switch S7 active -> True', 'door D10 open -> True']
+[executor] [ 439.31s] robot1: ACTIVATE:S7 done
+[planner] [WARN] [1796321278.857736999] [smart_llm_planner]: invalid plan after 2 attempts, robots keep their tasks: ['robot3: ACTIVATE:S6 is unreachable for robot3 (no cost entry)']
+[planner] [INFO] [1796321278.858854793] [smart_llm_planner]: planning; triggers: ['robot1 finished ACTIVATE:S7']
+[planner] [WARN] [1796321283.170850135] [smart_llm_planner]: invalid plan after 2 attempts, robots keep their tasks: ["robot1: ACTIVATE:S6 needs a blue robot, robot1 is ['red']"]
+[planner] [INFO] [1796321303.855388718] [smart_llm_planner]: planning; triggers: ['periodic (20 s)']
+[executor] [ 473.32s] robot1: new task CROSS:D10
+[planner] [INFO] [1796321308.360617626] [smart_llm_planner]: plan (4.5 s, 1 attempt(s)): {'robot1': 'CROSS:D10', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 486.71s] robot1: CROSS:D10 done
+[planner] [INFO] [1796321321.783714233] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D10']
+[executor] [ 486.91s] robot1: odometry is off by 0.75 m and 5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 490.45s] robot1: new task EXIT
+[executor] [ 490.45s] robot2: new task ACTIVATE:S2
+[planner] [INFO] [1796321325.486900018] [smart_llm_planner]: plan (3.7 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S2', 'robot3': 'HOLD:S5'}
+[executor] [ 502.31s] robot1: EXIT done
+[planner] [INFO] [1796321337.398970533] [smart_llm_planner]: planning; triggers: ['robot1 finished EXIT']
+[executor] [ 508.32s] robot2: new task EXIT (was ACTIVATE:S2)
+[planner] [INFO] [1796321343.361182715] [smart_llm_planner]: plan (6.0 s, 2 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'HOLD:S5'}
+[executor] [ 526.51s] robot2: EXIT done
+[planner] [INFO] [1796321361.557130306] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[executor] [ 530.57s] robot2: new task ACTIVATE:S6
+[executor] [ 530.57s] robot3: new task CROSS:D9 (was HOLD:S5)
+[planner] [INFO] [1796321365.612250512] [smart_llm_planner]: plan (4.1 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S6', 'robot3': 'CROSS:D9'}
+[ 538.64s] switch S5 (red hold) -> OFF
+[ 538.64s] door D9 -> CLOSED
+[planner] [INFO] [1796321370.106471605] [smart_llm_planner]: planning; triggers: ['switch S5 active -> False', 'door D9 open -> False']
+[executor] [ 541.08s] robot3: new task HOLD:S5 (was CROSS:D9)
+[planner] [INFO] [1796321376.120726157] [smart_llm_planner]: plan (6.0 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S6', 'robot3': 'HOLD:S5'}
+[executor] [ 541.11s] robot3: Nav2 goal (-2.5, -3.0) for HOLD:S5 failed (aborted, 1x); retrying in 2 s
+[ 558.50s] switch S5 (red hold) -> ON
+[ 558.50s] door D9 -> OPEN
+[planner] [INFO] [1796321389.967332480] [smart_llm_planner]: planning; triggers: ['switch S5 active -> True', 'door D9 open -> True']
+[executor] [ 558.52s] robot2: new task CROSS:D10 (was ACTIVATE:S6)
+[executor] [ 558.52s] robot3: new task CROSS:D8 (was HOLD:S5)
+[planner] [INFO] [1796321393.559605112] [smart_llm_planner]: plan (3.6 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'CROSS:D10', 'robot3': 'CROSS:D8'}
+[ 565.58s] switch S5 (red hold) -> OFF
+[ 565.58s] door D9 -> CLOSED
+[planner] [INFO] [1796321397.051444484] [smart_llm_planner]: planning; triggers: ['switch S5 active -> False', 'door D9 open -> False']
+[executor] [ 565.92s] robot2: new task ACTIVATE:S6 (was CROSS:D10)
+[executor] [ 565.92s] robot3: new task CROSS:D9 (was CROSS:D8)
+[planner] [INFO] [1796321400.964051550] [smart_llm_planner]: plan (3.9 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S6', 'robot3': 'CROSS:D9'}
+[executor] [ 578.51s] robot2: odometry is off by 0.25 m and 3 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 588.77s] switch S6 (blue latch) -> ON
+[ 588.77s] door D9 -> OPEN
+[ 588.78s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[planner] [INFO] [1796321420.240410697] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S6 removed', 'switch S6 active -> True', 'door D9 open -> True']
+[executor] [ 585.31s] robot2: ACTIVATE:S6 done
+[executor] [ 589.03s] robot2: new task CROSS:D10
+[planner] [INFO] [1796321424.072906997] [smart_llm_planner]: plan (3.8 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'CROSS:D10', 'robot3': 'CROSS:D9'}
+[planner] [INFO] [1796321424.073874423] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S6']
+[executor] [ 592.23s] robot2: new task ACTIVATE:S2 (was CROSS:D10)
+[planner] [INFO] [1796321427.271290943] [smart_llm_planner]: plan (3.2 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D9'}
+[executor] [ 598.51s] robot3: CROSS:D9 done
+[planner] [INFO] [1796321433.598323178] [smart_llm_planner]: planning; triggers: ['robot3 finished CROSS:D9']
+[executor] [ 601.95s] robot3: new task CROSS:D9
+[planner] [INFO] [1796321436.989945710] [smart_llm_planner]: plan (3.4 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D9'}
+
+[run] stopping everything this script started...
+[run] stopped. Logs are in logs/run_20261203_130017

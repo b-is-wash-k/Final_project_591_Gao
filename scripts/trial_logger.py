@@ -50,7 +50,8 @@ POSE_LOG_PERIOD_S = 1.0
 COLUMNS = ["trial_id", "planner", "scenario", "started_at", "end_reason", "success",
            "completion_time_s", "total_distance_m", "planning_calls", "planning_time_mean_s",
            "planning_time_total_s", "plans_proposed", "plans_invalid", "invalid_plan_pct",
-           "planner_errors", "idle_time_robot_s", "door_wait_robot_s", "time_limit_s", "events_file"]
+           "planner_errors", "idle_time_robot_s", "door_wait_robot_s", "time_limit_s", "events_file",
+           "note"]   # note: filled in by hand after a trial (why it ended); empty when logged
 
 
 # ------------------------------------------------------------ metrics (no ROS) --

@@ -25,7 +25,7 @@ The robots are moved onto the switches with Gazebo's move tool. When a robot sta
   - one vertical lift gate (D1) on a prismatic joint with a position controller;
   - red and blue switch pads, robot start markers and an exit marker.
 - **Scenario file:** `config/scenario.yaml`. It is the single place that defines the robots and their colors, switches (color, `hold`/`latch`, position), door rules (`any_of`/`all_of`), the exit and what the robots know at the start.
-- **Test mazes for the experiments:** `config/mazes/` (E1–E4 of the proposal), with worlds in `worlds/` generated from them by `scripts/make_world.py`. See [Test mazes](#test-mazes-e1e4).
+- **Test mazes for the experiments:** `config/mazes/` (E1–E4 of the proposal, plus the larger E5), with worlds in `worlds/` generated from them by `scripts/make_world.py`. See [Test mazes](#test-mazes-e1e5).
 - **Switch manager:** `scripts/switch_manager.py`. It reads the robots' true positions from Gazebo, applies the switch and door rules, and opens or closes the gate. It includes a self-test for the rules that runs without Gazebo.
 - **World state for the planners:** `scripts/world_state.py`. The switch manager uses it to publish what the team knows (rooms, robots, switches, doors, tasks and path costs) as JSON on `/team/world_state`, in the format of `docs/communication_standards.md`.
 - **Navigation:** `launch/navigation.launch.py` with `config/nav2_params.yaml`. Nav2 for every robot in the scenario, each in its own namespace (`/robot1/navigate_to_pose`, ...).
@@ -358,9 +358,9 @@ show_mission                               # mission start / complete events (Ct
 
 Don't teleport robots (`setpose`, `reset_robots`, Gazebo's move tool) while Nav2 runs: odometry doesn't follow a teleport, so Nav2 would drive the robot to the wrong place.
 
-## Test mazes (E1–E4)
+## Test mazes (E1–E5)
 
-The development maze above (`config/scenario.yaml`) is for building and debugging. The experiments use four separate test mazes, one per experiment of the proposal (Table 2). Each is a scenario file in `config/mazes/`; its Gazebo world is generated from it.
+The development maze above (`config/scenario.yaml`) is for building and debugging. The experiments use five separate test mazes: one per experiment of the proposal (Table 2), and a larger one (E5, Maze 5). Each is a scenario file in `config/mazes/`; its Gazebo world is generated from it.
 
 | Maze | Robots | Puzzle | What it tests |
 |---|---|---|---|
@@ -368,11 +368,18 @@ The development maze above (`config/scenario.yaml`) is for building and debuggin
 | `e2_reallocation` | red, blue, red+blue | Hold-and-cross through D1; behind it the team finds a second door (D2) and two latches (S2 for D1, S3 for D2) | Changing assignments when new tasks appear |
 | `e3_disruption` | red, blue, red+blue | Two routes to the exit room: hold-and-cross (D3) or one latch (D4), each behind an open passage | Replanning after a disruption (the injection itself is not built yet) |
 | `e4_cooperation` | red, blue | The proposal's Figure 2: red holds S1 while blue crosses D1 and latches S2; rooms stacked north–south | Robots depending on one another |
+| `e5_multiroute` | red, blue, red+blue | Eight rooms, ten doors and seven switches; a north and a south route to the exit, joined by a cross-over. Each route needs one hold-and-cross (D2 or D9) and one latch of the right color for the exit door (blue S3 or red S7) | Route choice and replanning in a larger maze |
 
 | | |
 |---|---|
 | ![E1](docs/mazes/e1_basic.png) | ![E2](docs/mazes/e2_reallocation.png) |
 | ![E3](docs/mazes/e3_disruption.png) | ![E4](docs/mazes/e4_cooperation.png) |
+
+**E5 (Maze 5):** top view, and the maze in Gazebo (seen from the west, where the robots start) while D9 is open.
+
+![E5 top view: eight rooms, doors D1–D10, switches S1–S7, exit in room 2,4](docs/mazes/e5_multiroute.png)
+
+<img src="docs/mazes/e5_multiroute_gazebo.png" alt="E5 in Gazebo" width="480">
 
 Every test maze uses the Gazebo world name `escape_maze`, so `test_helpers.sh` works in all of them. Run one with `--scenario`:
 
@@ -386,6 +393,8 @@ To change a test maze, edit its scenario file, then regenerate its world and top
 ```bash
 python3 scripts/make_world.py --png docs/mazes config/mazes/e1_basic.yaml
 ```
+
+The E5 top view above was drawn separately, because the labels of `make_world.py` overlap in a maze this wide; running the command for E5 replaces it.
 
 `make_world.py` builds the floor, the walls (one wall where two rooms touch, an outer wall elsewhere), an opening per door (`doors[].width_m`, default 1.6 m; 2.0 m in the test mazes), a lift gate for every door that needs a switch (a door with `requires: []` is an open passage), the switch pads (a latch pad has a white center), the start markers and the exit. It refuses to write a world if the layout has a problem: overlapping rooms, a door that is not on the wall between its two rooms, a pad, start or exit too close to a wall, a doorway or another pad, or a hold pad less than 1.4 m from the wall of its door.
 
@@ -416,11 +425,12 @@ Each trial adds one row to `results/trials.csv` and writes `results/trials/<tria
 | `idle_time_robot_s` | Robot-seconds without a task (`null` or `WAIT`) after the first plan, not counting robots already at the exit |
 | `door_wait_robot_s` | Robot-seconds spent waiting at a closed door |
 | `end_reason` | `mission_complete`, `time_limit`, `never_started` (the stack did not come up; see `run.log`) or `interrupted` |
+| `note` | Added by hand after a trial: why it ended. The logged columns are never edited |
 
 `--scenario <file>` picks the maze (default `config/scenario.yaml`, the development maze); its `scenario.id` is written to the `scenario` column and is part of the trial id:
 
 ```bash
-for maze in e1_basic e2_reallocation e3_disruption e4_cooperation; do
+for maze in e1_basic e2_reallocation e3_disruption e4_cooperation e5_multiroute; do
   ./scripts/run_trials.sh --planner conventional -n 3 --scenario config/mazes/$maze.yaml
 done
 ```
@@ -437,6 +447,39 @@ Keep the computer awake during a batch (turn off automatic suspend and lid-close
 ./scripts/run_experiment_plan.sh --status        # print the table
 ```
 
+
+### Maze 5 results
+
+Run on Dec 1–3, 2026. LLM: SMART-LLM with `gemini-3.5-flash-lite` (set `model:` in `smart_llm_planner/config/smart_llm_planner.yaml`). Means ± standard deviation.
+
+| Planner | Success | Completion (s) | Distance (m) | Planning, total (s) | Invalid plans (%) | Idle (robot-s) |
+|---|---|---|---|---|---|---|
+| Conventional | 4/4 | 189.9 ± 3.8 | 72.9 ± 0.5 | 0.04 | 0.0 | 58.5 ± 1.6 |
+| SMART-LLM, after the map fix | 2/3 (scored by hand) | 363 ± 14 | 87.8 ± 1.1 | 157.4 ± 11.3 | 15.2 ± 1.6 | 128.7 ± 15.2 |
+| SMART-LLM, before the map fix | 0/2 | – | – | – | – | – |
+
+| Trial id | Outcome |
+|---|---|
+| `20261203_012544`, `_012933`, `_013332`, `_013716` (Conventional) | Success: 192.2, 186.6, 185.5, 192.0 s. The second counts in 4/4 but not in the means (its recording was badly framed) |
+| `20261201_162130`, `20261203_014335` (LLM) | Stopped by hand. Robots collided, odometry drifted, and Nav2 rejected the corrected goals because they were outside the global costmap |
+| `20261203_021018`, `20261203_132341` (LLM, after the fix) | All robots reached the exit, the last one at about 353 and 373 s; parked robots blocked its own parking spot, so the logger recorded `success=False`, and the trials were stopped by hand. Scored as success by hand |
+| `20261203_130017` (LLM, after the fix) | Failed: time limit (600 s), because of repeated and unproductive task assignments |
+
+- **Scoring by hand:** the executor counts a robot as arrived when it is within 0.25 m of its own spot on a 0.6 m circle around the exit, so at most 0.85 m from the exit center. In the two trials scored by hand, the last robot was 0.77 m and 0.71 m from the center, but not at its own spot. The logged values in `results/trials.csv` are unchanged; the `note` column gives the reason. Completion, distance, planning, invalid plans and idle time of these two trials are taken when the last robot first came within 0.85 m of the exit (estimated from odometry).
+- **Map fix:** `MAP_MARGIN_M` in `launch/navigation.launch.py` was raised from 1 m to 12 m on Dec 3, after the first two LLM trials. With drifted odometry, the goals that the executor corrects can lie outside the walls, and Nav2 rejected them. The Conventional trials and all of Maze 1–4 were run before this change. One stuck run of each planner in Maze 3 had the same cause (`20261201_114255`, `20261201_154807`).
+- **Time limit:** 600 s, except 900 s in `20261203_132341`.
+- `results/experiment_table.*` covers Maze 1–4 only.
+
+Run Maze 5 yourself:
+
+```bash
+./scripts/run_trials.sh --planner smart_llm -n 1 --gui --scenario config/mazes/e5_multiroute.yaml
+./scripts/run_trials.sh --planner conventional -n 1 --gui --scenario config/mazes/e5_multiroute.yaml
+```
+
+After Ctrl+C the LLM planner can keep running and calling the API; stop it with `pkill -f smart_llm_planner`.
+
+**Known limit: robots don't see each other.** The LiDAR plane is 0.15 m above the robot's base and the tallest part of a robot is 0.13 m, so the costmaps contain walls and closed gates but not other robots. Robots can bump into each other, mostly when they park at the exit. This is from the model's dimensions; it has not been tested separately.
 
 ## Running each part manually
 
@@ -494,7 +537,7 @@ Edit `config/scenario.yaml`. No code changes are needed for:
 | Gate open height | `doors[].open_joint_position_m` (max 1.3, the joint limit in the SDF) |
 | Robot start positions | `robots[].start_pose` (used by `run.sh`) |
 
-If you move a switch or the exit in the scenario, move its marker in `worlds/escape_maze.sdf` to match. The test mazes in `config/mazes/` don't need this: regenerate their worlds with `scripts/make_world.py` (see [Test mazes](#test-mazes-e1e4)).
+If you move a switch or the exit in the scenario, move its marker in `worlds/escape_maze.sdf` to match. The test mazes in `config/mazes/` don't need this: regenerate their worlds with `scripts/make_world.py` (see [Test mazes](#test-mazes-e1e5)).
 
 ## Troubleshooting
 

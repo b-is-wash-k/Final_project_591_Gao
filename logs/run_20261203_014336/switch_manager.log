@@ -1,0 +1,17 @@
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.45s] door D1 -> OPEN
+[   0.45s] door D3 -> OPEN
+[   0.45s] door D4 -> OPEN
+[   0.45s] door D6 -> OPEN
+[   0.45s] door D8 -> OPEN
+[   0.45s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D4']
+[  16.37s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S4', 'CROSS:D1', 'CROSS:D4', 'CROSS:D8']
+[  31.09s] switch S4 (blue latch) -> ON
+[  31.09s] door D5 -> OPEN
+[  31.09s] world state: rooms known ['1,1', '2,1']; tasks ['CROSS:D1', 'CROSS:D4', 'CROSS:D8']
+[  39.11s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[  65.91s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8', 'CROSS:D9']
+[ 132.56s] switch S5 (red hold) -> ON
+[ 132.56s] door D9 -> OPEN
+[ 134.40s] switch S1 (red hold) -> ON
+[ 134.40s] door D2 -> OPEN

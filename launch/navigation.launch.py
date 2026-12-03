@@ -29,7 +29,7 @@ from launch_ros.actions import Node
 HERE = Path(__file__).resolve().parent
 NAV_NODES = [("controller_server", "nav2_controller"), ("planner_server", "nav2_planner"),
              ("behavior_server", "nav2_behaviors"), ("bt_navigator", "nav2_bt_navigator")]
-MAP_MARGIN_M = 1.0     # global costmap reaches this far beyond the outer room walls
+MAP_MARGIN_M = 12.0     # global costmap reaches this far beyond the outer room walls
 
 
 def global_costmap_window(rooms):

@@ -1,0 +1,114 @@
+[   0.12s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   4.26s] mission: {"event": "mission_started", "time": 1796281841.3296468, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D4"}}
+[   4.26s] robot2: new task CROSS:D1
+[   4.26s] robot3: new task CROSS:D4
+[  14.92s] robot3: CROSS:D4 done
+[  15.69s] robot3: new task ACTIVATE:S4
+[  19.27s] robot1: new task CROSS:D8
+[  25.72s] robot2: CROSS:D1 done
+[  25.93s] robot2: new task CROSS:D1
+[  26.32s] robot3: ACTIVATE:S4 done
+[  30.34s] robot1: new task HOLD:S1 (was CROSS:D8)
+[  30.34s] robot2: new task CROSS:D2 (was CROSS:D1)
+[  30.34s] robot3: new task ACTIVATE:S4
+[  30.52s] robot3: ACTIVATE:S4 done
+[  35.02s] robot1: new task CROSS:D8 (was HOLD:S1)
+[  35.02s] robot2: WAIT (stops CROSS:D2)
+[  35.02s] robot3: new task HOLD:S1
+[  38.88s] robot1: new task HOLD:S1 (was CROSS:D8)
+[  38.88s] robot2: new task CROSS:D2
+[  38.88s] robot3: new task CROSS:D8 (was HOLD:S1)
+[  42.63s] robot1: new task CROSS:D8 (was HOLD:S1)
+[  42.63s] robot3: new task HOLD:S1 (was CROSS:D8)
+[  53.32s] robot2: waiting at closed D2 for ['HOLD:S1']
+[  57.01s] robot1: new task HOLD:S1 (was CROSS:D8)
+[  57.01s] robot3: new task CROSS:D8 (was HOLD:S1)
+[  61.51s] robot1: new task CROSS:D8 (was HOLD:S1)
+[  61.51s] robot3: new task HOLD:S1 (was CROSS:D8)
+[  61.53s] robot1: Nav2 goal (-4.1, -2.0) for CROSS:D8 failed (aborted, 1x); retrying in 2 s
+[  61.53s] robot3: Nav2 goal (-2.5, 3.0) for HOLD:S1 failed (aborted, 1x); retrying in 2 s
+[  68.72s] robot1: CROSS:D8 done
+[  72.46s] robot1: new task HOLD:S5
+[  88.32s] robot2: D2 is open, crossing
+[  97.32s] robot2: CROSS:D2 done
+[  99.59s] robot2: new task CROSS:D2
+[ 112.12s] robot2: CROSS:D2 done
+[ 115.20s] robot2: new task CROSS:D2
+[ 127.92s] robot2: CROSS:D2 done
+[ 134.44s] robot2: new task CROSS:D6
+[ 134.44s] robot3: new task CROSS:D9 (was HOLD:S1)
+[ 143.64s] robot2: new task ACTIVATE:S2 (was CROSS:D6)
+[ 143.64s] robot3: new task CROSS:D2 (was CROSS:D9)
+[ 150.72s] robot3: waiting at closed D2 for ['HOLD:S1']
+[ 158.92s] robot2: ACTIVATE:S2 done
+[ 158.92s] robot3: D2 is open, crossing
+[ 162.33s] robot2: new task CROSS:D3
+[ 162.33s] robot3: new task CROSS:D9 (was CROSS:D2)
+[ 166.56s] robot3: new task CROSS:D6 (was CROSS:D9)
+[ 179.92s] robot2: CROSS:D3 done
+[ 180.44s] robot2: new task ACTIVATE:S3
+[ 180.44s] robot3: new task CROSS:D9 (was CROSS:D6)
+[ 183.33s] robot3: new task CROSS:D6 (was CROSS:D9)
+[ 194.12s] robot3: CROSS:D6 done
+[ 194.32s] robot2: ACTIVATE:S3 done
+[ 197.61s] robot2: new task ACTIVATE:S3
+[ 197.61s] robot3: new task CROSS:D6
+[ 197.72s] robot2: ACTIVATE:S3 done
+[ 200.59s] robot2: new task CROSS:D7
+[ 200.59s] robot3: new task ACTIVATE:S7 (was CROSS:D6)
+[ 220.52s] robot3: ACTIVATE:S7 done
+[ 221.12s] robot2: CROSS:D7 done
+[ 223.17s] robot1: new task CROSS:D10 (was HOLD:S5)
+[ 223.17s] robot2: new task EXIT
+[ 223.17s] robot3: new task ACTIVATE:S7
+[ 223.32s] robot3: ACTIVATE:S7 done
+[ 226.88s] robot1: WAIT (stops CROSS:D10)
+[ 226.88s] robot3: new task CROSS:D10
+[ 230.61s] robot1: new task CROSS:D1
+[ 230.61s] robot2: new task CROSS:D2 (was EXIT)
+[ 230.61s] robot3: WAIT (stops CROSS:D10)
+[ 233.79s] robot1: new task CROSS:D9 (was CROSS:D1)
+[ 233.79s] robot2: new task EXIT (was CROSS:D2)
+[ 233.79s] robot3: new task ACTIVATE:S6
+[ 236.48s] robot1: new task CROSS:D1 (was CROSS:D9)
+[ 238.32s] robot2: EXIT done
+[ 241.78s] robot1: new task HOLD:S5 (was CROSS:D1)
+[ 249.72s] robot3: ACTIVATE:S6 done
+[ 252.40s] robot1: new task CROSS:D9 (was HOLD:S5)
+[ 252.40s] robot3: new task CROSS:D10
+[ 255.38s] robot1: new task HOLD:S5 (was CROSS:D9)
+[ 255.38s] robot3: new task CROSS:D9 (was CROSS:D10)
+[ 270.92s] robot3: CROSS:D9 done
+[ 275.42s] robot1: new task CROSS:D9 (was HOLD:S5)
+[ 283.72s] robot1: new task CROSS:D10 (was CROSS:D9)
+[ 283.72s] robot3: new task CROSS:D9
+[ 296.12s] robot3: CROSS:D9 done
+[ 317.72s] robot1: CROSS:D10 done
+[ 320.66s] robot1: new task EXIT
+[ 320.66s] robot3: new task CROSS:D10
+[ 328.52s] robot1: odometry is off by 0.25 m and 1 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 332.32s] robot1: EXIT done
+[ 343.72s] robot3: CROSS:D10 done
+[ 345.96s] robot3: new task EXIT
+[ 349.92s] robot3: odometry is off by 0.25 m and -1 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 358.32s] robot3: odometry is off by 0.50 m and 17 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 359.92s] robot3: odometry is off by 0.77 m and 33 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 361.52s] robot3: odometry is off by 1.02 m and 42 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 363.12s] robot3: odometry is off by 1.29 m and 46 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 364.72s] robot3: odometry is off by 1.57 m and 50 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 366.12s] robot3: odometry is off by 1.83 m and 53 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 367.52s] robot3: odometry is off by 2.08 m and 56 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 369.12s] robot3: odometry is off by 2.37 m and 60 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 369.72s] robot3: Nav2 goal (8.628041654708277, -3.38617858597834) for EXIT failed (stuck: moved less than 0.05 m in 12 s, 1x); retrying in 2 s
+[ 372.72s] robot3: odometry is off by 2.65 m and 67 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 374.32s] robot3: odometry is off by 2.91 m and 75 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 375.92s] robot3: odometry is off by 3.17 m and 84 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 377.72s] robot3: odometry is off by 3.43 m and 93 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 379.92s] robot3: odometry is off by 3.70 m and 111 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 383.32s] robot3: odometry is off by 3.97 m and 133 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 383.92s] robot3: Nav2 goal (8.628041654708277, -3.38617858597834) for EXIT failed (stuck: moved less than 0.05 m in 12 s, 2x); retrying in 4 s
+[ 391.32s] robot3: odometry is off by 4.23 m and 142 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 395.32s] robot3: odometry is off by 4.49 m and 156 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 400.32s] robot3: gives up EXIT: Nav2 failed 3 times in a row (last: stuck: moved less than 0.05 m in 12 s); the planner will replan
+[ 402.46s] robot3: new task EXIT
+[ 414.72s] robot3: Nav2 goal (8.472520699013439, -3.3993704096944475) for EXIT failed (stuck: moved less than 0.05 m in 12 s, 1x); retrying in 2 s
