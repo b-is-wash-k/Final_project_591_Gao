@@ -71,13 +71,14 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 .
 ├── config/
 │   ├── scenario.yaml          # robots, switches, door rules, exit (the development maze)
-│   ├── mazes/                 # the test mazes E1-E4 (same format)
+│   ├── mazes/                 # the test mazes E1-E5 (same format)
 │   ├── nav2_params.yaml       # Nav2 parameters for one robot
 │   └── tb3_bridge.yaml        # Gazebo <-> ROS 2 topics of one robot
 ├── docs/
 │   ├── communication_standards.md  # world-state and plan formats, naming
 │   ├── maze_overview.png      # screenshot of the maze
-│   ├── mazes/                 # top views of the test mazes (made by make_world.py --png)
+│   ├── mazes/                 # test-maze top views (made by make_world.py --png)
+│   │   └── e5_multiroute_gazebo.png  # E5 in Gazebo
 │   ├── gate_demo.gif          # demo animation (plays in this README)
 │   └── gate_demo.mp4          # full demo video
 ├── launch/
@@ -91,8 +92,11 @@ export $(cat .env | xargs)        # in every terminal that runs run.sh --planner
 │   ├── executor.py            # /team/plan -> Nav2 goals (+ --selftest)
 │   ├── baseline_planner.py    # rule-based planner (+ --selftest)
 │   ├── run_trials.sh          # run N experiment trials of one planner
+│   ├── run_experiment_plan.sh # run the experiment plan
+│   ├── experiment_table.py    # build the experiment results tables
 │   ├── trial_logger.py        # records one trial: events.jsonl + a row in trials.csv (+ --selftest)
 │   └── test_helpers.sh        # test_a, test_b, setpose, drive_red, drive_blue, send_plan
+├── conventional_planner/      # ROS 2 conventional planner package used by experiment trials
 ├── smart_llm_planner/         # SMART-LLM planner (ROS 2 package, Gemini)
 ├── worlds/
 │   ├── escape_maze.sdf        # the development maze (hand-made)
@@ -234,6 +238,10 @@ export GEMINI_API_KEY=<your key>
 ```
 
 Add `--headless` to any of these to run without a window.
+
+Note: `run.sh --planner conventional` runs the rule-based baseline in
+`scripts/baseline_planner.py`. The experiment runner uses the separate
+`conventional_planner/` package for its conventional-planner trials.
 
 `run.sh` starts these, then shows their output:
 1. Gazebo with the maze.
