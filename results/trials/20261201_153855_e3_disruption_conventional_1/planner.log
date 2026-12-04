@@ -1,0 +1,13 @@
+[INFO] [1796157552.644357406] [conventional_planner]: conventional planner up; waiting for /team/world_state; periodic replanning every 20 s
+[INFO] [1796157554.050185248] [conventional_planner]: planning; triggers: ['initial world state']
+[INFO] [1796157554.051459286] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'CROSS:D2'}
+[INFO] [1796157563.370617658] [conventional_planner]: planning; triggers: ['found room 2,1', 'found switch S2', 'found door D4', 'found task ACTIVATE:S2', 'found task CROSS:D4']
+[INFO] [1796157563.371617017] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'CROSS:D2'}
+[INFO] [1796157566.817260251] [conventional_planner]: planning; triggers: ['robot3 finished CROSS:D2']
+[INFO] [1796157566.818083370] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796157574.110914696] [conventional_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D3', 'found task CROSS:D3', 'found task HOLD:S1']
+[INFO] [1796157574.112010699] [conventional_planner]: published plan: {'robot1': 'WAIT', 'robot2': 'CROSS:D1', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796157577.050034550] [conventional_planner]: planning; triggers: ['robot2 finished CROSS:D1']
+[INFO] [1796157577.050802017] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'ACTIVATE:S2'}
+[INFO] [1796157579.382382897] [conventional_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True', 'door D4 open -> True']
+[INFO] [1796157579.383640395] [conventional_planner]: published plan: {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D3', 'robot3': 'CROSS:D4'}

@@ -1,0 +1,19 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-11-46-57-669540-air-lab-ncsu-XPS-16-9640-384085
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [384137]
+[INFO] [parameter_bridge-2]: process started with pid [384138]
+[INFO] [create-3]: process started with pid [384139]
+[create-3] [INFO] [1796143618.000897264] [robot1.ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-2] 1796143618.051798 [0] parameter_: Failed to find a free participant index for domain 0
+[parameter_bridge-2] [ERROR] [1796143618.051893818] [rmw_cyclonedds_cpp]: rmw_create_node: failed to create domain, error Error
+[parameter_bridge-2] terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+[parameter_bridge-2]   what():  failed to initialize rcl node: error not set, at ./src/rcl/node.c:252
+[create-3] [INFO] [1796143618.305523112] [robot1.ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 384139]
+[parameter_bridge-1] [INFO] [1796143619.072573487] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796143619.116324360] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796143619.119194842] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796143619.122018161] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796143619.123817475] [robot1.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot1/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796143619.125897493] [robot1.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[ERROR] [parameter_bridge-2]: process has died [pid 384138, exit code -6, cmd '/opt/ros/jazzy/lib/ros_gz_bridge/parameter_bridge /clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock --ros-args -r __node:=clock_bridge'].

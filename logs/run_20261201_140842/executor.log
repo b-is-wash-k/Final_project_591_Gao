@@ -1,0 +1,10 @@
+[   0.12s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[   2.70s] mission: {"event": "mission_started", "time": 1796152142.7147315, "plan": {"robot1": "CROSS:D1", "robot2": "WAIT"}}
+[   2.70s] robot1: new task CROSS:D1
+[  15.34s] robot2: new task CROSS:D3
+[  18.12s] robot1: CROSS:D1 done
+[  38.02s] robot1: new task ACTIVATE:S2
+[  40.92s] robot2: CROSS:D3 done
+[  40.95s] robot2: new task ACTIVATE:S1
+[  58.39s] robot1: WAIT (stops ACTIVATE:S2)
+[  60.22s] robot2: WAIT (stops ACTIVATE:S1)

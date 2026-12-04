@@ -1,0 +1,93 @@
+[   0.11s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   4.19s] mission: {"event": "mission_started", "time": 1796142698.3956301, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "HOLD:S1"}}
+[   4.20s] robot2: new task CROSS:D1
+[   4.20s] robot3: new task HOLD:S1
+[  24.31s] robot2: CROSS:D1 done
+[  31.47s] robot2: new task ACTIVATE:S2
+[  37.71s] robot2: ACTIVATE:S2 done
+[  42.56s] robot1: new task ACTIVATE:S3
+[  42.56s] robot3: new task CROSS:D1 (was HOLD:S1)
+[  46.93s] robot1: new task CROSS:D1 (was ACTIVATE:S3)
+[  46.93s] robot3: new task ACTIVATE:S3 (was CROSS:D1)
+[  50.95s] robot1: new task ACTIVATE:S3 (was CROSS:D1)
+[  50.95s] robot3: new task CROSS:D1 (was ACTIVATE:S3)
+[  59.51s] robot3: CROSS:D1 done
+[  65.24s] robot1: new task CROSS:D1 (was ACTIVATE:S3)
+[  65.24s] robot3: new task ACTIVATE:S3
+[  76.51s] robot3: odometry is off by 0.25 m and -80 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  78.11s] robot1: odometry is off by 0.28 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  80.11s] robot1: odometry is off by 0.56 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  80.91s] robot3: odometry is off by 0.51 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  81.51s] robot1: CROSS:D1 done
+[  81.71s] robot1: odometry is off by 0.81 m and -66 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  81.91s] robot3: odometry is off by 0.82 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  82.71s] robot3: odometry is off by 1.09 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  83.51s] robot3: odometry is off by 1.36 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  84.31s] robot3: odometry is off by 1.63 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  84.67s] robot1: new task CROSS:D1
+[  84.67s] robot2: new task CROSS:D2
+[  85.11s] robot3: odometry is off by 1.90 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  85.91s] robot3: odometry is off by 2.16 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  86.71s] robot3: odometry is off by 2.42 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  87.51s] robot3: odometry is off by 2.70 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  88.31s] robot3: odometry is off by 2.96 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  89.11s] robot3: odometry is off by 3.23 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  89.91s] robot3: odometry is off by 3.50 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  90.71s] robot3: odometry is off by 3.77 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  91.51s] robot3: odometry is off by 4.04 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  92.31s] robot3: odometry is off by 4.30 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  93.11s] robot3: odometry is off by 4.57 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  93.91s] robot3: odometry is off by 4.84 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  94.71s] robot3: odometry is off by 5.09 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  95.31s] robot3: ACTIVATE:S3 done
+[  96.11s] robot3: odometry is off by 5.37 m and -97 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  96.71s] robot1: CROSS:D1 done
+[  97.37s] robot1: new task CROSS:D1
+[ 105.91s] robot2: CROSS:D2 done
+[ 106.91s] robot1: new task CROSS:D2 (was CROSS:D1)
+[ 106.91s] robot2: new task EXIT
+[ 109.70s] robot1: new task CROSS:D1 (was CROSS:D2)
+[ 109.70s] robot3: new task CROSS:D2
+[ 113.91s] robot2: EXIT done
+[ 116.91s] robot1: CROSS:D1 done
+[ 119.92s] robot1: new task CROSS:D2
+[ 119.92s] robot3: WAIT (stops CROSS:D2)
+[ 122.71s] robot1: odometry is off by 1.10 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 123.91s] robot1: odometry is off by 1.39 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 125.11s] robot1: odometry is off by 1.68 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 126.11s] robot1: odometry is off by 1.93 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 127.31s] robot1: odometry is off by 2.23 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 128.51s] robot1: odometry is off by 2.52 m and -65 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 129.71s] robot1: odometry is off by 2.81 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 130.91s] robot1: odometry is off by 3.11 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 132.11s] robot1: odometry is off by 3.41 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 133.31s] robot1: odometry is off by 3.70 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 134.51s] robot1: odometry is off by 3.99 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 135.71s] robot1: odometry is off by 4.28 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 136.71s] robot1: CROSS:D2 done
+[ 137.31s] robot1: odometry is off by 4.54 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 139.37s] robot1: new task EXIT
+[ 139.37s] robot3: new task CROSS:D2
+[ 141.51s] robot1: odometry is off by 4.83 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 142.71s] robot1: odometry is off by 5.10 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 143.91s] robot1: odometry is off by 5.38 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 145.11s] robot1: odometry is off by 5.66 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 146.31s] robot1: odometry is off by 5.94 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 147.51s] robot1: odometry is off by 6.22 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 148.51s] robot1: EXIT done
+[ 149.51s] robot1: odometry is off by 6.48 m and -64 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 150.74s] robot3: new task EXIT (was CROSS:D2)
+[ 152.71s] robot3: odometry is off by 5.63 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 153.51s] robot3: odometry is off by 5.89 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 154.31s] robot3: odometry is off by 6.14 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 155.11s] robot3: odometry is off by 6.40 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 155.91s] robot3: odometry is off by 6.65 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 156.71s] robot3: odometry is off by 6.91 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 157.51s] robot3: odometry is off by 7.18 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 158.31s] robot3: odometry is off by 7.43 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 159.11s] robot3: odometry is off by 7.71 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 159.91s] robot3: odometry is off by 7.97 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 161.11s] robot3: odometry is off by 8.25 m and -98 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 161.31s] robot3: EXIT done
+[ 161.31s] all robots are at the exit
+[ 161.31s] mission: {"event": "mission_complete", "time": 1796142855.5115714, "t_since_first_plan": 157.12, "exit_times": {"robot1": 144.32, "robot2": 109.72, "robot3": 157.12}}

@@ -1,0 +1,43 @@
+[   0.13s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   4.43s] mission: {"event": "mission_started", "time": 1796143253.9428058, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D2"}}
+[   4.43s] robot2: new task CROSS:D1
+[   4.43s] robot3: new task CROSS:D2
+[  14.93s] robot3: CROSS:D2 done
+[  15.72s] robot1: new task CROSS:D1
+[  15.72s] robot2: WAIT (stops CROSS:D1)
+[  15.72s] robot3: new task ACTIVATE:S2
+[  15.74s] robot3: Nav2 goal (-4.0, -3.0) for ACTIVATE:S2 failed (aborted, 1x); retrying in 2 s
+[  19.17s] robot1: new task CROSS:D2 (was CROSS:D1)
+[  19.18s] robot2: new task CROSS:D1
+[  22.52s] robot1: new task CROSS:D1 (was CROSS:D2)
+[  22.52s] robot2: new task CROSS:D2 (was CROSS:D1)
+[  30.13s] robot3: ACTIVATE:S2 done
+[  32.94s] robot3: new task CROSS:D4
+[  35.96s] robot1: WAIT (stops CROSS:D1)
+[  35.96s] robot2: new task CROSS:D1 (was CROSS:D2)
+[  39.14s] robot1: new task CROSS:D1
+[  39.14s] robot2: new task CROSS:D2 (was CROSS:D1)
+[  45.73s] robot1: CROSS:D1 done
+[  46.02s] robot2: new task CROSS:D1 (was CROSS:D2)
+[  49.46s] robot1: new task HOLD:S1
+[  49.46s] robot2: new task CROSS:D4 (was CROSS:D1)
+[  49.46s] robot3: new task CROSS:D3 (was CROSS:D4)
+[  57.44s] robot1: new task CROSS:D3 (was HOLD:S1)
+[  57.44s] robot2: new task EXIT (was CROSS:D4)
+[  57.44s] robot3: new task ACTIVATE:S3 (was CROSS:D3)
+[  64.13s] robot1: waiting at closed D3 for ['HOLD:S1']
+[  64.73s] robot1: D3 is open, crossing
+[  64.73s] robot3: ACTIVATE:S3 done
+[  65.73s] robot1: CROSS:D3 done
+[  67.52s] robot1: new task CROSS:D3
+[  67.52s] robot3: new task ACTIVATE:S3
+[  67.53s] robot3: ACTIVATE:S3 done
+[  70.22s] robot3: new task EXIT
+[  74.13s] robot2: EXIT done
+[  74.73s] robot1: CROSS:D3 done
+[  76.72s] robot1: new task EXIT
+[  76.75s] robot1: Nav2 goal (3.747452873889729, -2.002305429556574) for EXIT failed (aborted, 1x); retrying in 2 s
+[  81.33s] robot3: EXIT done
+[  87.53s] robot1: EXIT done
+[  87.53s] all robots are at the exit
+[  87.53s] mission: {"event": "mission_complete", "time": 1796143337.0438128, "t_since_first_plan": 83.1, "exit_times": {"robot1": 83.1, "robot2": 69.7, "robot3": 76.9}}

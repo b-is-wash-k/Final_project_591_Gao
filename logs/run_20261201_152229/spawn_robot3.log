@@ -1,0 +1,17 @@
+/opt/ros/jazzy/lib/python3.12/site-packages/launch/logging/__init__.py:149: UserWarning: Cannot create a symlink to latest log directory: [Errno 17] File exists: '/home/air-lab-ncsu/.ros/log/2026-12-01-15-22-37-809589-air-lab-ncsu-XPS-16-9640-447859' -> '/home/air-lab-ncsu/.ros/log/latest'
+
+  warnings.warn(
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-15-22-37-809589-air-lab-ncsu-XPS-16-9640-447859
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [447899]
+[INFO] [create-2]: process started with pid [447900]
+[create-2] [INFO] [1796156557.991326297] [robot3.ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1796156558.292513288] [robot3.ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 447900]
+[parameter_bridge-1] [INFO] [1796156559.020902719] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156559.022882862] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156559.023607481] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156559.024299893] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156559.024658854] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156559.024951405] [robot3.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot3/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796156565.534781001] [robot3.ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)

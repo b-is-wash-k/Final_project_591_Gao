@@ -1,0 +1,14 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-11-31-26-144806-air-lab-ncsu-XPS-16-9640-371149
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [parameter_bridge-1]: process started with pid [371189]
+[INFO] [create-2]: process started with pid [371190]
+[create-2] [INFO] [1796142686.462562066] [robot3.ros_gz_sim]: Requesting list of world names.
+[create-2] [INFO] [1796142686.664699012] [robot3.ros_gz_sim]: Entity creation successful.
+[INFO] [create-2]: process has finished cleanly [pid 371190]
+[parameter_bridge-1] [INFO] [1796142687.465430705] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142687.469562840] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142687.471470212] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142687.473209732] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142687.474040939] [robot3.ros_gz_bridge]: Creating GZ->ROS Bridge: [/robot3/scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142687.474618367] [robot3.ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/Twist) -> /robot3/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-1] [INFO] [1796142698.536218090] [robot3.ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)

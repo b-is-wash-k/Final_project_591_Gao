@@ -1,0 +1,14 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e3_disruption.yaml
+[run] Gazebo  (worlds/e3_disruption.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_115616
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_115616/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.41s] door D1 -> OPEN
+[   0.51s] door D2 -> OPEN
+[   0.51s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D2']

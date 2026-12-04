@@ -1,0 +1,82 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e5_multiroute.yaml
+[run] Gazebo  (worlds/e5_multiroute.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261203_012933
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-9.0, 3.0)
+[run] spawn robot2 at (-9.0, 2.0)
+[run] spawn robot3 at (-9.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261203_012933/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.40s] door D1 -> OPEN
+[   0.40s] door D3 -> OPEN
+[   0.40s] door D4 -> OPEN
+[   0.40s] door D6 -> OPEN
+[   0.40s] door D8 -> OPEN
+[   0.41s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D4']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.12s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.68s] mission: {"event": "mission_started", "time": 1796279395.62992, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D4"}}
+[executor] [   2.68s] robot2: new task CROSS:D1
+[executor] [   2.68s] robot3: new task CROSS:D4
+[  14.40s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S4', 'CROSS:D1', 'CROSS:D4', 'CROSS:D8']
+[executor] [  10.59s] robot1: new task CROSS:D8
+[executor] [  13.92s] robot3: CROSS:D4 done
+[executor] [  13.94s] robot3: new task ACTIVATE:S4
+[  25.57s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S4', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[executor] [  24.72s] robot2: CROSS:D1 done
+[  28.83s] switch S4 (blue latch) -> ON
+[  28.83s] door D5 -> OPEN
+[  28.83s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[executor] [  25.02s] robot2: new task CROSS:D5
+[executor] [  25.02s] robot3: WAIT (stops ACTIVATE:S4)
+[  42.38s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8', 'CROSS:D9']
+[executor] [  41.72s] robot2: CROSS:D5 done
+[executor] [  41.74s] robot2: new task CROSS:D9
+[executor] [  41.74s] robot3: new task HOLD:S5
+[executor] [  45.32s] robot1: CROSS:D8 done
+[executor] [  52.32s] robot2: waiting at closed D9 for ['HOLD:S5']
+[executor] [  52.38s] robot1: new task CROSS:D9
+[executor] [  52.39s] robot2: WAIT (stops CROSS:D9)
+[  72.03s] switch S5 (red hold) -> ON
+[  72.03s] door D9 -> OPEN
+[executor] [  69.92s] robot2: odometry is off by 0.26 m and -1 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  78.69s] world state: rooms known ['1,1', '1,2', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'HOLD:S5', 'ACTIVATE:S6', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[executor] [  78.12s] robot1: CROSS:D9 done
+[executor] [  78.16s] robot1: new task CROSS:D6
+[executor] [  78.16s] robot2: new task CROSS:D9
+[executor] [  86.92s] robot2: CROSS:D9 done
+[executor] [  87.00s] robot2: new task ACTIVATE:S6
+[executor] [  89.12s] robot1: odometry is off by 0.25 m and -5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[  95.34s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S6', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[  97.61s] switch S6 (blue latch) -> ON
+[  97.61s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[executor] [  93.80s] robot2: new task CROSS:D3 (was ACTIVATE:S6)
+[executor] [  94.92s] robot1: CROSS:D6 done
+[executor] [  94.94s] robot1: new task ACTIVATE:S7
+[ 120.75s] switch S7 (red latch) -> ON
+[ 120.75s] door D10 -> OPEN
+[ 120.76s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[executor] [ 116.94s] robot1: new task CROSS:D10 (was ACTIVATE:S7)
+[ 129.34s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[ 131.10s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[executor] [ 127.29s] robot3: new task ACTIVATE:S2 (was HOLD:S5)
+[executor] [ 128.72s] robot2: CROSS:D3 done
+[executor] [ 128.74s] robot2: new task ACTIVATE:S3
+[executor] [ 129.32s] robot1: odometry is off by 0.50 m and -5 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 130.52s] robot1: CROSS:D10 done
+[executor] [ 130.60s] robot1: new task EXIT
+[executor] [ 130.60s] robot2: new task EXIT (was ACTIVATE:S3)
+[executor] [ 130.60s] robot3: new task EXIT (was ACTIVATE:S2)
+[ 135.97s] switch S5 (red hold) -> OFF
+[executor] [ 142.32s] robot1: EXIT done
+[executor] [ 181.52s] robot3: EXIT done
+[executor] [ 189.32s] robot2: EXIT done
+[executor] [ 189.32s] all robots are at the exit
+[executor] [ 189.32s] mission: {"event": "mission_complete", "time": 1796279582.2662718, "t_since_first_plan": 186.64, "exit_times": {"robot1": 139.64, "robot2": 186.64, "robot3": 178.84}}
+
+[run] stopping everything this script started...
+[run] stopped. Logs are in logs/run_20261203_012933

@@ -1,0 +1,58 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e4_cooperation.yaml
+[run] Gazebo  (worlds/e4_cooperation.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_133056
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (1.2, 3.4)
+[run] spawn robot2 at (-1.2, 3.4)
+[run] robots are in Gazebo: robot1 robot2
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 (log: logs/run_20261201_133056/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2']
+[   0.41s] world state: rooms known ['1,1']; tasks ['HOLD:S1', 'CROSS:D1']
+[run] Nav2 is active for robot1 robot2
+[executor] [   0.11s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[run] planner: SMART-LLM (Gemini), smart_llm_planner/
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[planner] [INFO] [1796149874.257982754] [smart_llm_planner]: SMART-LLM planner up; model=gemini-3.5-flash-lite; waiting for /team/world_state
+[planner] [INFO] [1796149874.260848025] [smart_llm_planner]: planning; triggers: ['initial world state']
+[executor] [   4.02s] mission: {"event": "mission_started", "time": 1796149876.8132336, "plan": {"robot1": "HOLD:S1", "robot2": "CROSS:D1"}}
+[executor] [   4.02s] robot1: new task HOLD:S1
+[executor] [   4.02s] robot2: new task CROSS:D1
+[planner] [INFO] [1796149876.814596067] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D1'}
+[  16.91s] switch S1 (red hold) -> ON
+[  16.91s] door D1 -> OPEN
+[planner] [INFO] [1796149885.914395348] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D1 open -> True']
+[planner] [INFO] [1796149888.386103355] [smart_llm_planner]: plan (2.5 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D1'}
+[  25.30s] world state: rooms known ['1,1', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'CROSS:D1', 'EXIT']
+[planner] [INFO] [1796149894.296526930] [smart_llm_planner]: planning; triggers: ['found room 2,1', 'found switch S2', 'found task ACTIVATE:S2', 'found task EXIT']
+[executor] [  24.31s] robot2: CROSS:D1 done
+[executor] [  24.62s] robot2: new task ACTIVATE:S2
+[planner] [INFO] [1796149897.411008914] [smart_llm_planner]: plan (3.1 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2'}
+[planner] [INFO] [1796149897.411974572] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D1']
+[planner] [INFO] [1796149900.391821731] [smart_llm_planner]: plan (3.0 s, 2 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2'}
+[  35.91s] switch S2 (blue latch) -> ON
+[  35.91s] world state: rooms known ['1,1', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'EXIT']
+[planner] [INFO] [1796149904.912325423] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True']
+[executor] [  32.31s] robot2: ACTIVATE:S2 done
+[planner] [INFO] [1796149907.205084731] [smart_llm_planner]: plan (2.3 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[planner] [INFO] [1796149907.205767710] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S2']
+[executor] [  34.41s] robot1: new task CROSS:D1 (was HOLD:S1)
+[executor] [  34.41s] robot2: new task EXIT
+[  40.16s] switch S1 (red hold) -> OFF
+[planner] [INFO] [1796149909.824411054] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[planner] [INFO] [1796149909.825460311] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False']
+[planner] [INFO] [1796149911.906171938] [smart_llm_planner]: plan (2.1 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[executor] [  45.11s] robot1: CROSS:D1 done
+[planner] [INFO] [1796149917.952492854] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[executor] [  47.02s] robot1: new task EXIT
+[planner] [INFO] [1796149919.813699874] [smart_llm_planner]: plan (1.9 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[executor] [  48.11s] robot2: EXIT done
+[planner] [INFO] [1796149920.983974482] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[planner] [INFO] [1796149922.956529603] [smart_llm_planner]: plan (2.0 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[executor] [  58.31s] robot1: EXIT done
+[executor] [  58.31s] all robots are at the exit
+[executor] [  58.31s] mission: {"event": "mission_complete", "time": 1796149931.1036232, "t_since_first_plan": 54.29, "exit_times": {"robot1": 54.29, "robot2": 44.09}}
+[planner] [INFO] [1796149931.194933843] [smart_llm_planner]: planning; triggers: ['robot1 finished EXIT']
+
+[run] stopping everything this script started...
+[run] stopped. Logs are in logs/run_20261201_133056

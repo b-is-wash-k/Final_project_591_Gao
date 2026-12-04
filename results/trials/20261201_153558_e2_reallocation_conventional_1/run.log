@@ -1,0 +1,55 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e2_reallocation.yaml
+[run] Gazebo  (worlds/e2_reallocation.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_153558
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-4.0, 3.0)
+[run] spawn robot2 at (-4.0, 2.0)
+[run] spawn robot3 at (-4.0, 1.0)
+[run] robots are in Gazebo: robot1 robot2 robot3
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 robot3 (log: logs/run_20261201_153558/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.25s] world state: rooms known ['1,1']; tasks ['HOLD:S1', 'CROSS:D1']
+[run] Nav2 is active for robot1 robot2 robot3
+[executor] [   0.08s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.77s] mission: {"event": "mission_started", "time": 1796157376.7251933, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "HOLD:S1"}}
+[executor] [   2.77s] robot2: new task CROSS:D1
+[executor] [   2.77s] robot3: new task HOLD:S1
+[  18.38s] switch S1 (red hold) -> ON
+[  18.38s] door D1 -> OPEN
+[  26.97s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2']
+[executor] [  26.28s] robot2: CROSS:D1 done
+[executor] [  26.33s] robot1: new task CROSS:D1
+[executor] [  26.33s] robot2: new task ACTIVATE:S2
+[  37.60s] switch S2 (blue latch) -> ON
+[  37.60s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'ACTIVATE:S3', 'CROSS:D1', 'CROSS:D2']
+[executor] [  34.03s] robot2: WAIT (stops ACTIVATE:S2)
+[executor] [  48.28s] robot1: CROSS:D1 done
+[executor] [  48.30s] robot1: new task ACTIVATE:S3
+[  67.56s] switch S3 (red latch) -> ON
+[  67.56s] door D2 -> OPEN
+[  67.56s] world state: rooms known ['1,1', '1,2']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2']
+[executor] [  63.99s] robot1: WAIT (stops ACTIVATE:S3)
+[executor] [  63.99s] robot2: new task CROSS:D2
+[  88.20s] world state: rooms known ['1,1', '1,2', '2,2']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'EXIT']
+[executor] [  84.63s] robot3: WAIT (stops HOLD:S1)
+[executor] [  87.48s] robot2: CROSS:D2 done
+[executor] [  87.57s] robot1: new task EXIT
+[executor] [  87.57s] robot2: new task EXIT
+[executor] [  87.57s] robot3: new task EXIT
+[  93.67s] switch S1 (red hold) -> OFF
+[executor] [  95.68s] robot2: EXIT done
+[executor] [ 115.48s] robot1: EXIT done
+[executor] [ 122.48s] robot3: odometry is off by 0.26 m and -72 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 126.88s] robot3: odometry is off by 0.56 m and -112 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 127.68s] robot3: odometry is off by 0.81 m and -112 deg (a bump or wheel slip); its Nav2 goals are corrected
+[executor] [ 128.48s] robot3: EXIT done
+[executor] [ 128.48s] all robots are at the exit
+[executor] [ 128.48s] mission: {"event": "mission_complete", "time": 1796157502.4441772, "t_since_first_plan": 125.72, "exit_times": {"robot1": 112.72, "robot2": 92.92, "robot3": 125.72}}
+[executor] [ 129.08s] robot3: odometry is off by 1.09 m and -112 deg (a bump or wheel slip); its Nav2 goals are corrected
+
+[run] stopping everything this script started...
+[executor] [ 129.38s] robot3: Nav2 goal (3.2429821971070116, -3.0822222396545635) for None failed (aborted, 1x); retrying in 2 s
+[run] stopped. Logs are in logs/run_20261201_153558

@@ -1,0 +1,33 @@
+[run] scenario: /home/air-lab-ncsu/peng_gao/Final_project_591/escape_maze_gazebo/config/mazes/e1_basic.yaml
+[run] Gazebo  (worlds/e1_basic.sdf -r)
+[run] GZ_IP=127.0.0.1; logs: logs/run_20261201_140842
+[run] waiting for the Gazebo window to connect before spawning (otherwise it never shows the robots)
+[run] spawn robot1 at (-5.0, -0.7)
+[run] spawn robot2 at (-5.0, 0.7)
+[run] robots are in Gazebo: robot1 robot2
+[run] switch manager: it prints when a switch, a door, the known rooms or the tasks change.
+[run] Nav2 for robot1 robot2 (log: logs/run_20261201_140842/navigation.log)
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2']
+[   0.38s] door D1 -> OPEN
+[   0.38s] door D3 -> OPEN
+[   0.38s] world state: rooms known ['1,1']; tasks ['CROSS:D1']
+[run] Nav2 is active for robot1 robot2
+[executor] [   0.12s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[run] Ctrl+C stops everything. Second terminal:  source scripts/test_helpers.sh
+[run] no planner: send plans by hand, e.g.  send_plan robot1=HOLD:S1 robot2=CROSS:D1
+[executor] [   2.70s] mission: {"event": "mission_started", "time": 1796152142.7147315, "plan": {"robot1": "CROSS:D1", "robot2": "WAIT"}}
+[executor] [   2.70s] robot1: new task CROSS:D1
+[  19.10s] world state: rooms known ['1,1', '1,2']; tasks ['ACTIVATE:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3']
+[executor] [  15.34s] robot2: new task CROSS:D3
+[executor] [  18.12s] robot1: CROSS:D1 done
+[  41.78s] world state: rooms known ['1,1', '1,2', '2,2']; tasks ['ACTIVATE:S1', 'ACTIVATE:S2', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3']
+[executor] [  38.02s] robot1: new task ACTIVATE:S2
+[executor] [  40.92s] robot2: CROSS:D3 done
+[executor] [  40.95s] robot2: new task ACTIVATE:S1
+[  62.16s] switch S2 (red latch) -> ON
+[  62.16s] world state: rooms known ['1,1', '1,2', '2,2']; tasks ['ACTIVATE:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3']
+[executor] [  58.39s] robot1: WAIT (stops ACTIVATE:S2)
+[  63.98s] switch S1 (blue latch) -> ON
+[  63.98s] door D2 -> OPEN
+[  63.98s] world state: rooms known ['1,1', '1,2', '2,2']; tasks ['CROSS:D1', 'CROSS:D2', 'CROSS:D3']
+[executor] [  60.22s] robot2: WAIT (stops ACTIVATE:S1)

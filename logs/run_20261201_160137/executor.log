@@ -1,0 +1,16 @@
+[   0.13s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[   2.55s] mission: {"event": "mission_started", "time": 1796158915.887089, "plan": {"robot1": "HOLD:S1", "robot2": "CROSS:D1"}}
+[   2.55s] robot1: new task HOLD:S1
+[   2.55s] robot2: new task CROSS:D1
+[  23.73s] robot2: CROSS:D1 done
+[  23.75s] robot1: new task CROSS:D1 (was HOLD:S1)
+[  23.75s] robot2: new task ACTIVATE:S2
+[  31.32s] robot2: WAIT (stops ACTIVATE:S2)
+[  40.93s] robot1: CROSS:D1 done
+[  41.00s] robot1: new task EXIT
+[  41.00s] robot2: new task EXIT
+[  50.13s] robot1: EXIT done
+[  55.13s] robot2: EXIT done
+[  55.13s] all robots are at the exit
+[  55.13s] mission: {"event": "mission_complete", "time": 1796158968.4694953, "t_since_first_plan": 52.58, "exit_times": {"robot1": 47.58, "robot2": 52.58}}
+[  55.89s] robot2: Nav2 goal (0.6299748702060117, -3.387273466896266) for None failed (aborted, 1x); retrying in 2 s

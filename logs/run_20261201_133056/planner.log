@@ -1,0 +1,20 @@
+[INFO] [1796149874.257982754] [smart_llm_planner]: SMART-LLM planner up; model=gemini-3.5-flash-lite; waiting for /team/world_state
+[INFO] [1796149874.260848025] [smart_llm_planner]: planning; triggers: ['initial world state']
+[INFO] [1796149876.814596067] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D1'}
+[INFO] [1796149885.914395348] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D1 open -> True']
+[INFO] [1796149888.386103355] [smart_llm_planner]: plan (2.5 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D1'}
+[INFO] [1796149894.296526930] [smart_llm_planner]: planning; triggers: ['found room 2,1', 'found switch S2', 'found task ACTIVATE:S2', 'found task EXIT']
+[INFO] [1796149897.411008914] [smart_llm_planner]: plan (3.1 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2'}
+[INFO] [1796149897.411974572] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D1']
+[INFO] [1796149900.391821731] [smart_llm_planner]: plan (3.0 s, 2 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2'}
+[INFO] [1796149904.912325423] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True']
+[INFO] [1796149907.205084731] [smart_llm_planner]: plan (2.3 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[INFO] [1796149907.205767710] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S2']
+[INFO] [1796149909.824411054] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[INFO] [1796149909.825460311] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False']
+[INFO] [1796149911.906171938] [smart_llm_planner]: plan (2.1 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'EXIT'}
+[INFO] [1796149917.952492854] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[INFO] [1796149919.813699874] [smart_llm_planner]: plan (1.9 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[INFO] [1796149920.983974482] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[INFO] [1796149922.956529603] [smart_llm_planner]: plan (2.0 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT'}
+[INFO] [1796149931.194933843] [smart_llm_planner]: planning; triggers: ['robot1 finished EXIT']

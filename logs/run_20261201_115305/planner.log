@@ -1,0 +1,36 @@
+[INFO] [1796144003.772690230] [smart_llm_planner]: SMART-LLM planner up; model=gemini-3.5-flash-lite; waiting for /team/world_state
+[INFO] [1796144003.776687579] [smart_llm_planner]: planning; triggers: ['initial world state']
+[INFO] [1796144006.336362272] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'CROSS:D2', 'robot3': 'WAIT'}
+[INFO] [1796144018.330529970] [smart_llm_planner]: planning; triggers: ['found room 2,1', 'found switch S2', 'found door D4', 'found task ACTIVATE:S2', 'found task CROSS:D4']
+[INFO] [1796144021.434029725] [smart_llm_planner]: plan (3.1 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D2'}
+[INFO] [1796144021.435258748] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D2']
+[INFO] [1796144024.660838076] [smart_llm_planner]: plan (3.2 s, 1 attempt(s)): {'robot1': 'CROSS:D1', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D2'}
+[INFO] [1796144024.661426343] [smart_llm_planner]: planning; triggers: ['found room 1,2', 'found switch S1', 'found door D3', 'found task CROSS:D3', 'found task HOLD:S1']
+[INFO] [1796144027.688323677] [smart_llm_planner]: plan (3.0 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D1'}
+[INFO] [1796144027.688823953] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D1']
+[INFO] [1796144031.078238047] [smart_llm_planner]: plan (3.4 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'ACTIVATE:S2', 'robot3': 'CROSS:D1'}
+[INFO] [1796144034.146825884] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S2 removed', 'switch S2 active -> True', 'door D4 open -> True']
+[INFO] [1796144037.082153918] [smart_llm_planner]: plan (2.9 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D4', 'robot3': 'CROSS:D1'}
+[INFO] [1796144037.083180099] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S2']
+[INFO] [1796144040.190971212] [smart_llm_planner]: plan (3.1 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D4', 'robot3': 'CROSS:D1'}
+[INFO] [1796144040.940408234] [smart_llm_planner]: planning; triggers: ['switch S1 active -> True', 'door D3 open -> True']
+[INFO] [1796144044.396423899] [smart_llm_planner]: plan (3.5 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D4', 'robot3': 'CROSS:D1'}
+[INFO] [1796144047.837516009] [smart_llm_planner]: planning; triggers: ['robot3 finished CROSS:D1']
+[INFO] [1796144050.741729855] [smart_llm_planner]: plan (2.9 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'CROSS:D4', 'robot3': 'CROSS:D3'}
+[INFO] [1796144058.187500712] [smart_llm_planner]: planning; triggers: ['found room 2,2', 'found switch S3', 'found task ACTIVATE:S3', 'found task EXIT']
+[INFO] [1796144061.506442923] [smart_llm_planner]: plan (3.3 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D3'}
+[INFO] [1796144061.507686318] [smart_llm_planner]: planning; triggers: ['robot2 finished CROSS:D4']
+[INFO] [1796144064.206054703] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'HOLD:S1', 'robot2': 'WAIT', 'robot3': 'CROSS:D3'}
+[INFO] [1796144066.528307939] [smart_llm_planner]: planning; triggers: ['robot3 finished CROSS:D3']
+[INFO] [1796144069.812545381] [smart_llm_planner]: plan (3.3 s, 1 attempt(s)): {'robot1': 'CROSS:D3', 'robot2': 'ACTIVATE:S3', 'robot3': 'EXIT'}
+[INFO] [1796144073.440172163] [smart_llm_planner]: planning; triggers: ['switch S1 active -> False', 'door D3 open -> False']
+[INFO] [1796144076.172586724] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'CROSS:D3', 'robot2': 'ACTIVATE:S3', 'robot3': 'EXIT'}
+[INFO] [1796144076.173877360] [smart_llm_planner]: planning; triggers: ['task ACTIVATE:S3 removed', 'switch S3 active -> True', 'door D3 open -> True']
+[INFO] [1796144078.737693901] [smart_llm_planner]: plan (2.6 s, 1 attempt(s)): {'robot1': 'CROSS:D3', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796144078.738987271] [smart_llm_planner]: planning; triggers: ['robot2 finished ACTIVATE:S3', 'robot3 finished EXIT']
+[INFO] [1796144081.461376406] [smart_llm_planner]: plan (2.7 s, 1 attempt(s)): {'robot1': 'CROSS:D3', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796144087.258751929] [smart_llm_planner]: planning; triggers: ['robot1 finished CROSS:D3']
+[INFO] [1796144089.556920854] [smart_llm_planner]: plan (2.3 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796144089.557741383] [smart_llm_planner]: planning; triggers: ['robot2 finished EXIT']
+[INFO] [1796144091.803506627] [smart_llm_planner]: plan (2.2 s, 1 attempt(s)): {'robot1': 'EXIT', 'robot2': 'EXIT', 'robot3': 'EXIT'}
+[INFO] [1796144100.263526499] [smart_llm_planner]: planning; triggers: ['robot1 finished EXIT']

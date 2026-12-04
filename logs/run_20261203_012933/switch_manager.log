@@ -1,0 +1,25 @@
+[   0.00s] switch manager up; world=escape_maze; watching robots ['robot1', 'robot2', 'robot3']
+[   0.40s] door D1 -> OPEN
+[   0.40s] door D3 -> OPEN
+[   0.40s] door D4 -> OPEN
+[   0.40s] door D6 -> OPEN
+[   0.40s] door D8 -> OPEN
+[   0.41s] world state: rooms known ['1,1']; tasks ['CROSS:D1', 'CROSS:D4']
+[  14.40s] world state: rooms known ['1,1', '2,1']; tasks ['ACTIVATE:S4', 'CROSS:D1', 'CROSS:D4', 'CROSS:D8']
+[  25.57s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'ACTIVATE:S4', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[  28.83s] switch S4 (blue latch) -> ON
+[  28.83s] door D5 -> OPEN
+[  28.83s] world state: rooms known ['1,1', '1,2', '2,1']; tasks ['HOLD:S1', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8']
+[  42.38s] world state: rooms known ['1,1', '1,2', '2,1', '2,2']; tasks ['HOLD:S1', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D8', 'CROSS:D9']
+[  72.03s] switch S5 (red hold) -> ON
+[  72.03s] door D9 -> OPEN
+[  78.69s] world state: rooms known ['1,1', '1,2', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'HOLD:S5', 'ACTIVATE:S6', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[  95.34s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S6', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[  97.61s] switch S6 (blue latch) -> ON
+[  97.61s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'ACTIVATE:S7', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[ 120.75s] switch S7 (red latch) -> ON
+[ 120.75s] door D10 -> OPEN
+[ 120.76s] world state: rooms known ['1,1', '1,2', '1,3', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[ 129.34s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10']
+[ 131.10s] world state: rooms known ['1,1', '1,2', '1,3', '1,4', '2,1', '2,2', '2,3', '2,4']; tasks ['HOLD:S1', 'ACTIVATE:S2', 'ACTIVATE:S3', 'HOLD:S5', 'CROSS:D1', 'CROSS:D2', 'CROSS:D3', 'CROSS:D4', 'CROSS:D5', 'CROSS:D6', 'CROSS:D7', 'CROSS:D8', 'CROSS:D9', 'CROSS:D10', 'EXIT']
+[ 135.97s] switch S5 (red hold) -> OFF

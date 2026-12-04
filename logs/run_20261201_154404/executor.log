@@ -1,0 +1,134 @@
+[   0.08s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   2.77s] mission: {"event": "mission_started", "time": 1796157862.6044505, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "CROSS:D2"}}
+[   2.77s] robot2: new task CROSS:D1
+[   2.77s] robot3: new task CROSS:D2
+[  15.68s] robot3: CROSS:D2 done
+[  15.74s] robot3: new task ACTIVATE:S2
+[  26.88s] robot2: CROSS:D1 done
+[  26.90s] robot1: new task HOLD:S1
+[  26.90s] robot2: new task CROSS:D3
+[  29.53s] robot3: new task CROSS:D4 (was ACTIVATE:S2)
+[  37.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  37.55s] robot2: WAIT (stops CROSS:D3)
+[  37.76s] robot2: new task CROSS:D3
+[  37.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  37.96s] robot2: WAIT (stops CROSS:D3)
+[  38.17s] robot2: new task CROSS:D3
+[  38.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  38.37s] robot2: WAIT (stops CROSS:D3)
+[  38.57s] robot2: new task CROSS:D3
+[  38.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  38.77s] robot2: WAIT (stops CROSS:D3)
+[  38.98s] robot2: new task CROSS:D3
+[  39.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  39.18s] robot2: WAIT (stops CROSS:D3)
+[  39.38s] robot2: new task CROSS:D3
+[  39.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  39.59s] robot2: WAIT (stops CROSS:D3)
+[  39.79s] robot2: new task CROSS:D3
+[  39.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  39.99s] robot2: WAIT (stops CROSS:D3)
+[  40.20s] robot2: new task CROSS:D3
+[  40.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  40.40s] robot2: WAIT (stops CROSS:D3)
+[  40.60s] robot2: new task CROSS:D3
+[  40.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  40.81s] robot2: WAIT (stops CROSS:D3)
+[  41.01s] robot2: new task CROSS:D3
+[  41.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  41.21s] robot2: WAIT (stops CROSS:D3)
+[  41.42s] robot2: new task CROSS:D3
+[  41.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  41.62s] robot2: WAIT (stops CROSS:D3)
+[  41.83s] robot2: new task CROSS:D3
+[  41.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  42.03s] robot2: WAIT (stops CROSS:D3)
+[  42.24s] robot2: new task CROSS:D3
+[  42.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  42.44s] robot2: WAIT (stops CROSS:D3)
+[  42.65s] robot2: new task CROSS:D3
+[  42.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  42.85s] robot2: WAIT (stops CROSS:D3)
+[  43.05s] robot2: new task CROSS:D3
+[  43.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  43.26s] robot2: WAIT (stops CROSS:D3)
+[  43.46s] robot2: new task CROSS:D3
+[  43.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  43.66s] robot2: WAIT (stops CROSS:D3)
+[  43.86s] robot2: new task CROSS:D3
+[  43.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  44.07s] robot2: WAIT (stops CROSS:D3)
+[  44.27s] robot2: new task CROSS:D3
+[  44.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  44.47s] robot2: WAIT (stops CROSS:D3)
+[  44.68s] robot2: new task CROSS:D3
+[  44.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  44.88s] robot2: WAIT (stops CROSS:D3)
+[  45.08s] robot2: new task CROSS:D3
+[  45.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  45.29s] robot2: WAIT (stops CROSS:D3)
+[  45.49s] robot2: new task CROSS:D3
+[  45.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  45.69s] robot2: WAIT (stops CROSS:D3)
+[  45.89s] robot2: new task CROSS:D3
+[  46.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  46.10s] robot2: WAIT (stops CROSS:D3)
+[  46.30s] robot2: new task CROSS:D3
+[  46.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  46.50s] robot2: WAIT (stops CROSS:D3)
+[  46.71s] robot2: new task CROSS:D3
+[  46.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  46.91s] robot2: WAIT (stops CROSS:D3)
+[  47.12s] robot2: new task CROSS:D3
+[  47.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  47.32s] robot2: WAIT (stops CROSS:D3)
+[  47.52s] robot2: new task CROSS:D3
+[  47.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  47.72s] robot2: WAIT (stops CROSS:D3)
+[  47.93s] robot2: new task CROSS:D3
+[  48.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  48.13s] robot2: WAIT (stops CROSS:D3)
+[  48.33s] robot2: new task CROSS:D3
+[  48.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  48.54s] robot2: WAIT (stops CROSS:D3)
+[  48.74s] robot2: new task CROSS:D3
+[  48.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  48.94s] robot2: WAIT (stops CROSS:D3)
+[  49.14s] robot2: new task CROSS:D3
+[  49.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  49.35s] robot2: WAIT (stops CROSS:D3)
+[  49.55s] robot2: new task CROSS:D3
+[  49.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  49.75s] robot2: WAIT (stops CROSS:D3)
+[  49.96s] robot2: new task CROSS:D3
+[  50.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  50.16s] robot2: WAIT (stops CROSS:D3)
+[  50.36s] robot2: new task CROSS:D3
+[  50.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  50.57s] robot2: WAIT (stops CROSS:D3)
+[  50.77s] robot2: new task CROSS:D3
+[  50.88s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  50.97s] robot2: WAIT (stops CROSS:D3)
+[  51.18s] robot2: new task CROSS:D3
+[  51.28s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  51.38s] robot2: WAIT (stops CROSS:D3)
+[  51.58s] robot2: new task CROSS:D3
+[  51.68s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  51.79s] robot2: WAIT (stops CROSS:D3)
+[  51.99s] robot2: new task CROSS:D3
+[  52.08s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  52.19s] robot2: WAIT (stops CROSS:D3)
+[  52.40s] robot2: new task CROSS:D3
+[  52.48s] robot2: waiting at closed D3 for ['HOLD:S1']
+[  52.60s] robot1: WAIT (stops HOLD:S1)
+[  52.60s] robot2: WAIT (stops CROSS:D3)
+[  52.80s] robot2: new task ACTIVATE:S3
+[  55.88s] robot3: CROSS:D4 done
+[  55.96s] robot1: new task EXIT
+[  55.96s] robot2: new task EXIT (was ACTIVATE:S3)
+[  55.96s] robot3: new task EXIT
+[  69.28s] robot3: EXIT done
+[ 115.08s] robot2: EXIT done
+[ 117.88s] robot1: EXIT done
+[ 117.88s] all robots are at the exit
+[ 117.88s] mission: {"event": "mission_complete", "time": 1796157977.7103348, "t_since_first_plan": 115.11, "exit_times": {"robot1": 115.11, "robot2": 112.31, "robot3": 66.51}}

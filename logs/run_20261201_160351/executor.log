@@ -1,0 +1,15 @@
+[   0.08s] executor up; robots ['robot1', 'robot2']; listening on /team/plan
+[   0.88s] mission: {"event": "mission_started", "time": 1796159047.5636952, "plan": {"robot1": "HOLD:S1", "robot2": "CROSS:D1"}}
+[   0.88s] robot1: new task HOLD:S1
+[   0.88s] robot2: new task CROSS:D1
+[  21.88s] robot2: CROSS:D1 done
+[  21.88s] robot1: new task CROSS:D1 (was HOLD:S1)
+[  21.88s] robot2: new task ACTIVATE:S2
+[  29.15s] robot2: WAIT (stops ACTIVATE:S2)
+[  39.08s] robot1: CROSS:D1 done
+[  39.14s] robot1: new task EXIT
+[  39.14s] robot2: new task EXIT
+[  48.48s] robot1: EXIT done
+[  53.48s] robot2: EXIT done
+[  53.48s] all robots are at the exit
+[  53.48s] mission: {"event": "mission_complete", "time": 1796159100.1580365, "t_since_first_plan": 52.59, "exit_times": {"robot1": 47.59, "robot2": 52.59}}

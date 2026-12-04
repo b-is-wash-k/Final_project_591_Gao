@@ -176,7 +176,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description='Run SMART-LLM once on a world-state JSON file.')
     ap.add_argument('state', help='planner-input JSON (see docs/communication_standards.md)')
     ap.add_argument('--instruction', default=DEFAULT_INSTRUCTION)
-    ap.add_argument('--model', default='gemini-2.5-flash')
+    ap.add_argument('--model', default='gemini-3.8-flash')
     ap.add_argument('--prompts-only', action='store_true',
                     help='print the stage-1 prompt and exit; no API call')
     args = ap.parse_args(argv)

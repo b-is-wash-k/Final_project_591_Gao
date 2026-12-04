@@ -1,0 +1,230 @@
+[INFO] [launch]: All log files can be found below /home/air-lab-ncsu/.ros/log/2026-12-01-10-43-20-888893-air-lab-ncsu-XPS-16-9640-335074
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [335109]
+[INFO] [static_transform_publisher-2]: process started with pid [335110]
+[INFO] [controller_server-3]: process started with pid [335111]
+[INFO] [planner_server-4]: process started with pid [335112]
+[INFO] [behavior_server-5]: process started with pid [335113]
+[INFO] [bt_navigator-6]: process started with pid [335114]
+[INFO] [lifecycle_manager-7]: process started with pid [335115]
+[INFO] [robot_state_publisher-8]: process started with pid [335116]
+[INFO] [static_transform_publisher-9]: process started with pid [335117]
+[INFO] [controller_server-10]: process started with pid [335118]
+[INFO] [planner_server-11]: process started with pid [335119]
+[INFO] [behavior_server-12]: process started with pid [335120]
+[INFO] [bt_navigator-13]: process started with pid [335121]
+[INFO] [lifecycle_manager-14]: process started with pid [335122]
+[static_transform_publisher-2] [INFO] [1796139801.039705454] [robot1.map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('1.200000', '3.400000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'map' to 'odom'
+[robot_state_publisher-1] [INFO] [1796139801.043211487] [robot1.robot_state_publisher]: Robot initialized
+[lifecycle_manager-7] [INFO] [1796139801.047713623] [robot1.lifecycle_manager_navigation]: Creating
+[bt_navigator-6] [INFO] [1796139801.048696822] [robot1.bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-10] [INFO] [1796139801.050115801] [robot2.controller_server]: 
+[controller_server-10] 	controller_server lifecycle node launched. 
+[controller_server-10] 	Waiting on external lifecycle transitions to activate
+[controller_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1796139801.050302627] [robot1.bt_navigator]: Creating
+[static_transform_publisher-9] [INFO] [1796139801.052706244] [robot2.map_to_odom]: Spinning until stopped - publishing transform
+[static_transform_publisher-9] translation: ('-1.200000', '3.400000', '0.000000')
+[static_transform_publisher-9] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-9] from 'map' to 'odom'
+[controller_server-3] [INFO] [1796139801.053993053] [robot1.controller_server]: 
+[controller_server-3] 	controller_server lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-14] [INFO] [1796139801.054469900] [robot2.lifecycle_manager_navigation]: Creating
+[controller_server-10] [INFO] [1796139801.056571179] [robot2.controller_server]: Creating controller server
+[bt_navigator-13] [INFO] [1796139801.056791404] [robot2.bt_navigator]: 
+[bt_navigator-13] 	bt_navigator lifecycle node launched. 
+[bt_navigator-13] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-13] [INFO] [1796139801.058219487] [robot2.bt_navigator]: Creating
+[planner_server-11] [INFO] [1796139801.058929319] [robot2.planner_server]: 
+[planner_server-11] 	planner_server lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1796139801.059155941] [robot1.controller_server]: Creating controller server
+[behavior_server-12] [INFO] [1796139801.060866305] [robot2.behavior_server]: 
+[behavior_server-12] 	behavior_server lifecycle node launched. 
+[behavior_server-12] 	Waiting on external lifecycle transitions to activate
+[behavior_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-7] [INFO] [1796139801.060996193] [robot1.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-14] [INFO] [1796139801.061081638] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-11] [INFO] [1796139801.061443491] [robot2.planner_server]: Creating
+[behavior_server-5] [INFO] [1796139801.067103996] [robot1.behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1796139801.068138113] [robot1.local_costmap.local_costmap]: 
+[controller_server-3] 	local_costmap lifecycle node launched. 
+[controller_server-3] 	Waiting on external lifecycle transitions to activate
+[controller_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-10] [INFO] [1796139801.068273191] [robot2.local_costmap.local_costmap]: 
+[controller_server-10] 	local_costmap lifecycle node launched. 
+[controller_server-10] 	Waiting on external lifecycle transitions to activate
+[controller_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-3] [INFO] [1796139801.068854296] [robot1.local_costmap.local_costmap]: Creating Costmap
+[controller_server-10] [INFO] [1796139801.068929218] [robot2.local_costmap.local_costmap]: Creating Costmap
+[robot_state_publisher-8] [INFO] [1796139801.071501585] [robot2.robot_state_publisher]: Robot initialized
+[planner_server-4] [INFO] [1796139801.071798080] [robot1.planner_server]: 
+[planner_server-4] 	planner_server lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796139801.073579323] [robot1.planner_server]: Creating
+[planner_server-11] [INFO] [1796139801.081943993] [robot2.global_costmap.global_costmap]: 
+[planner_server-11] 	global_costmap lifecycle node launched. 
+[planner_server-11] 	Waiting on external lifecycle transitions to activate
+[planner_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-11] [INFO] [1796139801.083128811] [robot2.global_costmap.global_costmap]: Creating Costmap
+[planner_server-4] [INFO] [1796139801.085643100] [robot1.global_costmap.global_costmap]: 
+[planner_server-4] 	global_costmap lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796139801.086769429] [robot1.global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-7] [INFO] [1796139801.183260105] [robot1.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-7] [INFO] [1796139801.183325327] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-3] [INFO] [1796139801.183605838] [robot1.controller_server]: Configuring controller interface
+[controller_server-3] [INFO] [1796139801.183665315] [robot1.controller_server]: getting progress checker plugins..
+[controller_server-3] [INFO] [1796139801.183813561] [robot1.controller_server]: getting goal checker plugins..
+[controller_server-3] [INFO] [1796139801.184012958] [robot1.controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-3] [INFO] [1796139801.184068940] [robot1.local_costmap.local_costmap]: Configuring
+[controller_server-3] [INFO] [1796139801.189116981] [robot1.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[lifecycle_manager-14] [INFO] [1796139801.192254104] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-14] [INFO] [1796139801.192332759] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-10] [INFO] [1796139801.192725406] [robot2.controller_server]: Configuring controller interface
+[controller_server-10] [INFO] [1796139801.192780377] [robot2.controller_server]: getting progress checker plugins..
+[controller_server-10] [INFO] [1796139801.192968374] [robot2.controller_server]: getting goal checker plugins..
+[controller_server-10] [INFO] [1796139801.193180240] [robot2.controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-10] [INFO] [1796139801.193235653] [robot2.local_costmap.local_costmap]: Configuring
+[controller_server-3] [INFO] [1796139801.194821931] [robot1.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-3] [INFO] [1796139801.198400727] [robot1.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-3] [INFO] [1796139801.198443422] [robot1.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-10] [INFO] [1796139801.198795569] [robot2.local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-3] [INFO] [1796139801.199155455] [robot1.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-10] [INFO] [1796139801.203533518] [robot2.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-10] [INFO] [1796139801.206883143] [robot2.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-10] [INFO] [1796139801.206926028] [robot2.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-10] [INFO] [1796139801.208228465] [robot2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-3] [INFO] [1796139801.213912860] [robot1.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-3] [INFO] [1796139801.214433261] [robot1.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-3] [INFO] [1796139801.215012625] [robot1.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-3] [INFO] [1796139801.215362608] [robot1.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-3] [INFO] [1796139801.217456645] [robot1.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-10] [INFO] [1796139801.223116664] [robot2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-10] [INFO] [1796139801.223511553] [robot2.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-3] [INFO] [1796139801.223648461] [robot1.controller_server]: Controller Server has FollowPath  controllers available.
+[controller_server-10] [INFO] [1796139801.224117129] [robot2.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-10] [INFO] [1796139801.224436526] [robot2.controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-10] [INFO] [1796139801.225743069] [robot2.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[lifecycle_manager-7] [INFO] [1796139801.229226658] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-4] [INFO] [1796139801.229541021] [robot1.planner_server]: Configuring
+[planner_server-4] [INFO] [1796139801.229588797] [robot1.global_costmap.global_costmap]: Configuring
+[controller_server-10] [INFO] [1796139801.230956958] [robot2.controller_server]: Controller Server has FollowPath  controllers available.
+[planner_server-4] [INFO] [1796139801.234408003] [robot1.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[lifecycle_manager-14] [INFO] [1796139801.235265655] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-11] [INFO] [1796139801.235524477] [robot2.planner_server]: Configuring
+[planner_server-11] [INFO] [1796139801.235576606] [robot2.global_costmap.global_costmap]: Configuring
+[planner_server-4] [INFO] [1796139801.239455038] [robot1.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-11] [INFO] [1796139801.240499414] [robot2.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796139801.243245797] [robot1.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796139801.243305780] [robot1.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-4] [INFO] [1796139801.243898115] [robot1.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-11] [INFO] [1796139801.245804728] [robot2.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-11] [INFO] [1796139801.248555001] [robot2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-11] [INFO] [1796139801.248601864] [robot2.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-11] [INFO] [1796139801.249226931] [robot2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-4] [INFO] [1796139801.259292883] [robot1.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-4] [INFO] [1796139801.259343955] [robot1.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796139801.259805015] [robot1.planner_server]: Planner Server has GridBased  planners available.
+[planner_server-11] [INFO] [1796139801.264656639] [robot2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-11] [INFO] [1796139801.264731665] [robot2.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-11] [INFO] [1796139801.265331699] [robot2.planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-7] [INFO] [1796139801.265846617] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796139801.266143942] [robot1.behavior_server]: Configuring
+[behavior_server-5] [INFO] [1796139801.269877902] [robot1.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-5] [INFO] [1796139801.271746220] [robot1.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[lifecycle_manager-14] [INFO] [1796139801.271935088] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796139801.272156953] [robot2.behavior_server]: Configuring
+[behavior_server-5] [INFO] [1796139801.273278051] [robot1.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-12] [INFO] [1796139801.275805546] [robot2.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-12] [INFO] [1796139801.277127640] [robot2.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-12] [INFO] [1796139801.278416125] [robot2.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-5] [INFO] [1796139801.281106187] [robot1.behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1796139801.284491702] [robot1.behavior_server]: Configuring backup
+[behavior_server-12] [INFO] [1796139801.285833196] [robot2.behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1796139801.286815613] [robot1.behavior_server]: Configuring wait
+[behavior_server-12] [INFO] [1796139801.289590337] [robot2.behavior_server]: Configuring backup
+[lifecycle_manager-7] [INFO] [1796139801.291134926] [robot1.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796139801.291569291] [robot1.bt_navigator]: Configuring
+[behavior_server-12] [INFO] [1796139801.291781668] [robot2.behavior_server]: Configuring wait
+[lifecycle_manager-14] [INFO] [1796139801.294846810] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796139801.295644007] [robot2.bt_navigator]: Configuring
+[bt_navigator-6] [INFO] [1796139801.296794442] [robot1.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-13] [INFO] [1796139801.300294222] [robot2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-6] [WARN] [1796139801.302950807] [robot1.bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-6] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[bt_navigator-13] [WARN] [1796139801.306476767] [robot2.bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-13] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-14] [INFO] [1796139801.364692580] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[lifecycle_manager-7] [INFO] [1796139801.364729920] [robot1.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-10] [INFO] [1796139801.364898232] [robot2.controller_server]: Activating
+[controller_server-10] [INFO] [1796139801.364937177] [robot2.local_costmap.local_costmap]: Activating
+[controller_server-10] [INFO] [1796139801.364946599] [robot2.local_costmap.local_costmap]: Checking transform
+[controller_server-10] [INFO] [1796139801.365088891] [robot2.local_costmap.local_costmap]: start
+[controller_server-3] [INFO] [1796139801.365055839] [robot1.controller_server]: Activating
+[controller_server-3] [INFO] [1796139801.365097123] [robot1.local_costmap.local_costmap]: Activating
+[controller_server-3] [INFO] [1796139801.365109716] [robot1.local_costmap.local_costmap]: Checking transform
+[controller_server-3] [INFO] [1796139801.365220971] [robot1.local_costmap.local_costmap]: start
+[controller_server-10] [INFO] [1796139801.615701746] [robot2.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-10] [INFO] [1796139801.615758998] [robot2.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[controller_server-3] [INFO] [1796139801.615751877] [robot1.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-3] [INFO] [1796139801.615804660] [robot1.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796139801.718645604] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796139801.718705800] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[lifecycle_manager-7] [INFO] [1796139801.719079588] [robot1.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796139801.719123319] [robot1.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-11] [INFO] [1796139801.719093057] [robot2.planner_server]: Activating
+[planner_server-11] [INFO] [1796139801.719139539] [robot2.global_costmap.global_costmap]: Activating
+[planner_server-11] [INFO] [1796139801.719153031] [robot2.global_costmap.global_costmap]: Checking transform
+[planner_server-11] [INFO] [1796139801.719339474] [robot2.global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1796139801.719469186] [robot1.planner_server]: Activating
+[planner_server-4] [INFO] [1796139801.719523466] [robot1.global_costmap.global_costmap]: Activating
+[planner_server-4] [INFO] [1796139801.719537986] [robot1.global_costmap.global_costmap]: Checking transform
+[planner_server-4] [INFO] [1796139801.719704561] [robot1.global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1796139801.770397002] [robot1.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796139801.771044718] [robot1.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796139801.873367425] [robot1.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796139801.873443282] [robot1.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796139801.873876051] [robot1.behavior_server]: Activating
+[behavior_server-5] [INFO] [1796139801.873912408] [robot1.behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1796139801.873926986] [robot1.behavior_server]: Activating backup
+[behavior_server-5] [INFO] [1796139801.873938490] [robot1.behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1796139801.873958831] [robot1.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796139801.977431124] [robot1.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796139801.977504165] [robot1.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796139801.977975714] [robot1.bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1796139801.994115740] [robot1.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796139802.096871757] [robot1.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-7] [INFO] [1796139802.096935662] [robot1.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-7] [INFO] [1796139802.096955543] [robot1.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-11] [INFO] [1796139802.270064252] [robot2.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-11] [INFO] [1796139802.270875819] [robot2.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796139802.373466977] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796139802.373550816] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-12] [INFO] [1796139802.373928008] [robot2.behavior_server]: Activating
+[behavior_server-12] [INFO] [1796139802.373965562] [robot2.behavior_server]: Activating spin
+[behavior_server-12] [INFO] [1796139802.373983316] [robot2.behavior_server]: Activating backup
+[behavior_server-12] [INFO] [1796139802.373998619] [robot2.behavior_server]: Activating wait
+[behavior_server-12] [INFO] [1796139802.374018942] [robot2.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796139802.476974864] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796139802.477026313] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796139802.477390732] [robot2.bt_navigator]: Activating
+[bt_navigator-13] [INFO] [1796139802.493343355] [robot2.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796139802.595921562] [robot2.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-14] [INFO] [1796139802.595992566] [robot2.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-14] [INFO] [1796139802.596010162] [robot2.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m

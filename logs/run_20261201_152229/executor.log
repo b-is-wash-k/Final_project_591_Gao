@@ -1,0 +1,26 @@
+[   0.08s] executor up; robots ['robot1', 'robot2', 'robot3']; listening on /team/plan
+[   0.83s] mission: {"event": "mission_started", "time": 1796156565.462994, "plan": {"robot1": "WAIT", "robot2": "CROSS:D1", "robot3": "HOLD:S1"}}
+[   0.83s] robot2: new task CROSS:D1
+[   0.83s] robot3: new task HOLD:S1
+[  23.48s] robot2: CROSS:D1 done
+[  23.58s] robot1: new task CROSS:D1
+[  23.58s] robot2: new task ACTIVATE:S2
+[  31.18s] robot2: WAIT (stops ACTIVATE:S2)
+[  45.28s] robot1: CROSS:D1 done
+[  45.35s] robot1: new task ACTIVATE:S3
+[  60.94s] robot1: WAIT (stops ACTIVATE:S3)
+[  60.94s] robot2: new task CROSS:D2
+[  81.68s] robot3: WAIT (stops HOLD:S1)
+[  84.48s] robot2: CROSS:D2 done
+[  84.51s] robot1: new task EXIT
+[  84.51s] robot2: new task EXIT
+[  84.51s] robot3: new task EXIT
+[  92.68s] robot2: EXIT done
+[ 112.08s] robot1: EXIT done
+[ 118.68s] robot3: odometry is off by 0.26 m and -68 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 123.88s] robot3: odometry is off by 0.52 m and -176 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 125.28s] robot3: odometry is off by 0.80 m and -177 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 126.28s] robot3: odometry is off by 1.09 m and -178 deg (a bump or wheel slip); its Nav2 goals are corrected
+[ 127.88s] robot3: EXIT done
+[ 127.88s] all robots are at the exit
+[ 127.88s] mission: {"event": "mission_complete", "time": 1796156692.5109508, "t_since_first_plan": 127.05, "exit_times": {"robot1": 111.25, "robot2": 91.85, "robot3": 127.05}}

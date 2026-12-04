@@ -1,0 +1,879 @@
+{"t": 1796152134.2651432, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152134.37121, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152135.2711194, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152135.3758066, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152136.278749, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152136.3839557, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152136.6253955, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": ["robot1", "robot2"], "switches": [], "doors": [{"id": "D1", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}], "switches": [], "doors": [{"id": "D1", "open": true, "open_if": null}], "tasks": [{"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"CROSS:D1": 3.08}, "robot2": {"CROSS:D1": 3.08}}}}
+{"t": 1796152137.302578, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152137.406548, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152138.3171935, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152138.4220273, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152139.317649, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152139.426352, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152140.13255, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152140.3394008, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152140.447578, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152141.1328535, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152141.3395402, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152141.4498086, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152142.133363, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152142.3436499, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152142.4502838, "topic": "/robot1/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152142.7146375, "topic": "/team/plan", "data": {"robot1": "CROSS:D1", "robot2": "WAIT"}}
+{"t": 1796152142.7150562, "topic": "/team/mission", "data": {"event": "mission_started", "time": 1796152142.7147315, "plan": {"robot1": "CROSS:D1", "robot2": "WAIT"}}}
+{"t": 1796152142.7154016, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152142.8151443, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": ["robot1", "robot2"], "switches": [], "doors": [{"id": "D1", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D1"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}], "switches": [], "doors": [{"id": "D1", "open": true, "open_if": null}], "tasks": [{"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"CROSS:D1": 3.08}, "robot2": {"CROSS:D1": 3.08}}}}
+{"t": 1796152143.3567805, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152143.4681149, "topic": "/robot1/odom", "data": {"x": 0.136, "y": 0.0, "distance_m": 0.136}}
+{"t": 1796152143.7326543, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152144.3816516, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152144.4887073, "topic": "/robot1/odom", "data": {"x": 0.384, "y": 0.006, "distance_m": 0.384}}
+{"t": 1796152144.932986, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152145.3923886, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152145.5184612, "topic": "/robot1/odom", "data": {"x": 0.631, "y": 0.016, "distance_m": 0.631}}
+{"t": 1796152145.9329357, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152146.4221737, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152146.529506, "topic": "/robot1/odom", "data": {"x": 0.878, "y": 0.026, "distance_m": 0.879}}
+{"t": 1796152147.1327822, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152147.4282057, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152147.5357635, "topic": "/robot1/odom", "data": {"x": 1.126, "y": 0.039, "distance_m": 1.126}}
+{"t": 1796152148.3324816, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152148.4426608, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152148.5514202, "topic": "/robot1/odom", "data": {"x": 1.372, "y": 0.065, "distance_m": 1.374}}
+{"t": 1796152149.3338122, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152149.4560966, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152149.5625222, "topic": "/robot1/odom", "data": {"x": 1.618, "y": 0.088, "distance_m": 1.621}}
+{"t": 1796152150.4887958, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152150.532675, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152150.5645578, "topic": "/robot1/odom", "data": {"x": 1.865, "y": 0.109, "distance_m": 1.869}}
+{"t": 1796152151.5024357, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152151.5330133, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152151.5746443, "topic": "/robot1/odom", "data": {"x": 2.11, "y": 0.141, "distance_m": 2.117}}
+{"t": 1796152152.5163672, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152152.532995, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152152.5899546, "topic": "/robot1/odom", "data": {"x": 2.355, "y": 0.174, "distance_m": 2.364}}
+{"t": 1796152153.5261903, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152153.6023717, "topic": "/robot1/odom", "data": {"x": 2.599, "y": 0.219, "distance_m": 2.612}}
+{"t": 1796152153.7330635, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152154.5418174, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152154.613299, "topic": "/robot1/odom", "data": {"x": 2.84, "y": 0.275, "distance_m": 2.859}}
+{"t": 1796152154.9330254, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152155.3456035, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": ["robot2"], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D1"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": null}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 3.21, "CROSS:D1": 0.39, "CROSS:D2": 4.01, "CROSS:D3": 2.56}, "robot2": {"ACTIVATE:S1": 6.15, "CROSS:D1": 3.08, "CROSS:D2": 7.08, "CROSS:D3": 5.91}}}}
+{"t": 1796152155.348552, "topic": "/team/plan", "data": {"robot1": "CROSS:D1", "robot2": "CROSS:D3"}}
+{"t": 1796152155.3518863, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152155.4490364, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": ["robot2"], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D1"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D3"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": null}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 3.18, "CROSS:D1": 0.38, "CROSS:D2": 3.99, "CROSS:D3": 2.55}, "robot2": {"ACTIVATE:S1": 6.15, "CROSS:D1": 3.08, "CROSS:D2": 7.08, "CROSS:D3": 5.91}}}}
+{"t": 1796152155.5576026, "topic": "/robot2/odom", "data": {"x": 0.0, "y": 0.0, "distance_m": 0.0}}
+{"t": 1796152155.6300952, "topic": "/robot1/odom", "data": {"x": 3.079, "y": 0.34, "distance_m": 3.107}}
+{"t": 1796152156.5329683, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152156.5831883, "topic": "/robot2/odom", "data": {"x": 0.211, "y": -0.027, "distance_m": 0.213}}
+{"t": 1796152156.6581442, "topic": "/robot1/odom", "data": {"x": 3.315, "y": 0.414, "distance_m": 3.354}}
+{"t": 1796152157.6014977, "topic": "/robot2/odom", "data": {"x": 0.452, "y": -0.086, "distance_m": 0.461}}
+{"t": 1796152157.6772408, "topic": "/robot1/odom", "data": {"x": 3.541, "y": 0.498, "distance_m": 3.595}}
+{"t": 1796152157.732859, "topic": "/team/robot_status", "data": {"robot1": {"task": "CROSS:D1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152158.1329513, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152158.1834397, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": ["robot2"], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D3"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": null}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.56, "CROSS:D1": 0.65, "CROSS:D2": 3.38, "CROSS:D3": 2.28}, "robot2": {"ACTIVATE:S1": 5.55, "CROSS:D1": 2.48, "CROSS:D2": 6.48, "CROSS:D3": 5.31}}}}
+{"t": 1796152158.1851225, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "CROSS:D3"}}
+{"t": 1796152158.6159172, "topic": "/robot2/odom", "data": {"x": 0.689, "y": -0.155, "distance_m": 0.708}}
+{"t": 1796152158.686589, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152159.1333523, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152159.6315496, "topic": "/robot2/odom", "data": {"x": 0.925, "y": -0.23, "distance_m": 0.956}}
+{"t": 1796152159.7081997, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152160.3325162, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152160.6560717, "topic": "/robot2/odom", "data": {"x": 1.16, "y": -0.307, "distance_m": 1.203}}
+{"t": 1796152160.7272873, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152161.332593, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152161.662434, "topic": "/robot2/odom", "data": {"x": 1.386, "y": -0.385, "distance_m": 1.442}}
+{"t": 1796152161.7343314, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152162.3327975, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152162.6639915, "topic": "/robot2/odom", "data": {"x": 1.618, "y": -0.47, "distance_m": 1.69}}
+{"t": 1796152162.7381468, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152163.5330899, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152163.6813738, "topic": "/robot2/odom", "data": {"x": 1.85, "y": -0.556, "distance_m": 1.937}}
+{"t": 1796152163.7559483, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152164.6869242, "topic": "/robot2/odom", "data": {"x": 2.08, "y": -0.648, "distance_m": 2.185}}
+{"t": 1796152164.7326655, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152164.7589684, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152165.6980112, "topic": "/robot2/odom", "data": {"x": 2.306, "y": -0.75, "distance_m": 2.432}}
+{"t": 1796152165.770225, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152165.9330504, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152166.7021003, "topic": "/robot2/odom", "data": {"x": 2.529, "y": -0.857, "distance_m": 2.68}}
+{"t": 1796152166.7725868, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152167.1334145, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152167.707867, "topic": "/robot2/odom", "data": {"x": 2.75, "y": -0.967, "distance_m": 2.927}}
+{"t": 1796152167.7826197, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152168.3339207, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152168.7175941, "topic": "/robot2/odom", "data": {"x": 2.967, "y": -1.088, "distance_m": 3.175}}
+{"t": 1796152168.7880228, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152168.9179838, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1", "robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "UNKNOWN"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D3"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": null}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.54, "CROSS:D1": 0.67, "CROSS:D2": 3.36, "CROSS:D3": 2.28}, "robot2": {"ACTIVATE:S1": 3.2, "CROSS:D1": 0.4, "CROSS:D2": 4.0, "CROSS:D3": 2.55}}}}
+{"t": 1796152169.5327854, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152169.7229795, "topic": "/robot2/odom", "data": {"x": 3.176, "y": -1.22, "distance_m": 3.422}}
+{"t": 1796152169.7950673, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152170.5329962, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152170.7397711, "topic": "/robot2/odom", "data": {"x": 3.374, "y": -1.368, "distance_m": 3.67}}
+{"t": 1796152170.8173041, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152171.7330537, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152171.7529278, "topic": "/robot2/odom", "data": {"x": 3.557, "y": -1.535, "distance_m": 3.917}}
+{"t": 1796152171.8251154, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152172.773046, "topic": "/robot2/odom", "data": {"x": 3.729, "y": -1.712, "distance_m": 4.165}}
+{"t": 1796152172.8449817, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152172.9327393, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152173.7800279, "topic": "/robot2/odom", "data": {"x": 3.9, "y": -1.892, "distance_m": 4.412}}
+{"t": 1796152173.8514504, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152173.932702, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152174.8106208, "topic": "/robot2/odom", "data": {"x": 4.072, "y": -2.081, "distance_m": 4.669}}
+{"t": 1796152174.882966, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152174.9328334, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152175.8113437, "topic": "/robot2/odom", "data": {"x": 4.23, "y": -2.272, "distance_m": 4.916}}
+{"t": 1796152175.88379, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152176.1330757, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152176.8238773, "topic": "/robot2/odom", "data": {"x": 4.367, "y": -2.478, "distance_m": 5.164}}
+{"t": 1796152176.897509, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152177.3328528, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152177.8351243, "topic": "/robot2/odom", "data": {"x": 4.483, "y": -2.697, "distance_m": 5.411}}
+{"t": 1796152177.9058352, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152178.027749, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot2"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D3"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.54, "ACTIVATE:S2": 4.51, "CROSS:D1": 0.67, "CROSS:D2": 3.36, "CROSS:D3": 2.28}, "robot2": {"ACTIVATE:S1": 3.6, "ACTIVATE:S2": 2.47, "CROSS:D1": 3.3, "CROSS:D2": 3.3, "CROSS:D3": 0.47}}}}
+{"t": 1796152178.028801, "topic": "/team/plan", "data": {"robot1": "ACTIVATE:S2", "robot2": "CROSS:D3"}}
+{"t": 1796152178.029203, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152178.129218, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot2"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "CROSS:D3"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.54, "ACTIVATE:S2": 4.51, "CROSS:D1": 0.67, "CROSS:D2": 3.36, "CROSS:D3": 2.28}, "robot2": {"ACTIVATE:S1": 3.59, "ACTIVATE:S2": 2.45, "CROSS:D1": 3.29, "CROSS:D2": 3.29, "CROSS:D3": 0.46}}}}
+{"t": 1796152178.846259, "topic": "/robot2/odom", "data": {"x": 4.59, "y": -2.92, "distance_m": 5.659}}
+{"t": 1796152178.918679, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152179.132753, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152179.8665597, "topic": "/robot2/odom", "data": {"x": 4.703, "y": -3.14, "distance_m": 5.906}}
+{"t": 1796152179.940595, "topic": "/robot1/odom", "data": {"x": 3.645, "y": 0.544, "distance_m": 3.709}}
+{"t": 1796152180.332584, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "CROSS:D3", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152180.8772078, "topic": "/robot2/odom", "data": {"x": 4.81, "y": -3.328, "distance_m": 6.122}}
+{"t": 1796152180.9329636, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152180.9510102, "topic": "/robot1/odom", "data": {"x": 3.673, "y": 0.512, "distance_m": 3.752}}
+{"t": 1796152180.9633114, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot2"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.52, "ACTIVATE:S2": 4.46, "CROSS:D1": 0.72, "CROSS:D2": 3.32, "CROSS:D3": 2.22}, "robot2": {"ACTIVATE:S1": 3.76, "ACTIVATE:S2": 1.8, "CROSS:D1": 3.46, "CROSS:D2": 3.46, "CROSS:D3": 0.63}}}}
+{"t": 1796152180.9651492, "topic": "/team/plan", "data": {"robot1": "ACTIVATE:S2", "robot2": "ACTIVATE:S1"}}
+{"t": 1796152180.9661634, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152181.1658738, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot2"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 2.52, "ACTIVATE:S2": 4.42, "CROSS:D1": 0.75, "CROSS:D2": 3.3, "CROSS:D3": 2.18}, "robot2": {"ACTIVATE:S1": 3.78, "ACTIVATE:S2": 1.78, "CROSS:D1": 3.48, "CROSS:D2": 3.48, "CROSS:D3": 0.65}}}}
+{"t": 1796152181.9127128, "topic": "/robot2/odom", "data": {"x": 4.83, "y": -3.36, "distance_m": 6.16}}
+{"t": 1796152181.9832337, "topic": "/robot1/odom", "data": {"x": 3.791, "y": 0.309, "distance_m": 3.987}}
+{"t": 1796152182.132676, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152182.9326928, "topic": "/robot2/odom", "data": {"x": 4.83, "y": -3.36, "distance_m": 6.16}}
+{"t": 1796152183.007996, "topic": "/robot1/odom", "data": {"x": 3.899, "y": 0.087, "distance_m": 4.235}}
+{"t": 1796152183.3326964, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152183.9573371, "topic": "/robot2/odom", "data": {"x": 4.83, "y": -3.36, "distance_m": 6.16}}
+{"t": 1796152184.0295155, "topic": "/robot1/odom", "data": {"x": 4.012, "y": -0.134, "distance_m": 4.482}}
+{"t": 1796152184.3326857, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152184.9739587, "topic": "/robot2/odom", "data": {"x": 4.83, "y": -3.36, "distance_m": 6.16}}
+{"t": 1796152185.0462613, "topic": "/robot1/odom", "data": {"x": 4.133, "y": -0.35, "distance_m": 4.73}}
+{"t": 1796152185.3341467, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152186.006452, "topic": "/robot2/odom", "data": {"x": 4.861, "y": -3.248, "distance_m": 6.277}}
+{"t": 1796152186.0789096, "topic": "/robot1/odom", "data": {"x": 4.25, "y": -0.568, "distance_m": 4.977}}
+{"t": 1796152186.5327718, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152187.0126805, "topic": "/robot2/odom", "data": {"x": 4.899, "y": -3.004, "distance_m": 6.524}}
+{"t": 1796152187.0849922, "topic": "/robot1/odom", "data": {"x": 4.37, "y": -0.784, "distance_m": 5.225}}
+{"t": 1796152187.7335033, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152188.020987, "topic": "/robot2/odom", "data": {"x": 4.927, "y": -2.758, "distance_m": 6.772}}
+{"t": 1796152188.094475, "topic": "/robot1/odom", "data": {"x": 4.494, "y": -0.999, "distance_m": 5.472}}
+{"t": 1796152188.2642314, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot1", "robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": [], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 3.07, "ACTIVATE:S2": 2.77, "CROSS:D1": 2.33, "CROSS:D2": 3.02, "CROSS:D3": 0.53}, "robot2": {"ACTIVATE:S1": 3.12, "ACTIVATE:S2": 2.28, "CROSS:D1": 2.79, "CROSS:D2": 2.84, "CROSS:D3": 0.05}}}}
+{"t": 1796152188.9326942, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152189.0377016, "topic": "/robot2/odom", "data": {"x": 4.963, "y": -2.513, "distance_m": 7.019}}
+{"t": 1796152189.1088347, "topic": "/robot1/odom", "data": {"x": 4.614, "y": -1.215, "distance_m": 5.72}}
+{"t": 1796152189.479636, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot1"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": false, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "ACTIVATE:S2", "type": "ACTIVATE", "target": "S2", "needs_color": "red", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 3.45, "ACTIVATE:S2": 2.39, "CROSS:D1": 3.15, "CROSS:D2": 3.15, "CROSS:D3": 0.32}, "robot2": {"ACTIVATE:S1": 2.83, "ACTIVATE:S2": 2.55, "CROSS:D1": 2.62, "CROSS:D2": 2.61, "CROSS:D3": 0.31}}}}
+{"t": 1796152190.0584574, "topic": "/robot2/odom", "data": {"x": 5.01, "y": -2.27, "distance_m": 7.267}}
+{"t": 1796152190.1328676, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152190.1357431, "topic": "/robot1/odom", "data": {"x": 4.74, "y": -1.428, "distance_m": 5.967}}
+{"t": 1796152191.0912235, "topic": "/robot2/odom", "data": {"x": 5.063, "y": -2.028, "distance_m": 7.514}}
+{"t": 1796152191.1641784, "topic": "/robot1/odom", "data": {"x": 4.863, "y": -1.643, "distance_m": 6.215}}
+{"t": 1796152191.3324876, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152192.0921593, "topic": "/robot2/odom", "data": {"x": 5.118, "y": -1.796, "distance_m": 7.753}}
+{"t": 1796152192.1668737, "topic": "/robot1/odom", "data": {"x": 4.988, "y": -1.846, "distance_m": 6.453}}
+{"t": 1796152192.3329256, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152193.112964, "topic": "/robot2/odom", "data": {"x": 5.176, "y": -1.555, "distance_m": 8.001}}
+{"t": 1796152193.1854343, "topic": "/robot1/odom", "data": {"x": 5.119, "y": -2.056, "distance_m": 6.701}}
+{"t": 1796152193.5327919, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152194.1371076, "topic": "/robot2/odom", "data": {"x": 5.237, "y": -1.315, "distance_m": 8.248}}
+{"t": 1796152194.211084, "topic": "/robot1/odom", "data": {"x": 5.255, "y": -2.263, "distance_m": 6.948}}
+{"t": 1796152194.732725, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152195.150542, "topic": "/robot2/odom", "data": {"x": 5.301, "y": -1.076, "distance_m": 8.496}}
+{"t": 1796152195.227167, "topic": "/robot1/odom", "data": {"x": 5.386, "y": -2.473, "distance_m": 7.196}}
+{"t": 1796152195.9327464, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152196.1596751, "topic": "/robot2/odom", "data": {"x": 5.375, "y": -0.84, "distance_m": 8.743}}
+{"t": 1796152196.2310913, "topic": "/robot1/odom", "data": {"x": 5.524, "y": -2.679, "distance_m": 7.443}}
+{"t": 1796152196.932891, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152197.1682668, "topic": "/robot2/odom", "data": {"x": 5.461, "y": -0.608, "distance_m": 8.991}}
+{"t": 1796152197.2428145, "topic": "/robot1/odom", "data": {"x": 5.668, "y": -2.88, "distance_m": 7.691}}
+{"t": 1796152198.1329634, "topic": "/team/robot_status", "data": {"robot1": {"task": "ACTIVATE:S2", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152198.1728425, "topic": "/robot2/odom", "data": {"x": 5.55, "y": -0.387, "distance_m": 9.229}}
+{"t": 1796152198.2455258, "topic": "/robot1/odom", "data": {"x": 5.79, "y": -3.043, "distance_m": 7.894}}
+{"t": 1796152198.402373, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot1"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S2"}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": true, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 5.09, "CROSS:D1": 4.78, "CROSS:D2": 4.78, "CROSS:D3": 1.96}, "robot2": {"ACTIVATE:S1": 0.68, "CROSS:D1": 2.63, "CROSS:D2": 1.45, "CROSS:D3": 2.46}}}}
+{"t": 1796152198.4037788, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "ACTIVATE:S1"}}
+{"t": 1796152198.40441, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152198.5039053, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot1"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": false, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": true, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": false, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "ACTIVATE:S1", "type": "ACTIVATE", "target": "S1", "needs_color": "blue", "enables": "CROSS:D2", "depends": null}, {"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"ACTIVATE:S1": 5.1, "CROSS:D1": 4.8, "CROSS:D2": 4.8, "CROSS:D3": 1.97}, "robot2": {"ACTIVATE:S1": 0.66, "CROSS:D1": 2.64, "CROSS:D2": 1.45, "CROSS:D3": 2.49}}}}
+{"t": 1796152198.505494, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "ACTIVATE:S1"}}
+{"t": 1796152199.2015188, "topic": "/robot2/odom", "data": {"x": 5.653, "y": -0.162, "distance_m": 9.477}}
+{"t": 1796152199.2740119, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152199.5326529, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": "ACTIVATE:S1", "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152200.2098806, "topic": "/robot2/odom", "data": {"x": 5.743, "y": 0.012, "distance_m": 9.672}}
+{"t": 1796152200.2280853, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot1"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": "ACTIVATE:S1"}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": true, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": true, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": true, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"CROSS:D1": 4.8, "CROSS:D2": 4.8, "CROSS:D3": 1.97}, "robot2": {"CROSS:D1": 2.87, "CROSS:D2": 1.43, "CROSS:D3": 2.85}}}}
+{"t": 1796152200.2293062, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152200.229881, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152200.281266, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152200.3297343, "topic": "/team/world_state", "data": {"rooms": [{"id": "1,1", "robots": [], "switches": [], "doors": [{"id": "D1", "other_room": "1,2"}], "exit": false}, {"id": "1,2", "robots": ["robot2"], "switches": ["S1"], "doors": [{"id": "D1", "other_room": "1,1"}, {"id": "D2", "other_room": "UNKNOWN"}, {"id": "D3", "other_room": "2,2"}], "exit": false}, {"id": "2,2", "robots": ["robot1"], "switches": ["S2"], "doors": [{"id": "D3", "other_room": "1,2"}], "exit": false}], "robots": [{"id": "robot1", "colors": ["red"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}, {"id": "robot2", "colors": ["blue"], "status": {"type": "ok", "repair_time": null, "waiting_for": null}, "task": null}], "switches": [{"id": "S1", "color": "blue", "mode": "latch", "active": true, "controls": "D2"}, {"id": "S2", "color": "red", "mode": "latch", "active": true, "controls": "D2"}], "doors": [{"id": "D1", "open": true, "open_if": null}, {"id": "D2", "open": true, "open_if": {"all_of": ["S1", "S2"]}}, {"id": "D3", "open": true, "open_if": null}], "tasks": [{"id": "CROSS:D1", "type": "CROSS", "target": "D1", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D2", "type": "CROSS", "target": "D2", "needs_color": null, "enables": null, "depends": null}, {"id": "CROSS:D3", "type": "CROSS", "target": "D3", "needs_color": null, "enables": null, "depends": null}], "costs": {"robot1": {"CROSS:D1": 4.8, "CROSS:D2": 4.8, "CROSS:D3": 1.97}, "robot2": {"CROSS:D1": 2.88, "CROSS:D2": 1.43, "CROSS:D3": 2.86}}}}
+{"t": 1796152200.3307967, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152201.2443197, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152201.281466, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152201.3327491, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152202.258765, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152202.294747, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152202.5330572, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152203.2668898, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152203.302881, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152203.7324808, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152204.300665, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152204.337749, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152204.7328727, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152205.3034, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152205.339544, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152205.9331079, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152206.3074963, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152206.345087, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152207.132799, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152207.3110712, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152207.3474934, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152208.3153224, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152208.332997, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152208.3517182, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152209.3186586, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152209.3563626, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152209.5334883, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152210.3275273, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152210.3632612, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152210.73274, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152211.3287556, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152211.365462, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152211.7328339, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152212.3642888, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152212.4011705, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152212.7330008, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152213.3950331, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152213.430916, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152213.9327426, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152214.3985791, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152214.4356263, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152214.9327624, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152215.4311035, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152215.4700823, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152215.9335759, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152216.4324937, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152216.5039904, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152217.1329303, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152217.435985, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152217.5083623, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152218.1329477, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152218.4373708, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152218.5131085, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152219.333081, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152219.4573488, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152219.528379, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152220.333183, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152220.4582465, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152220.530443, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152220.5931914, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152221.4894, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152221.5329058, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152221.5603082, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152222.5038092, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152222.532912, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152222.5779855, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152223.5049427, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152223.6106377, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152223.732879, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152224.5345626, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152224.644907, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152224.9329813, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152225.5559127, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152225.664553, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152226.1330907, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152226.5789235, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152226.689204, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152227.3330057, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152227.5894065, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152227.6987014, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152228.5327232, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152228.5995693, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152228.7088544, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152229.5335786, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152229.614427, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152229.7245715, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152230.5344942, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152230.6169806, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152230.725093, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152231.6468935, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152231.7330146, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152231.7629826, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152232.6569898, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152232.7645094, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152232.93302, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152233.6621175, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152233.7677512, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152234.132677, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152234.6697543, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152234.7795067, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152235.1332467, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152235.6849241, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152235.7954736, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152236.332543, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152236.6939566, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152236.799844, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152237.3329124, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152237.70215, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152237.813106, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152238.5328276, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152238.710641, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152238.8184297, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152239.5330975, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152239.7139313, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152239.820536, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152240.718223, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152240.7328348, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152240.8279428, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152241.5924966, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152241.7330468, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152241.7396972, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152241.8512967, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152242.7579918, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152242.8648171, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152242.933028, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152243.7721744, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152243.8797557, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152244.1331387, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152244.7742715, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152244.8833141, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152245.1343188, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152245.7807558, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152245.8869731, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152246.333545, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152246.7809138, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152246.889891, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152247.533516, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152247.7903948, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152247.9022143, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152248.7324877, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152248.7991426, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152248.9100525, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152249.7332811, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152249.8143375, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152249.9243448, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152250.8481567, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152250.9328241, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152250.9558551, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152251.8521247, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152251.9614031, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152252.1329908, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152252.8621933, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152252.9692426, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152253.332472, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152253.8649132, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152253.971341, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152254.3327515, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152254.896836, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152255.004441, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152255.3334794, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152255.9033608, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152256.0119839, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152256.5327835, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152256.9136624, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152257.0201333, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152257.5329282, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152257.9184208, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152258.0239322, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152258.7330072, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152258.9563422, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152259.0322857, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152259.9326963, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152259.9658859, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152260.0379305, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152260.99451, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152261.0723305, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152261.1331127, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152262.0059767, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152262.0775592, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152262.3331623, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152262.5927303, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152263.0357244, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152263.1074555, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152263.5329206, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152264.0676394, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152264.139291, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152264.7330215, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152265.0680852, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152265.1395786, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152265.7331605, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152266.069597, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152266.1419935, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152266.7331173, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152267.08388, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152267.1547916, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152267.9334018, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152268.088004, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152268.1595554, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152269.0885246, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152269.1330318, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152269.1606724, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152270.0999787, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152270.1333814, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152270.174948, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152271.105402, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152271.1333175, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152271.178472, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152272.1347673, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152272.2068949, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152272.3339694, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152273.1472034, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152273.2221293, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152273.533186, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152274.1628273, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152274.2349098, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152274.7327452, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152275.1905, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152275.2641456, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152275.933224, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152276.1915507, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152276.2648795, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152277.1331036, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152277.226902, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152277.2654905, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152278.2592971, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152278.2960591, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152278.334411, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152279.2856367, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152279.3228326, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152279.5329814, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152280.295133, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152280.3314285, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152280.7323864, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152281.3021333, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152281.3385742, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152281.7332408, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152282.3355675, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152282.372992, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152282.9330688, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152283.3674843, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152283.4039376, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152283.5927956, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152284.1328146, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152284.371099, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152284.4099133, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152285.332996, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152285.379343, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152285.415948, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152286.3849578, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152286.4200616, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152286.5326717, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152287.3900115, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152287.4289384, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152287.5327506, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152288.39714, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152288.4332778, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152288.533238, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152289.4149935, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152289.4507918, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152289.7336714, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152290.4151952, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152290.4532537, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152290.932996, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152291.4194512, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152291.454615, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152292.1328843, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152292.4206939, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152292.4581816, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152293.332935, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152293.4269161, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152293.463457, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152294.332985, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152294.4599001, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152294.4964194, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152295.4625223, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152295.4989944, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152295.5349855, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152296.4790175, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152296.5151904, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152296.533126, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152297.514462, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152297.5153334, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152297.7327, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152298.5480783, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152298.5492418, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152298.9330347, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152299.5504735, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152299.5514326, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152300.132566, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152300.5869806, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152300.5881636, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152301.132943, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152301.592576, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152301.59368, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152302.1348126, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152302.6078305, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152302.6084867, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152303.3328807, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152303.6419892, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152303.6436563, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152304.5331354, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152304.5926304, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152304.6482215, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152304.6492157, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152305.6823654, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152305.6833417, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152305.7334473, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152306.7136712, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152306.714677, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152306.9325411, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152307.7454562, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152307.7462864, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152307.9327874, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152308.7799745, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152308.78244, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152308.9327893, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152309.7952504, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152309.7959807, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152309.9330847, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152310.8203285, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152310.821545, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152311.1331553, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152311.8212395, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152311.8222978, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152312.1330788, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152312.8363729, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152312.8369687, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152313.3331766, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152313.870104, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152313.87104, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152314.5325325, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152314.8844545, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152314.885271, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152315.5333836, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152315.8940365, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152315.8953524, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152316.7333074, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152316.897913, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152316.899187, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152317.898654, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152317.8997757, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152317.9331923, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152318.9322803, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152318.9332724, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152318.933841, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152319.9332714, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152319.9344857, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152320.1329536, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152320.9533894, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152320.9543815, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152321.1330686, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152321.9842243, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152321.9900556, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152322.3328469, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152322.993597, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152322.994542, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152323.5324643, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152323.9959579, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152323.9966512, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152324.5329938, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152325.0018532, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152325.002723, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152325.5930576, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152325.5936944, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152326.0025141, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152326.0033853, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152326.7326896, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152327.0339558, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152327.0349178, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152327.7327442, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152328.03702, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152328.038179, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152328.732973, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152329.043352, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152329.0447786, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152329.932741, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152330.0672474, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152330.0682862, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152331.1031175, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152331.104262, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152331.1334658, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152332.1050727, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152332.1058598, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152332.3329103, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152333.1404035, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152333.1412723, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152333.33275, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152334.1466177, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152334.1473548, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152334.5329323, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152335.1812353, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152335.1821496, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152335.533403, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152336.1839385, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152336.1851952, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152336.534343, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152337.1957924, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152337.196552, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152337.7339208, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152338.2073476, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152338.2086535, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152338.7331257, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152339.2383027, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152339.2390964, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152339.932685, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152340.2737367, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152340.2746484, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152341.1329646, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152341.2772143, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152341.2780857, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152342.1329885, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152342.286195, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152342.2872984, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152343.2909913, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152343.2920449, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152343.332714, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152344.299807, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152344.3011284, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152344.3332329, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152345.3027792, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152345.3037455, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152345.5329409, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152346.3054843, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152346.306732, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152346.5925508, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152346.5933917, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152347.3117156, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152347.3125787, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152347.7332351, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152348.3329875, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152348.3340168, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152348.9331307, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152349.3452127, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152349.3461435, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152350.1336687, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152350.3471684, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152350.3481178, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152351.3326993, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152351.360554, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152351.3613827, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152352.3622391, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152352.3633687, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152352.53308, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152353.3962164, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152353.3972106, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152353.533826, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152354.4302688, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152354.431184, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152354.7329328, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152355.4645364, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152355.4655478, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152355.733221, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152356.4683332, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152356.4694152, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152356.932629, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152357.5049186, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152357.5057912, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152357.932912, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152358.536322, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152358.537368, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152358.9329712, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152359.552237, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152359.5529306, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152359.9331176, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152360.5834076, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152360.5848024, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152361.1325111, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152361.5899465, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152361.5908604, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152362.1330228, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152362.5957344, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152362.5969427, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152363.1332004, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152363.6110373, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152363.6125176, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152364.3332305, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152364.6179636, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152364.61896, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152365.5328438, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152365.6242628, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152365.6251745, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152366.6556695, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152366.6566434, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152366.7327, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152367.5923078, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152367.658989, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152367.6601243, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152367.9330344, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152368.6890328, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152368.6898806, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152369.1329918, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152369.7172322, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152369.7182674, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152370.1334538, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152370.7203455, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152370.7212408, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152371.3325934, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152371.7270427, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152371.7278764, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152372.332811, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152372.7584572, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152372.7593532, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152373.533241, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152373.7637327, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152373.7646554, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152374.7328863, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152374.797649, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152374.7985096, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152375.73315, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152375.8205938, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152375.8216834, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152376.7331865, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152376.855875, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152376.8568406, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152377.8592532, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152377.8606565, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152377.9324408, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152378.8667624, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152378.8680797, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152378.9328592, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152379.8731704, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152379.8739789, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152379.9334304, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152380.9097967, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152380.9105716, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152381.1325855, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152381.919322, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152381.9203022, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152382.1327276, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152382.9350202, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152382.9362488, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152383.13285, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152383.9641635, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152383.965541, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152384.1329231, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152384.9680338, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152384.9691784, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152385.3328946, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152385.970186, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152385.9712062, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152386.532871, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152386.9716327, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152386.9726605, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152387.532767, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152387.972355, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152387.9732318, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152388.5329113, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152388.592991, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152388.981687, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152388.982375, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152389.7331483, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152389.98544, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152389.9865246, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152390.7330868, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152390.9879258, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152390.9907005, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152391.9327204, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152392.0244184, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152392.0253134, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152392.933533, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152393.055628, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152393.0566897, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152394.0733883, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152394.0741775, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152394.1328757, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152395.0745716, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152395.0756006, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152395.133177, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152396.106672, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152396.1078498, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152396.3327417, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152397.10889, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152397.1100826, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152397.5329218, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152398.1111758, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152398.1122794, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152398.7326303, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152399.1189973, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152399.1202195, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152399.932909, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152400.1287746, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152400.1296582, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152400.9331744, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152401.1343431, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152401.1351583, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152401.9330454, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152402.1572552, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152402.1584659, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152402.933225, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152403.190639, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152403.1917984, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152404.1325884, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152404.1950467, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152404.1959846, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152405.2006927, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152405.2014873, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152405.3329194, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152406.2299886, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152406.2308242, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152406.332907, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152407.2317555, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152407.232617, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152407.3330905, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152408.238451, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152408.2394798, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152408.5329757, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152409.2710443, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152409.2718637, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152409.5928428, "topic": "/team/plan", "data": {"robot1": "WAIT", "robot2": "WAIT"}}
+{"t": 1796152409.5938358, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152410.2711396, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152410.272348, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152410.7328622, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152411.27196, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152411.2728956, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152411.733498, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152412.2795672, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152412.2802675, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152412.9327383, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152413.280259, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152413.282886, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152414.133304, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152414.2927442, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152414.2936628, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152415.2935867, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152415.29444, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152415.3325949, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152416.3094099, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152416.310366, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152416.332813, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152417.3331084, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152417.3369741, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152417.3382185, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152418.333138, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152418.3723443, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152418.373344, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152419.3334005, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152419.376696, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152419.3777032, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152420.3864405, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152420.3880932, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152420.532554, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152421.4177508, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152421.4187748, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152421.532759, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152422.4363923, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152422.437586, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152422.7336993, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152423.4425712, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152423.443524, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152423.7328246, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152424.4765985, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152424.4778798, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152424.9332163, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152425.488017, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152425.48855, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152426.13293, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152426.4974532, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152426.4982986, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152427.3327482, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
+{"t": 1796152427.499101, "topic": "/robot2/odom", "data": {"x": 5.754, "y": 0.032, "distance_m": 9.696}}
+{"t": 1796152427.5004025, "topic": "/robot1/odom", "data": {"x": 5.814, "y": -3.075, "distance_m": 7.935}}
+{"t": 1796152428.3330367, "topic": "/team/robot_status", "data": {"robot1": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}, "robot2": {"task": null, "status": {"type": "ok", "repair_time": null, "waiting_for": null}}}}
